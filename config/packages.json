@@ -788,7 +788,8 @@
         "dde-shell",
         "dde-tray-loader",
         "dareader",
-        "deepin-pw-check"
+        "deepin-pw-check",
+        "deepin-screensaver"
       ],
       "source_fixes": [
         {
@@ -811,16 +812,104 @@
         },
         {
           "file": "debian/control",
+          "find": " dde-daemon (>> 6.1.99),\n",
+          "replace": " dde-daemon (>> 6.1.99),\n deepin-screensaver,\n",
+          "count": 1
+        },
+        {
+          "file": "debian/control",
           "find": "Breaks: dde-tray-loader (<= 2.0.44),\n",
           "replace": "",
           "count": 1
         }
       ],
-      "_note": "控制中心。forky 把我们需要的私有库都补齐了（libdareader/libdeepin-pw-check 自建）。qt6-wayland-dev-tools 已并入 qt6-wayland-dev → source_fix。Qt 6.11 下显式使用 DTK Slider/ItemDelegate，避免 Qt Quick Controls 遮蔽 DTK 属性；补充 QtMultimedia QML 运行时供动态壁纸预览使用。deepin-security-loader 无源 → 删 Depends。",
+      "_note": "控制中心。forky 把我们需要的私有库都补齐了（libdareader/libdeepin-pw-check 自建）。qt6-wayland-dev-tools 已并入 qt6-wayland-dev → source_fix。Qt 6.11 下显式使用 DTK Slider/ItemDelegate，避免 Qt Quick Controls 遮蔽 DTK 属性；补充 QtMultimedia QML 运行时供动态壁纸预览使用。deepin-security-loader 无源 → 删 Depends。屏保预览与超时设置依赖完整 deepin-screensaver D-Bus 后端。",
       "source_patches": [
         "patches/dde-control-center-systemd-pkgconfig.patch",
         "patches/dde-control-center-forky-build.patch",
         "patches/dde-control-center-qt6-slider.patch"
+      ]
+    },
+    {
+      "name": "deepin-screensaver",
+      "repo": "linuxdeepin/deepin-screensaver",
+      "ref": "2524c0a2718e8fa53d5ff03fb738acaa6b34ef14",
+      "source": "git",
+      "enabled": true,
+      "depends": [
+        "dtkwidget"
+      ],
+      "source_fixes": [
+        {
+          "file": "debian/control",
+          "find": " qt6-wayland-dev-tools | qtwayland5-dev-tools,\n",
+          "replace": "",
+          "count": 1
+        },
+        {
+          "file": "debian/control",
+          "find": " deepin-desktop-base,\n",
+          "replace": "",
+          "count": 1
+        },
+        {
+          "file": "debian/control",
+          "find": " qml6-module-qtquick | qml-module-qtquick2,\n",
+          "replace": " qml6-module-qtquick | qml-module-qtquick2,\n qml6-module-qtmultimedia | qml-module-qtmultimedia,\n",
+          "count": 1
+        },
+        {
+          "file": "debian/control",
+          "find": "Depends: ${shlibs:Depends}, ${misc:Depends}, deepin-screensaver-xscreensaver-data\n",
+          "replace": "Depends: ${shlibs:Depends}, ${misc:Depends}, deepin-screensaver-xscreensaver-data,\n qt6-wayland | qtwayland5\n",
+          "count": 1
+        },
+        {
+          "file": "debian/control",
+          "find": " xscreensaver-gl-extra,\n qml6-module-qtquick | qml-module-qtquick2,\n",
+          "replace": " xscreensaver-gl-extra,\n qml6-module-qtquick | qml-module-qtquick2,\n qml6-module-qtlabs-platform | qml-module-qt-labs-platform,\n",
+          "count": 1
+        },
+        {
+          "file": "src/CMakeLists.txt",
+          "find": "if (QT_DESIRED_VERSION MATCHES 6 AND Qt6_VERSION VERSION_GREATER_EQUAL 6.10)\n    find_package(Qt6 REQUIRED COMPONENTS GuiPrivate)\nendif()\n",
+          "replace": "if (QT_DESIRED_VERSION MATCHES 6 AND Qt6_VERSION VERSION_GREATER_EQUAL 6.10)\n    get_target_property(_qt_gui_include_dirs Qt6::Gui INTERFACE_INCLUDE_DIRECTORIES)\n    foreach(_qt_include ${_qt_gui_include_dirs})\n        if(IS_DIRECTORY \"${_qt_include}\")\n            file(GLOB _qt_versions \"${_qt_include}/*/*\")\n            foreach(_qt_version ${_qt_versions})\n                if(IS_DIRECTORY \"${_qt_version}\")\n                    include_directories(\"${_qt_version}\")\n                    file(GLOB _qt_modules \"${_qt_version}/*\")\n                    foreach(_qt_module ${_qt_modules})\n                        if(IS_DIRECTORY \"${_qt_module}\")\n                            include_directories(\"${_qt_module}\")\n                        endif()\n                    endforeach()\n                endif()\n            endforeach()\n        endif()\n    endforeach()\nendif()\n",
+          "count": 1
+        },
+        {
+          "file": "src/CMakeLists.txt",
+          "find": "if (QT_DESIRED_VERSION MATCHES 6)\n    list(APPEND LINK_LIBS Qt${QT_DESIRED_VERSION}::GuiPrivate)\nelse()\n    list(APPEND LINK_LIBS Qt${QT_DESIRED_VERSION}::X11Extras)\nendif()\n",
+          "replace": "if (QT_DESIRED_VERSION MATCHES 5)\n    list(APPEND LINK_LIBS Qt${QT_DESIRED_VERSION}::X11Extras)\nendif()\n",
+          "count": 1
+        },
+        {
+          "file": "debian/deepin-screensaver-xscreensaver-data.postinst.in",
+          "find": "ln -sf \"@RELATIVE_PATH@/${ss}\"",
+          "replace": "ln -sf \"@XSCREENSAVER_DATA_PATH@/${ss}\"",
+          "count": 1
+        },
+        {
+          "file": "debian/rules",
+          "find": "-DQT_VERSION_MAJOR=$(QT_VERSION_MAJOR)\n",
+          "replace": "-DQT_VERSION_MAJOR=$(QT_VERSION_MAJOR) -DBUILD_TESTING=OFF\n",
+          "count": 1
+        },
+        {
+          "file": "debian/deepin-screensaver.install",
+          "find": "usr/share/dbus-1/interfaces/*\n",
+          "replace": "usr/share/dbus-1/interfaces/*\nusr/share/deepin-screensaver/translations/*\n",
+          "count": 1
+        },
+        {
+          "file": "debian/deepin-screensaver-xscreensaver-data.install",
+          "find": "usr/share/dsg/configs/org.deepin.screensaver/org.deepin.customscreensaver.json\n",
+          "replace": "usr/share/dsg/configs/org.deepin.screensaver/org.deepin.customscreensaver.json\nusr/share/dconfig/overrides/org.deepin.screensaver/org.deepin.customscreensaver.json\n",
+          "count": 1
+        }
+      ],
+      "_note": "完整屏保后端（上游 6.5.13），供控制中心预览、自定义图片屏保和超时设置使用。适配 Qt 6.11 的 updateExposure 接口；Power1 使用 system bus，超时值保存在屏保服务自身并同步给 DDE 电源守护进程。移除 forky 不存在的 deepin-desktop-base 与已合并的 qt6-wayland-dev-tools。",
+      "source_patches": [
+        "patches/deepin-screensaver-forky.patch"
       ]
     },
     {

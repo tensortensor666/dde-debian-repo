@@ -14,6 +14,7 @@ AUDIO_OK=0
 CONTROL_CENTER_ACCOUNTS_OK=0
 DISPLAY1_OK=0
 MULTIMEDIA_OK=0
+SCREENSAVER_OK=0
 SETTINGS_MODULES_OK=0
 
 as_user() {
@@ -98,6 +99,18 @@ done
 if dpkg-query -W -f='${Status}' qml6-module-qtmultimedia 2>/dev/null \
     | grep -q 'install ok installed'; then
   MULTIMEDIA_OK=1
+fi
+
+if dpkg-query -W -f='${Status}' deepin-screensaver 2>/dev/null \
+    | grep -q 'install ok installed' \
+    && [ -x /usr/bin/deepin-screensaver ] \
+    && [ -f /usr/share/dbus-1/services/com.deepin.ScreenSaver.service ] \
+    && [ -f /usr/share/dbus-1/interfaces/com.deepin.ScreenSaver.xml ] \
+    && [ -x /usr/lib/deepin-screensaver/modules/deepin-custom-screensaver ] \
+    && [ -f /usr/share/dconfig/overrides/org.deepin.screensaver/org.deepin.customscreensaver.json ] \
+    && as_user timeout 20 busctl --user get-property com.deepin.ScreenSaver \
+      /com/deepin/ScreenSaver com.deepin.ScreenSaver currentScreenSaver >/dev/null 2>&1; then
+  SCREENSAVER_OK=1
 fi
 
 if (( AUDIO_OK == 1 )); then
@@ -317,16 +330,21 @@ if (( MULTIMEDIA_OK == 1 )); then
 else
   echo "DDE_SETTINGS_MULTIMEDIA_CHECK_RESULT=FAIL"
 fi
+if (( SCREENSAVER_OK == 1 )); then
+  echo "DDE_SCREENSAVER_CHECK_RESULT=PASS"
+else
+  echo "DDE_SCREENSAVER_CHECK_RESULT=FAIL"
+fi
 if (( SETTINGS_MODULES_OK == 1 )); then
   echo "DDE_SETTINGS_MODULES_CHECK_RESULT=PASS"
 else
   echo "DDE_SETTINGS_MODULES_CHECK_RESULT=FAIL"
 fi
-if (( SESSION_OK == 1 && SHELL_OK == 1 && PLUGIN_OK == 1 && FILE_MANAGER_OK == 1 && WALLPAPER_OK == 1 && APPEARANCE_OK == 1 && AUDIO_OK == 1 && CONTROL_CENTER_ACCOUNTS_OK == 1 && DISPLAY1_OK == 1 && MULTIMEDIA_OK == 1 && SETTINGS_MODULES_OK == 1 )); then
+if (( SESSION_OK == 1 && SHELL_OK == 1 && PLUGIN_OK == 1 && FILE_MANAGER_OK == 1 && WALLPAPER_OK == 1 && APPEARANCE_OK == 1 && AUDIO_OK == 1 && CONTROL_CENTER_ACCOUNTS_OK == 1 && DISPLAY1_OK == 1 && MULTIMEDIA_OK == 1 && SCREENSAVER_OK == 1 && SETTINGS_MODULES_OK == 1 )); then
   echo "DDE_SESSION_CHECK_RESULT=PASS"
 else
   echo "DDE_SESSION_CHECK_RESULT=FAIL"
 fi
 echo "=== DDE_SESSION_CHECK_END ==="
 
-(( SESSION_OK == 1 && SHELL_OK == 1 && PLUGIN_OK == 1 && FILE_MANAGER_OK == 1 && WALLPAPER_OK == 1 && APPEARANCE_OK == 1 && AUDIO_OK == 1 && CONTROL_CENTER_ACCOUNTS_OK == 1 && DISPLAY1_OK == 1 && MULTIMEDIA_OK == 1 && SETTINGS_MODULES_OK == 1 ))
+(( SESSION_OK == 1 && SHELL_OK == 1 && PLUGIN_OK == 1 && FILE_MANAGER_OK == 1 && WALLPAPER_OK == 1 && APPEARANCE_OK == 1 && AUDIO_OK == 1 && CONTROL_CENTER_ACCOUNTS_OK == 1 && DISPLAY1_OK == 1 && MULTIMEDIA_OK == 1 && SCREENSAVER_OK == 1 && SETTINGS_MODULES_OK == 1 ))

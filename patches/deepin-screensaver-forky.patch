@@ -1,0 +1,218 @@
+diff --git a/src/dbusscreensaver.cpp b/src/dbusscreensaver.cpp
+index 7585c34..8951869 100644
+--- a/src/dbusscreensaver.cpp
++++ b/src/dbusscreensaver.cpp
+@@ -14,7 +14,6 @@
+ #include <unistd.h>
+ 
+ #include <DDesktopEntry>
+-#include <DSysInfo>
+ 
+ #include <QDebug>
+ #include <QGuiApplication>
+@@ -156,15 +155,14 @@ DBusScreenSaver::DBusScreenSaver(QObject *parent)
+     connect(&m_autoQuitTimer, &QTimer::timeout, this, &QCoreApplication::quit);
+     connect(m_dcfg, &DConfig::valueChanged, this, &DBusScreenSaver::onConfigChanged, Qt::DirectConnection);
+ 
+-    auto ver = DSysInfo::majorVersion().toInt();
+-    m_powerService = QStringLiteral("com.deepin.daemon.Power");
+-    m_powerPath = QStringLiteral("/com/deepin/daemon/Power");
+-    if (ver > 20) {
+-        m_powerService = QStringLiteral("org.deepin.dde.Power1");
+-        m_powerPath = QStringLiteral("/org/deepin/dde/Power1");
+-    }
++    m_powerService = QStringLiteral("org.deepin.dde.Power1");
++    m_powerPath = QStringLiteral("/org/deepin/dde/Power1");
++    m_batteryScreenSaverTimeout = powerProperty("BatteryScreensaverDelay",
++        m_settings.value(QStringLiteral("batteryScreenSaverTimeout"), 300)).toInt();
++    m_linePowerScreenSaverTimeout = powerProperty("LinePowerScreensaverDelay",
++        m_settings.value(QStringLiteral("linePowerScreenSaverTimeout"), 300)).toInt();
+ 
+-    QDBusConnection::sessionBus().connect(m_powerService,
++    QDBusConnection::systemBus().connect(m_powerService,
+                                           m_powerPath,
+                                           "org.freedesktop.DBus.Properties",
+                                           "PropertiesChanged",
+@@ -321,14 +319,9 @@ bool DBusScreenSaver::Preview(const QString &name, int staysOn, bool preview)
+ 
+         // 在wayland环境，无法从x11接收到ScreenSaverOff信号，导致即使屏保程序正在显示，锁屏界面也会弹出显示到屏保程序之上。
+         // 此时在密码框中输入的第一个字符会被屏保程序抓取，导致输入的第一位密码字符丢失。
+-        auto ver = DSysInfo::majorVersion().toInt();
+-        QString sessionService = "com.deepin.SessionManager";
+-        QString sessionPath = "/com/deepin/SessionManager";
+-        if (ver > 20) {
+-            sessionService = "org.deepin.dde.SessionManager1";
+-            sessionPath = "/org/deepin/dde/SessionManager1";
+-        }
+-        
++        const QString sessionService = QStringLiteral("org.deepin.dde.SessionManager1");
++        const QString sessionPath = QStringLiteral("/org/deepin/dde/SessionManager1");
++
+         QDBusConnection::sessionBus().connect(sessionService,
+                                           sessionPath,
+                                           "org.freedesktop.DBus.Properties",
+@@ -506,16 +499,11 @@ void DBusScreenSaver::Stop(bool lock)
+     // 只在由窗口自己唤醒时才会触发锁屏，预览模式下不触发锁屏
+     if (m_lockScreenAtAwake && !m_lockScreenTimer.isActive() && !m_previewing
+             && (lock || qobject_cast<ScreenSaverWindow*>(sender()))) {
+-        auto ver = DSysInfo::majorVersion().toInt();
+-        QString lockfontService = "com.deepin.dde.lockFront";
+-        QString lockfontPath = "/com/deepin/dde/lockFront";
+-        if (ver > 20) {
+-            lockfontService = "org.deepin.dde.LockFront1";
+-            lockfontPath = "/org/deepin/dde/LockFront1";
+-        }
+-        
+-        QDBusInterface lockDBus(lockfontService, lockfontPath,
+-                                lockfontService);
++        const QString lockFrontService = QStringLiteral("org.deepin.dde.LockFront1");
++        const QString lockFrontPath = QStringLiteral("/org/deepin/dde/LockFront1");
++
++        QDBusInterface lockDBus(lockFrontService, lockFrontPath,
++                                lockFrontService);
+ 
+         // 通过DBus拉起锁屏程序
+         lockDBus.call("Show");
+@@ -614,7 +602,7 @@ QVariant DBusScreenSaver::powerProperty(const char *name, const QVariant &fallba
+         QStringLiteral("org.freedesktop.DBus.Properties"), QStringLiteral("Get"));
+     msg.setArguments({m_powerService, QString::fromLatin1(name)});
+ 
+-    const QDBusMessage reply = QDBusConnection::sessionBus().call(msg, QDBus::Block, kPowerPropertyTimeoutMs);
++    const QDBusMessage reply = QDBusConnection::systemBus().call(msg, QDBus::Block, kPowerPropertyTimeoutMs);
+     if (reply.type() != QDBusMessage::ReplyMessage || reply.arguments().isEmpty())
+         return fallback;
+ 
+@@ -628,17 +616,17 @@ void DBusScreenSaver::setPowerProperty(const char *name, const QVariant &value)
+         QStringLiteral("org.freedesktop.DBus.Properties"), QStringLiteral("Set"));
+     msg.setArguments({m_powerService, QString::fromLatin1(name),
+                       QVariant::fromValue(QDBusVariant(value))});
+-    QDBusConnection::sessionBus().asyncCall(msg);
++    QDBusConnection::systemBus().asyncCall(msg);
+ }
+ 
+ int DBusScreenSaver::batteryScreenSaverTimeout() const
+ {
+-    return powerProperty("BatteryScreensaverDelay").toInt();
++    return m_batteryScreenSaverTimeout;
+ }
+ 
+ int DBusScreenSaver::linePowerScreenSaverTimeout() const
+ {
+-    return powerProperty("LinePowerScreensaverDelay").toInt();
++    return m_linePowerScreenSaverTimeout;
+ }
+ 
+ QString DBusScreenSaver::currentScreenSaver() const
+@@ -653,12 +641,22 @@ bool DBusScreenSaver::isRunning() const
+ 
+ void DBusScreenSaver::setBatteryScreenSaverTimeout(int batteryScreenSaverTimeout)
+ {
++    if (m_batteryScreenSaverTimeout == batteryScreenSaverTimeout)
++        return;
++    m_batteryScreenSaverTimeout = batteryScreenSaverTimeout;
++    m_settings.setValue(QStringLiteral("batteryScreenSaverTimeout"), batteryScreenSaverTimeout);
+     setPowerProperty("BatteryScreensaverDelay", batteryScreenSaverTimeout);
++    emit batteryScreenSaverTimeoutChanged(batteryScreenSaverTimeout);
+ }
+ 
+ void DBusScreenSaver::setLinePowerScreenSaverTimeout(int linePowerScreenSaverTimeout)
+ {
++    if (m_linePowerScreenSaverTimeout == linePowerScreenSaverTimeout)
++        return;
++    m_linePowerScreenSaverTimeout = linePowerScreenSaverTimeout;
++    m_settings.setValue(QStringLiteral("linePowerScreenSaverTimeout"), linePowerScreenSaverTimeout);
+     setPowerProperty("LinePowerScreensaverDelay", linePowerScreenSaverTimeout);
++    emit linePowerScreenSaverTimeoutChanged(linePowerScreenSaverTimeout);
+ }
+ 
+ void DBusScreenSaver::setCurrentScreenSaver(QString currentScreenSaver)
+@@ -779,17 +777,19 @@ void DBusScreenSaver::onDBusPropertyChanged(const QString &interface, const QVar
+             bool ok = false;
+             int value = begin.value().toInt(&ok);
+ 
+-            if (ok)
++            if (ok) {
++                m_batteryScreenSaverTimeout = value;
+                 emit batteryScreenSaverTimeoutChanged(value);
+-            else
++            } else
+                 qWarning() << "Failed the value cast to int type, name:" << begin.key() << "value:" << begin.value();
+         } else if (QStringLiteral("LinePowerScreensaverDelay") == begin.key()) {
+             bool ok = false;
+             int value = begin.value().toInt(&ok);
+ 
+-            if (ok)
++            if (ok) {
++                m_linePowerScreenSaverTimeout = value;
+                 emit linePowerScreenSaverTimeoutChanged(value);
+-            else
++            } else
+                 qWarning() << "Failed the value cast to int type, name:" << begin.key() << "value:" << begin.value();
+         }
+ 
+diff --git a/src/dbusscreensaver.h b/src/dbusscreensaver.h
+index 9182ec8..317ccb9 100644
+--- a/src/dbusscreensaver.h
++++ b/src/dbusscreensaver.h
+@@ -110,6 +110,8 @@ private:
+     QString m_currentScreenSaver;
+     bool m_lockScreenAtAwake;
+     int m_lockScreenDelay;
++    int m_batteryScreenSaverTimeout = 0;
++    int m_linePowerScreenSaverTimeout = 0;
+     QTimer m_lockScreenTimer;
+ 
+     QMap<QScreen*, ScreenSaverWindow*> m_windowMap;
+diff --git a/src/sessionlock.cpp b/src/sessionlock.cpp
+index cf2d5e9..a336208 100644
+--- a/src/sessionlock.cpp
++++ b/src/sessionlock.cpp
+@@ -89,10 +89,10 @@ protected:
+         // Qt5 orientation setup / Qt6.8 initWindow commits; never show before this attach.
+         if (!window->isVisible()) window->show();
+         else platform->commit();
+-#if QT_VERSION < QT_VERSION_CHECK(6, 7, 0)
+-        platform->handleExpose(QRect(QPoint(), size));
+-#else
++#if QT_VERSION < QT_VERSION_CHECK(6, 9, 0)
+         platform->sendRecursiveExposeEvent();
++#else
++        platform->updateExposure();
+ #endif
+         window->requestUpdate();
+     }
+@@ -132,12 +132,10 @@ public:
+             if (owner) emit owner->failed(QStringLiteral("Session-lock protocol is unavailable"));
+             if (owner) emit owner->stopped();
+         });
+-#if QT_VERSION < QT_VERSION_CHECK(6, 9, 0)
+         if (QGuiApplication::platformName().startsWith(QStringLiteral("wayland"))) {
+             manager.reset(new LockManager);
+             connect(manager.get(), &QWaylandClientExtension::activeChanged, this, [this] { acquire(); });
+         }
+-#endif
+     }
+     void acquire()
+     {
+@@ -200,7 +198,7 @@ void SessionLock::start()
+ {
+     if (isLocked() || isBusy()) return;
+     if (!d->manager) {
+-        emit failed(QStringLiteral("Session lock requires Wayland and Qt earlier than 6.9"));
++        emit failed(QStringLiteral("Session lock requires Wayland"));
+         emit stopped();
+         return;
+     }
+diff --git a/src/sessionlock.h b/src/sessionlock.h
+index 3b82b56..ece392b 100644
+--- a/src/sessionlock.h
++++ b/src/sessionlock.h
+@@ -3,7 +3,7 @@
+ // SPDX-License-Identifier: GPL-3.0-or-later
+ 
+ // Qt 原生窗口的 session-lock 适配；平台私有接口仅在实现中使用。
+-// 已验证 Qt 5.15 / 6.8；Qt >= 6.9 当前明确失败，不降级为普通全屏窗口。
++// 已验证 Qt 5.15 / 6.8；Qt >= 6.9 使用 updateExposure 通知原生暴露状态。
+ #pragma once
+ 
+ #include <QObject>
