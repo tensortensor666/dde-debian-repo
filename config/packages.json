@@ -739,6 +739,18 @@
           "find": "         xwayland,\n         treeland-wallpaper-factory,\n",
           "replace": "         xwayland,\n         accountsservice,\n         treeland-wallpaper-factory,\n",
           "count": 1
+        },
+        {
+          "file": "src/lockscreen/lockscreenmanager.cpp",
+          "find": "    if (!m_lockScreen || m_lockScreen->isLocked()) {\n",
+          "replace": "    if (!m_lockScreen || m_greeterProxy->isLocked()) {\n",
+          "count": 1
+        },
+        {
+          "file": "src/lockscreen/lockscreen.cpp",
+          "find": "void LockScreen::onExternalLock(WSessionLock *lock)\n{\n    if (isVisible()) {\n",
+          "replace": "void LockScreen::onExternalLock(WSessionLock *lock)\n{\n    if (isVisible() && m_greeterProxy->isLocked()) {\n",
+          "count": 1
         }
       ]
     },
