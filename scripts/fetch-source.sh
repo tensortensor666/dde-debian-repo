@@ -3,7 +3,7 @@
 #   fetch-source.sh <repo> <ref> <source> <target>
 #     repo   - owner/name on GitHub (e.g. linuxdeepin/dde-shell), or a full
 #              https:// URL for non-GitHub hosts (e.g. salsa.debian.org)
-#     ref    - branch or tag
+#     ref    - branch, tag, or commit SHA
 #     source - "git" (git clone) or "apt" (apt source, reserved for L0)
 set -euo pipefail
 
@@ -25,8 +25,16 @@ if [[ "$SOURCE" == "git" ]]; then
   fi
 
   echo "fetch-source: cloning ${REPO}@${REF}"
-  git clone --depth 1 --branch "$REF" --recurse-submodules \
-    "$URL" "$TARGET/.clone"
+  if [[ "$REF" =~ ^[0-9a-fA-F]{7,40}$ ]]; then
+    git init -q "$TARGET/.clone"
+    git -C "$TARGET/.clone" remote add origin "$URL"
+    git -C "$TARGET/.clone" fetch -q --depth 1 origin "$REF"
+    git -C "$TARGET/.clone" checkout -q --detach FETCH_HEAD
+    git -C "$TARGET/.clone" submodule update --init --recursive --depth 1
+  else
+    git clone --depth 1 --branch "$REF" --recurse-submodules \
+      "$URL" "$TARGET/.clone"
+  fi
 
   # Move everything including dotfiles into the target.
   shopt -s dotglob nullglob
