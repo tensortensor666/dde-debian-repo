@@ -11,6 +11,7 @@ FILE_MANAGER_OK=0
 WALLPAPER_OK=0
 APPEARANCE_OK=0
 AUDIO_OK=0
+CONTROL_CENTER_ACCOUNTS_OK=0
 
 as_user() {
   runuser -u "$USER_NAME" -- env \
@@ -146,6 +147,26 @@ echo "--- wallpapers ---"
 dpkg-query -W -f='${Package} ${Version} ${Status}\n' deepin-wallpapers 2>/dev/null || true
 find /usr/share/wallpapers/deepin -maxdepth 1 -type f -name '*.jpg' -printf '%f\n' 2>/dev/null | sort | head -20 || true
 
+if dpkg-query -W -f='${Status}' dde-control-center 2>/dev/null | grep -q 'install ok installed' \
+    && [ -f /usr/lib/x86_64-linux-gnu/dde-control-center/plugins_v1.1/accounts/accounts.so ]; then
+  CONTROL_CENTER_ACCOUNTS_LOG=$(mktemp)
+  chmod 0644 "$CONTROL_CENTER_ACCOUNTS_LOG"
+  pkill -u "$USER_NAME" -x dde-control-center 2>/dev/null || true
+  as_user timeout 10 env \
+    QT_QPA_PLATFORM=wayland \
+    QT_QUICK_BACKEND=software \
+    WAYLAND_DISPLAY=treeland.socket \
+    dde-control-center -s -m accounts -l accounts \
+    >"$CONTROL_CENTER_ACCOUNTS_LOG" 2>&1 || true
+  if grep -q 'dde\.dcc\.main' "$CONTROL_CENTER_ACCOUNTS_LOG" \
+      && ! grep -q '"accounts" : status .*"MainObjErr"' "$CONTROL_CENTER_ACCOUNTS_LOG"; then
+    CONTROL_CENTER_ACCOUNTS_OK=1
+  fi
+  echo "--- control center accounts ---"
+  grep -E '"accounts" : status' "$CONTROL_CENTER_ACCOUNTS_LOG" || true
+  rm -f "$CONTROL_CENTER_ACCOUNTS_LOG"
+fi
+
 echo "--- systemd units ---"
 systemctl is-active ddm.service treeland.service accounts-daemon.service || true
 
@@ -212,11 +233,16 @@ if (( AUDIO_OK == 1 )); then
 else
   echo "DDE_AUDIO_CHECK_RESULT=FAIL"
 fi
-if (( SESSION_OK == 1 && SHELL_OK == 1 && PLUGIN_OK == 1 && FILE_MANAGER_OK == 1 && WALLPAPER_OK == 1 && APPEARANCE_OK == 1 && AUDIO_OK == 1 )); then
+if (( CONTROL_CENTER_ACCOUNTS_OK == 1 )); then
+  echo "DDE_CONTROL_CENTER_ACCOUNTS_CHECK_RESULT=PASS"
+else
+  echo "DDE_CONTROL_CENTER_ACCOUNTS_CHECK_RESULT=FAIL"
+fi
+if (( SESSION_OK == 1 && SHELL_OK == 1 && PLUGIN_OK == 1 && FILE_MANAGER_OK == 1 && WALLPAPER_OK == 1 && APPEARANCE_OK == 1 && AUDIO_OK == 1 && CONTROL_CENTER_ACCOUNTS_OK == 1 )); then
   echo "DDE_SESSION_CHECK_RESULT=PASS"
 else
   echo "DDE_SESSION_CHECK_RESULT=FAIL"
 fi
 echo "=== DDE_SESSION_CHECK_END ==="
 
-(( SESSION_OK == 1 && SHELL_OK == 1 && PLUGIN_OK == 1 && FILE_MANAGER_OK == 1 && WALLPAPER_OK == 1 && APPEARANCE_OK == 1 && AUDIO_OK == 1 ))
+(( SESSION_OK == 1 && SHELL_OK == 1 && PLUGIN_OK == 1 && FILE_MANAGER_OK == 1 && WALLPAPER_OK == 1 && APPEARANCE_OK == 1 && AUDIO_OK == 1 && CONTROL_CENTER_ACCOUNTS_OK == 1 ))

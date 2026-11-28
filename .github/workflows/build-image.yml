@@ -175,6 +175,12 @@ jobs:
             echo "FAIL PipeWire 音频端点缺失或音效播放失败"
             BOOT_OK=0
           fi
+          if grep -q "DDE_CONTROL_CENTER_ACCOUNTS_CHECK_RESULT=PASS" boot.log; then
+            echo "PASS 设置中心账户页 QML 组件创建成功"
+          else
+            echo "FAIL 设置中心账户页 QML 组件创建失败（查看 boot.log 中的 DDE_CONTROL_CENTER_ACCOUNTS）"
+            BOOT_OK=0
+          fi
           [ "$BOOT_OK" -eq 1 ] || { echo "启动验证未通过"; exit 1; }
 
       - name: 上传启动日志（单独小文件，便于失败时快速取回）
