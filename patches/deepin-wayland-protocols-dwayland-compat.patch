@@ -136,3 +136,25 @@ index 0000000..937d435
 +    <request name="destroy" type="destructor"/>
 +  </interface>
 +</protocol>
+diff --git a/src/protocols/dde-shell.xml b/src/protocols/dde-shell.xml
+index 29a1deb..196c07c 100644
+--- a/src/protocols/dde-shell.xml
++++ b/src/protocols/dde-shell.xml
+@@ -53,6 +53,9 @@
+         <entry name="skipswitcher" value="1 &lt;&lt; 18"/>
+         <entry name="accept_focus" value="1 &lt;&lt; 19"/>
+         <entry name="modality" value="1 &lt;&lt; 20"/>
++        <entry name="two_split" value="1 &lt;&lt; 21"/>
++        <entry name="four_split" value="1 &lt;&lt; 22"/>
++        <entry name="no_split" value="1 &lt;&lt; 23"/>
+       </enum>
+ 
+       <enum name="property">
+@@ -66,6 +69,7 @@
+         <entry name="ShadowColor" value="1 &lt;&lt; 7"/>
+         <entry name="MouseInputAreaMargins" value="1 &lt;&lt; 8"/>
+         <entry name="WindowPixelRatio" value="1 &lt;&lt; 9"/>
++        <entry name="QuickTile" value="1 &lt;&lt; 10"/>
+       </enum>
+ 
+       <enum name="split_type">
