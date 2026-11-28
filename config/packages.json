@@ -862,9 +862,33 @@
           "find": "Breaks: dde-tray-loader (<= 2.0.44),\n",
           "replace": "",
           "count": 1
+        },
+        {
+          "file": "src/plugin-datetime/qml/RegionsChooserWindow.qml",
+          "find": "import org.deepin.dtk 1.0\n",
+          "replace": "import org.deepin.dtk 1.0\nimport org.deepin.dtk 1.0 as D\n",
+          "count": 1
+        },
+        {
+          "file": "src/plugin-datetime/qml/RegionsChooserWindow.qml",
+          "find": "view.delegate: MenuItem {\n",
+          "replace": "view.delegate: D.MenuItem {\n",
+          "count": 1
+        },
+        {
+          "file": "src/plugin-sound/qml/SpeakerPage.qml",
+          "find": "delegate: MenuItem {\n",
+          "replace": "delegate: D.MenuItem {\n",
+          "count": 2
+        },
+        {
+          "file": "src/plugin-sound/qml/MicrophonePage.qml",
+          "find": "delegate: MenuItem {\n",
+          "replace": "delegate: D.MenuItem {\n",
+          "count": 1
         }
       ],
-      "_note": "控制中心。forky 把我们需要的私有库都补齐了（libdareader/libdeepin-pw-check 自建）。qt6-wayland-dev-tools 已并入 qt6-wayland-dev → source_fix。Qt 6.11 下显式使用 DTK Slider/ItemDelegate，避免 Qt Quick Controls 遮蔽 DTK 属性；补充 QtMultimedia QML 运行时供动态壁纸预览使用。deepin-security-loader 无源 → 删 Depends。屏保预览与超时设置依赖完整 deepin-screensaver D-Bus 后端。",
+      "_note": "控制中心。forky 把我们需要的私有库都补齐了（libdareader/libdeepin-pw-check 自建）。qt6-wayland-dev-tools 已并入 qt6-wayland-dev → source_fix。Qt 6.11 下显式使用 DTK Slider/ItemDelegate/MenuItem，避免 Qt Quick Controls 遮蔽 DTK 属性；补充 QtMultimedia QML 运行时供动态壁纸预览使用。deepin-security-loader 无源 → 删 Depends。屏保预览与超时设置依赖完整 deepin-screensaver D-Bus 后端。",
       "source_patches": [
         "patches/dde-control-center-systemd-pkgconfig.patch",
         "patches/dde-control-center-forky-build.patch",
