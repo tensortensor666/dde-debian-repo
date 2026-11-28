@@ -250,6 +250,9 @@
       "source": "git",
       "enabled": true,
       "depends": [],
+      "source_patches": [
+        "patches/deepin-wayland-protocols-dwayland-compat.patch"
+      ],
       "_note": "DWayland 与 Treeland 输出客户端所需的 Deepin 私有 Wayland 协议；forky 无对应包。"
     },
     {
@@ -873,13 +876,13 @@
         {
           "file": "src/CMakeLists.txt",
           "find": "if (QT_DESIRED_VERSION MATCHES 6 AND Qt6_VERSION VERSION_GREATER_EQUAL 6.10)\n    find_package(Qt6 REQUIRED COMPONENTS GuiPrivate)\nendif()\n",
-          "replace": "if (QT_DESIRED_VERSION MATCHES 6 AND Qt6_VERSION VERSION_GREATER_EQUAL 6.10)\n    get_target_property(_qt_gui_include_dirs Qt6::Gui INTERFACE_INCLUDE_DIRECTORIES)\n    foreach(_qt_include ${_qt_gui_include_dirs})\n        if(IS_DIRECTORY \"${_qt_include}\")\n            file(GLOB _qt_versions \"${_qt_include}/*/*\")\n            foreach(_qt_version ${_qt_versions})\n                if(IS_DIRECTORY \"${_qt_version}\")\n                    include_directories(\"${_qt_version}\")\n                    file(GLOB _qt_modules \"${_qt_version}/*\")\n                    foreach(_qt_module ${_qt_modules})\n                        if(IS_DIRECTORY \"${_qt_module}\")\n                            include_directories(\"${_qt_module}\")\n                        endif()\n                    endforeach()\n                endif()\n            endforeach()\n        endif()\n    endforeach()\nendif()\n",
+          "replace": "if (QT_DESIRED_VERSION MATCHES 6 AND Qt6_VERSION VERSION_GREATER_EQUAL 6.10)\n    find_package(Qt6 REQUIRED COMPONENTS GuiPrivate WaylandClientPrivate)\nendif()\n",
           "count": 1
         },
         {
           "file": "src/CMakeLists.txt",
           "find": "if (QT_DESIRED_VERSION MATCHES 6)\n    list(APPEND LINK_LIBS Qt${QT_DESIRED_VERSION}::GuiPrivate)\nelse()\n    list(APPEND LINK_LIBS Qt${QT_DESIRED_VERSION}::X11Extras)\nendif()\n",
-          "replace": "if (QT_DESIRED_VERSION MATCHES 5)\n    list(APPEND LINK_LIBS Qt${QT_DESIRED_VERSION}::X11Extras)\nendif()\n",
+          "replace": "if (QT_DESIRED_VERSION MATCHES 6)\n    list(APPEND LINK_LIBS Qt${QT_DESIRED_VERSION}::GuiPrivate)\nelse()\n    list(APPEND LINK_LIBS Qt${QT_DESIRED_VERSION}::X11Extras)\nendif()\n",
           "count": 1
         },
         {

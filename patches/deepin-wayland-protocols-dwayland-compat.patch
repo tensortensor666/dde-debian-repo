@@ -1,0 +1,138 @@
+diff --git a/src/CMakeLists.txt b/src/CMakeLists.txt
+index bfea2b4..94cf73a 100644
+--- a/src/CMakeLists.txt
++++ b/src/CMakeLists.txt
+@@ -10,6 +10,7 @@ install(FILES
+     protocols/dpms.xml
+     protocols/dde-restrict.xml
+     protocols/dde-seat.xml
++    protocols/dde-globalproperty.xml
+     protocols/dde-security.xml
+     protocols/dde-shell.xml
+     protocols/dde-xwayland-coordinate-v1.xml
+diff --git a/src/protocols/client-management.xml b/src/protocols/client-management.xml
+index 4aac799..fb85425 100644
+--- a/src/protocols/client-management.xml
++++ b/src/protocols/client-management.xml
+@@ -46,74 +46,34 @@
+         <arg name="states" type="array" summary="windows information"/>
+     </event>
+ 
+-    <request name="get_window_from_point">
+-        <description summary="request window id from point">
+-            Request window id at the position where cursor pointed.
++    <request name="capture_window_image">
++        <description summary="capture an image of a window">
++            Capture the window image into the supplied shared-memory buffer.
+         </description>
++        <arg name="window_id" type="int"/>
++        <arg name="buffer" type="object" interface="wl_buffer"/>
+     </request>
+ 
+-    <event name="window_from_point">
+-        <description summary="window id from point">
+-            Window id at the position where cursor pointed.
+-        </description>
+-        <arg name="window_id" type="uint" summary="window id"/>
++    <event name="capture_callback" since="1">
++        <description summary="window image capture completed"/>
++        <arg name="window_id" type="int"/>
++        <arg name="succeed" type="int"/>
++        <arg name="buffer" type="object" interface="wl_buffer"/>
+     </event>
+ 
+-    <request name="show_split_menu">
+-        <description summary="show split menu">
+-            Show split menu.
+-        </description>
+-        <arg name="x" type="int" summary="botton x pos"/>
+-        <arg name="y" type="int" summary="botton y pos"/>
+-        <arg name="width" type="int" summary="botton width"/>
+-        <arg name="height" type="int" summary="botton height"/>
+-        <arg name="wid" type="uint" summary="window id"/>
+-    </request>
+-
+-    <request name="hide_split_menu">
+-        <description summary="hide split menu">
+-            Hide split menu.
+-        </description>
+-        <arg name="delay" type="int" summary="whether to delay hiding"/>
+-    </request>
+-
+-    <request name="get_all_window_id">
+-        <description summary="get all window id">
+-            Request window id of all clients, will notify by "all_window_id" event.
+-        </description>
++    <request name="split_window">
++        <description summary="split a window"/>
++        <arg name="uuid" type="string"/>
++        <arg name="split_type" type="int"/>
+     </request>
+ 
+-    <event name="all_window_id">
+-        <description summary="all window id">
+-            Window id of all clients.
+-        </description>
+-        <arg name="id_array" type="array" summary="window id array"/>
++    <event name="split_change" since="1">
++        <description summary="window split state changed"/>
++        <arg name="uuid" type="string"/>
++        <arg name="splitable" type="uint"/>
+     </event>
+ 
+-    <request name="get_specific_window_state">
+-        <description summary="Request state of specific window">
+-            Request state of specific window.
+-        </description>
+-        <arg name="window_id" type="uint" summary="specific window id"/>
+-    </request>
+-
+-    <event name="specific_window_state">
+-        <description summary="specific window state">
+-            Window infomation such as pid/window_id/property.
+-        </description>
+-        <arg name="pid" type="int" summary="process id"/>
+-        <arg name="window_id" type="uint" summary="window id"/>
+-        <arg name="resource_name" type="string" summary="resource name"/>
+-        <arg name="x" type="int" summary="window position"/>
+-        <arg name="y" type="int" summary="window position"/>
+-        <arg name="width" type="int" summary="window size"/>
+-        <arg name="height" type="int" summary="window size"/>
+-        <arg name="is_minimized" type="int" summary="is minimized"/>
+-        <arg name="is_fullscreen" type="int" summary="is fullscreen"/>
+-        <arg name="is_active" type="int" summary="is_active"/>
+-        <arg name="splitable" type="int" summary="splitable"/>
+-        <arg name="uuid" type="string" summary="window uuid"/>
+-    </event>
++    <request name="destroy" type="destructor"/>
+ 
+ </interface>
+ </protocol>
+diff --git a/src/protocols/dde-globalproperty.xml b/src/protocols/dde-globalproperty.xml
+new file mode 100644
+index 0000000..937d435
+--- /dev/null
++++ b/src/protocols/dde-globalproperty.xml
+@@ -0,0 +1,22 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<protocol name="dde_globalproperty">
++  <interface name="dde_globalproperty" version="1">
++    <description summary="Deepin global window property">
++      Set and get global properties associated with a Wayland surface.
++    </description>
++
++    <request name="set_property">
++      <arg name="module" type="string"/>
++      <arg name="function" type="string"/>
++      <arg name="surface" type="object" interface="wl_surface"/>
++      <arg name="type" type="int"/>
++      <arg name="data" type="string"/>
++    </request>
++
++    <request name="get_property">
++      <arg name="data" type="string"/>
++    </request>
++
++    <request name="destroy" type="destructor"/>
++  </interface>
++</protocol>
