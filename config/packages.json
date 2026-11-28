@@ -867,7 +867,7 @@
         {
           "file": "debian/control",
           "find": " xscreensaver-gl-extra,\n qml6-module-qtquick | qml-module-qtquick2,\n",
-          "replace": " xscreensaver-gl-extra,\n qml6-module-qtquick | qml-module-qtquick2,\n qml6-module-qtlabs-platform | qml-module-qt-labs-platform,\n",
+          "replace": " xscreensaver-gl-extra,\n qml6-module-qtquick | qml-module-qtquick2,\n qml6-module-qt-labs-platform | qml-module-qt-labs-platform,\n",
           "count": 1
         },
         {
