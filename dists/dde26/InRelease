@@ -1,0 +1,37 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: dde-debian
+Label: DDE for Debian
+Suite: forky
+Codename: dde26
+Date: Sat, 28 Nov 2026 23:52:39 UTC
+Architectures: amd64
+Components: main
+Description: Deepin Desktop Environment rebuilt for Debian forky (14, testing)
+MD5Sum:
+ 328cc8494e800cfe9e641c5571f9b62b 142596 main/binary-amd64/Packages
+ c30b1c61b1f1319b9b108c101930807e 39054 main/binary-amd64/Packages.gz
+ e75d170f8078dd4b03adc833c9fe8b9d 171 main/binary-amd64/Release
+SHA1:
+ d3099b867c20d9dc44eefdd4f7a7a4e9767dbc55 142596 main/binary-amd64/Packages
+ f915c9669b322c9b7ce0159eb7261c6912613518 39054 main/binary-amd64/Packages.gz
+ 12a3dddf9fd8ae621b2f34a3f920d23a651db715 171 main/binary-amd64/Release
+SHA256:
+ 3b21451eca70d1f4d08f5926b2b3b175e6136edeed88a318482dd5086787fb05 142596 main/binary-amd64/Packages
+ d75a7bfe948bd0ed821243ce73f642a7737b29105635f1735e632e28bbef0ebe 39054 main/binary-amd64/Packages.gz
+ fa32ced2315e8812c8f12d075106fb04c1fdd0fb49e7174933f4bf38d2b7de14 171 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEE2OtTc4jKf+wqWkwAY98cRgnqlOAFAmsLaUcACgkQY98cRgnq
+lOBF7gv/fB5qRiSv36CJdv6aV7bK2S64ThNBH+0GXuuALgBOwDd0ZZaQfmCkeCpK
+5LcNTcMx7EhqHkLBmls0z8NvKxFgx1IrlzfN+n1CboBcq7K04pd2l0coJMHqcIaQ
+NU/mgr1nxdW5HO7ryvUXZ2Lg210xX+zraO4rF791MgGMO4UIKtGmpz2w6wPvmamq
+oNs1J+buAi/TsfW9opqF2pS/cRnqn56Kz2bxYEH0hZ0zhToAhZu2uqeCxxnqh7NM
+JSSBcW/rxTRlpKKtplZFDTg7EQ5CHbybzRjh3mziafCADsBYn95l+eKYU7a0hQEP
+dlun7MUANS9LbHYypIJlgJmoLL8REnlOc6q0IZggXQh2gWiEmBbr7PDgR8TItReB
+qnRjZRre5JSjRnlCpTI5UenW4DinXi+Ztjz45siUfsls+Qz8ze1hEL/NzPbo0Swo
+gf0k9DCAdKdaagFvAiTpphRz9Yz5Yfbe6QMgMkm+jiGD/GAV3psgzddEKLLynIOq
+PNtpmej/
+=ONKl
+-----END PGP SIGNATURE-----
