@@ -12,6 +12,9 @@ WALLPAPER_OK=0
 APPEARANCE_OK=0
 AUDIO_OK=0
 CONTROL_CENTER_ACCOUNTS_OK=0
+DISPLAY1_OK=0
+MULTIMEDIA_OK=0
+SETTINGS_MODULES_OK=0
 
 as_user() {
   runuser -u "$USER_NAME" -- env \
@@ -73,6 +76,29 @@ while (( SECONDS < deadline )); do
   fi
   sleep 2
 done
+
+deadline=$((SECONDS + 60))
+while (( SECONDS < deadline )); do
+  if (( DISPLAY1_OK == 0 )) \
+      && as_user systemctl --user is-active --quiet dde-display-daemon.service \
+      && as_user busctl --user get-property org.deepin.dde.Display1 \
+        /org/deepin/dde/Display1 org.deepin.dde.Display1 DisplayMode >/dev/null 2>&1 \
+      && as_user timeout 10 dde_wloutput get 2>/dev/null | grep -q . \
+      && as_user timeout 10 busctl --user call org.deepin.dde.KWayland1 \
+        /org/deepin/dde/KWayland1/Output org.deepin.dde.KWayland1.Output ListOutput \
+        2>/dev/null | grep -qv '^\[ *\]$'; then
+    DISPLAY1_OK=1
+  fi
+  if (( DISPLAY1_OK == 1 )); then
+    break
+  fi
+  sleep 2
+done
+
+if dpkg-query -W -f='${Status}' qml6-module-qtmultimedia 2>/dev/null \
+    | grep -q 'install ok installed'; then
+  MULTIMEDIA_OK=1
+fi
 
 if (( AUDIO_OK == 1 )); then
   if ! as_user timeout 15 pw-play /usr/share/sounds/deepin/stereo/desktop-login.wav; then
@@ -151,7 +177,8 @@ if dpkg-query -W -f='${Status}' dde-control-center 2>/dev/null | grep -q 'instal
     && [ -f /usr/lib/x86_64-linux-gnu/dde-control-center/plugins_v1.1/accounts/accounts.so ]; then
   CONTROL_CENTER_ACCOUNTS_LOG=$(mktemp)
   chmod 0644 "$CONTROL_CENTER_ACCOUNTS_LOG"
-  pkill -u "$USER_NAME" -x dde-control-center 2>/dev/null || true
+  pids=$(pgrep -u "$USER_NAME" -f '^/usr/libexec/deepin/dde-control-center' || true)
+  [ -z "$pids" ] || kill $pids
   as_user timeout 10 env \
     QT_QPA_PLATFORM=wayland \
     QT_QUICK_BACKEND=software \
@@ -165,10 +192,52 @@ if dpkg-query -W -f='${Status}' dde-control-center 2>/dev/null | grep -q 'instal
   echo "--- control center accounts ---"
   grep -E '"accounts" : status' "$CONTROL_CENTER_ACCOUNTS_LOG" || true
   rm -f "$CONTROL_CENTER_ACCOUNTS_LOG"
+
+  CONTROL_CENTER_MODULES_LOG=$(mktemp)
+  chmod 0644 "$CONTROL_CENTER_MODULES_LOG"
+  pids=$(pgrep -u "$USER_NAME" -f '^/usr/libexec/deepin/dde-control-center' || true)
+  [ -z "$pids" ] || kill $pids
+  as_user timeout 12 env \
+    QT_QPA_PLATFORM=wayland \
+    QT_QUICK_BACKEND=software \
+    WAYLAND_DISPLAY=treeland.socket \
+    XAUTHORITY="/run/user/$USER_UID/treeland-xauthority" \
+    DISPLAY=:1 \
+    dde-control-center -s -p system/display \
+    >"$CONTROL_CENTER_MODULES_LOG" 2>&1 || true
+  SETTINGS_MODULES_OK=1
+  for module in accounts display sound datetime personalization; do
+    if ! grep -q "\"$module\" : status .*\"MetaDataEnd\"" "$CONTROL_CENTER_MODULES_LOG"; then
+      echo "Settings module metadata missing: $module"
+      SETTINGS_MODULES_OK=0
+    fi
+  done
+  if grep -q 'component create main object error' "$CONTROL_CENTER_MODULES_LOG" \
+      || grep -Eq 'Cannot assign to non-existent property|is not a type|Type .* unavailable|ReferenceError' "$CONTROL_CENTER_MODULES_LOG"; then
+    SETTINGS_MODULES_OK=0
+  fi
+  echo "--- control center modules ---"
+  grep -E 'component create main object error|Cannot assign to non-existent property|is not a type|Type .* unavailable|ReferenceError' \
+    "$CONTROL_CENTER_MODULES_LOG" || true
+  rm -f "$CONTROL_CENTER_MODULES_LOG"
 fi
 
 echo "--- systemd units ---"
 systemctl is-active ddm.service treeland.service accounts-daemon.service || true
+as_user systemctl --user is-active dde-display-daemon.service \
+  dde-wloutput-daemon.service 2>&1 || true
+
+echo "--- Wayland Display1 ---"
+dpkg-query -W -f='${Package} ${Version} ${Status}\n' dde-display-daemon \
+  dde-wloutput dde-wloutput-daemon 2>/dev/null || true
+as_user timeout 10 dde_wloutput get 2>&1 || true
+as_user busctl --user get-property org.deepin.dde.Display1 \
+  /org/deepin/dde/Display1 org.deepin.dde.Display1 DisplayMode 2>&1 || true
+as_user busctl --user call org.deepin.dde.KWayland1 \
+  /org/deepin/dde/KWayland1/Output org.deepin.dde.KWayland1.Output ListOutput 2>&1 || true
+
+echo "--- Settings multimedia dependency ---"
+dpkg-query -W -f='${Package} ${Version} ${Status}\n' qml6-module-qtmultimedia 2>/dev/null || true
 
 echo "--- logind sessions ---"
 loginctl list-sessions --no-legend || true
@@ -238,11 +307,26 @@ if (( CONTROL_CENTER_ACCOUNTS_OK == 1 )); then
 else
   echo "DDE_CONTROL_CENTER_ACCOUNTS_CHECK_RESULT=FAIL"
 fi
-if (( SESSION_OK == 1 && SHELL_OK == 1 && PLUGIN_OK == 1 && FILE_MANAGER_OK == 1 && WALLPAPER_OK == 1 && APPEARANCE_OK == 1 && AUDIO_OK == 1 && CONTROL_CENTER_ACCOUNTS_OK == 1 )); then
+if (( DISPLAY1_OK == 1 )); then
+  echo "DDE_DISPLAY1_CHECK_RESULT=PASS"
+else
+  echo "DDE_DISPLAY1_CHECK_RESULT=FAIL"
+fi
+if (( MULTIMEDIA_OK == 1 )); then
+  echo "DDE_SETTINGS_MULTIMEDIA_CHECK_RESULT=PASS"
+else
+  echo "DDE_SETTINGS_MULTIMEDIA_CHECK_RESULT=FAIL"
+fi
+if (( SETTINGS_MODULES_OK == 1 )); then
+  echo "DDE_SETTINGS_MODULES_CHECK_RESULT=PASS"
+else
+  echo "DDE_SETTINGS_MODULES_CHECK_RESULT=FAIL"
+fi
+if (( SESSION_OK == 1 && SHELL_OK == 1 && PLUGIN_OK == 1 && FILE_MANAGER_OK == 1 && WALLPAPER_OK == 1 && APPEARANCE_OK == 1 && AUDIO_OK == 1 && CONTROL_CENTER_ACCOUNTS_OK == 1 && DISPLAY1_OK == 1 && MULTIMEDIA_OK == 1 && SETTINGS_MODULES_OK == 1 )); then
   echo "DDE_SESSION_CHECK_RESULT=PASS"
 else
   echo "DDE_SESSION_CHECK_RESULT=FAIL"
 fi
 echo "=== DDE_SESSION_CHECK_END ==="
 
-(( SESSION_OK == 1 && SHELL_OK == 1 && PLUGIN_OK == 1 && FILE_MANAGER_OK == 1 && WALLPAPER_OK == 1 && APPEARANCE_OK == 1 && AUDIO_OK == 1 && CONTROL_CENTER_ACCOUNTS_OK == 1 ))
+(( SESSION_OK == 1 && SHELL_OK == 1 && PLUGIN_OK == 1 && FILE_MANAGER_OK == 1 && WALLPAPER_OK == 1 && APPEARANCE_OK == 1 && AUDIO_OK == 1 && CONTROL_CENTER_ACCOUNTS_OK == 1 && DISPLAY1_OK == 1 && MULTIMEDIA_OK == 1 && SETTINGS_MODULES_OK == 1 ))

@@ -1,0 +1,193 @@
+diff --git a/Makefile b/Makefile
+index 02a5fa1..b318d43 100644
+--- a/Makefile
++++ b/Makefile
+@@ -18,6 +18,9 @@ startdde:
+ fix-xauthority-perm:
+ 	env GOPATH="${CURDIR}/${GOPATH_DIR}:${GOPATH}" ${GOBUILD} -o fix-xauthority-perm ${GOPKG_PREFIX}/cmd/fix-xauthority-perm
+ 
++display-daemon:
++	env GOPATH="${CURDIR}/${GOPATH_DIR}:${GOPATH}" ${GOBUILD} -o dde-display-daemon ${GOPKG_PREFIX}/cmd/wl_display_daemon
++
+ out/locale/%/LC_MESSAGES/startdde.mo: misc/po/%.po
+ 	mkdir -p $(@D)
+ 	msgfmt -o $@ $<
+@@ -64,10 +67,11 @@ clean:
+ 	rm -rf ${GOPATH_DIR}
+ 	rm -f startdde
+ 	rm -f fix-xauthority-perm
++	rm -f dde-display-daemon
+ 
+ rebuild: clean build
+ 
+ check_code_quality: prepare
+ 	env GOPATH="${CURDIR}/${GOPATH_DIR}:${GOPATH}" go vet ${GOPKG_PREFIX}
+ 
+-.PHONY: startdde
++.PHONY: startdde display-daemon
+diff --git a/debian/changelog b/debian/changelog
+index 8ee8b5b..6148ad5 100644
+--- a/debian/changelog
++++ b/debian/changelog
+@@ -1,3 +1,9 @@
++startdde (6.1.6+wb1) forky; urgency=medium
++
++  * Package the Wayland Display1 daemon separately from the X11 session starter.
++
++ -- DDE Forky Maintainer <dde-forky@localhost> Sun, 29 Nov 2026 05:30:00 +0800
++
+ startdde (6.1.6) unstable; urgency=medium
+ 
+   * feat: 去掉qt5相关依赖
+diff --git a/debian/control b/debian/control
+index 681daab..bb49279 100644
+--- a/debian/control
++++ b/debian/control
+@@ -23,27 +23,15 @@ Build-Depends:
+ Standards-Version: 4.5.1
+ Homepage: http://github.com/linuxdeepin/startdde
+ 
+-Package: startdde
++Package: dde-display-daemon
+ Architecture: any
+-Provides:
+- x-session-manager,
+ Depends:
+- dde-api,
+- dde-daemon (>> 3.24.1+),
+- deepin-desktop-schemas (>> 5.2.0+),
+- deepin-proxy,
+- gnome-keyring,
+- libpam-gnome-keyring,
+- procps,
+- xinput,
+- redshift,
+- dde-appearance,
++ dde-daemon,
++ dde-wloutput,
++ dde-wloutput-daemon,
++ deepin-desktop-schemas,
+  ${misc:Depends},
+  ${shlibs:Depends},
+-Conflicts:
+- deepin-session,
+- deepin-wm-switcher,
+-Breaks:
+- deepin-desktop-schemas(<= 5.8.44),
+-Description: start deepin desktop environment
+- starter of deepin desktop environment.
++Description: Wayland display configuration service for DDE
++ Provides the session-bus org.deepin.dde.Display1 service used by the DDE
++ Control Center on Treeland.
+diff --git a/debian/dde-display-daemon.service b/debian/dde-display-daemon.service
+new file mode 100644
+index 0000000..068d38e
+--- /dev/null
++++ b/debian/dde-display-daemon.service
+@@ -0,0 +1,15 @@
++[Unit]
++Description=DDE Wayland Display Service
++PartOf=dde-session-core.target
++Before=dde-session-core.target
++After=dde-session-pre.target
++ConditionEnvironment=XDG_SESSION_TYPE=wayland
++
++[Service]
++Type=dbus
++BusName=org.deepin.dde.Display1
++ExecStartPre=/bin/sh -c 'test -n "$WAYLAND_DISPLAY" && test -S "$XDG_RUNTIME_DIR/$WAYLAND_DISPLAY" && test -r "$XAUTHORITY" && test -n "$DISPLAY"'
++ExecStartPre=/bin/sh -c 'timeout 15 gdbus call --session --dest org.deepin.dde.KWayland1 --object-path /org/deepin/dde/KWayland1/Output --method org.deepin.dde.KWayland1.Output.ListOutput >/dev/null'
++ExecStart=/usr/libexec/dde-display-daemon
++Restart=on-failure
++RestartSec=1
+diff --git a/debian/install b/debian/install
+deleted file mode 100644
+index 73752c9..0000000
+--- a/debian/install
++++ /dev/null
+@@ -1 +0,0 @@
+-usr
+diff --git a/debian/manpages b/debian/manpages
+deleted file mode 100644
+index a16d098..0000000
+--- a/debian/manpages
++++ /dev/null
+@@ -1,2 +0,0 @@
+-debian/startdde.1
+-debian/deepin-fix-xauthority-perm.1
+diff --git a/debian/postinst b/debian/postinst
+deleted file mode 100644
+index 236b00a..0000000
+--- a/debian/postinst
++++ /dev/null
+@@ -1,32 +0,0 @@
+-#!/bin/sh
+-set -e
+-# postinst script 
+-# see: dh_installdeb(1)
+-#DEBHELPER#
+-xsOptsFile=/etc/X11/Xsession.options
+-
+-case "$1" in
+-    configure)
+-
+-	update-alternatives --install /usr/bin/x-session-manager x-session-manager \
+-        /usr/bin/startdde 90
+-	if [ -f $xsOptsFile ];then
+-		sed -i '/^use-ssh-agent/d' $xsOptsFile
+-		if ! grep '^no-use-ssh-agent' $xsOptsFile >/dev/null; then
+-			echo no-use-ssh-agent >> $xsOptsFile
+-		fi
+-	fi
+-
+-	;;
+-    abort-upgrade|abort-remove|abort-deconfigure)
+-	;;
+-    *)
+-
+-	exit 1
+-	;;
+-esac
+-
+-exit 0
+-
+-
+-
+diff --git a/debian/prerm b/debian/prerm
+deleted file mode 100644
+index 326fa0a..0000000
+--- a/debian/prerm
++++ /dev/null
+@@ -1,12 +0,0 @@
+-#! /bin/sh
+-set -e
+-
+-#DEBHELPER#
+-
+-case "$1" in
+-    remove|deconfigure|failed-upgrade)
+-	update-alternatives --remove x-session-mananger \
+-	    /usr/bin/startdde
+-	;;
+-esac
+-
+diff --git a/debian/rules b/debian/rules
+index 10a5d8b..0a2af59 100755
+--- a/debian/rules
++++ b/debian/rules
+@@ -18,8 +18,14 @@ endif
+ override_dh_shlibdeps:
+ 	dh_shlibdeps --dpkg-shlibdeps-params=--ignore-missing-info
+ 
++override_dh_auto_build:
++	$(MAKE) prepare display-daemon
++
+ override_dh_auto_install:
+-	dh_auto_install --destdir=debian/tmp
++	install -Dm755 dde-display-daemon debian/dde-display-daemon/usr/libexec/dde-display-daemon
++	install -Dm644 debian/dde-display-daemon.service debian/dde-display-daemon/usr/lib/systemd/user/dde-display-daemon.service
++	install -d -m755 debian/dde-display-daemon/usr/lib/systemd/user/dde-session-core.target.wants
++	ln -s ../dde-display-daemon.service debian/dde-display-daemon/usr/lib/systemd/user/dde-session-core.target.wants/dde-display-daemon.service
+ 
+ ifeq ($(DEB_BUILD_ARCH),sw_64)
+ override_dh_strip:

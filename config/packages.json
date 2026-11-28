@@ -244,16 +244,89 @@
       ]
     },
     {
+      "name": "deepin-wayland-protocols",
+      "repo": "linuxdeepin/deepin-wayland-protocols",
+      "ref": "4e1996e53714a897068dee4e1e9f670ed339ba9c",
+      "source": "git",
+      "enabled": true,
+      "depends": [],
+      "_note": "DWayland 与 Treeland 输出客户端所需的 Deepin 私有 Wayland 协议；forky 无对应包。"
+    },
+    {
+      "name": "dwayland",
+      "repo": "linuxdeepin/dwayland",
+      "ref": "8554fb4deeea106f95dc5441e97d7a6dc7680405",
+      "source": "git",
+      "enabled": true,
+      "depends": [
+        "deepin-wayland-protocols"
+      ],
+      "_note": "Qt5 Wayland 客户端库；dde-wloutput 与 KWayland1 输出提供器的构建依赖。固定 Deepin 协议兼容版本。"
+    },
+    {
+      "name": "dde-wloutput",
+      "repo": "linuxdeepin/dde-wloutput",
+      "ref": "1431ca7cb77ff6bbe9e55f719ba316fbc06290d6",
+      "source": "git",
+      "enabled": true,
+      "depends": [
+        "dwayland"
+      ],
+      "source_patches": [
+        "patches/dde-wloutput-qt5-dev.patch"
+      ],
+      "_note": "Treeland 的 Display1 输出查询/设置命令；上游 Debian control 漏列 qtbase5-dev。"
+    },
+    {
+      "name": "dde-wloutput-daemon",
+      "repo": "linuxdeepin/dde-wloutput-daemon",
+      "ref": "441486365c5896d17a5d88112ccafa59e7b5fb89",
+      "source": "git",
+      "enabled": true,
+      "depends": [
+        "dwayland"
+      ],
+      "source_patches": [
+        "patches/dde-wloutput-daemon-no-dtk.patch"
+      ],
+      "_note": "提供 org.deepin.dde.KWayland1.Output 列表与亮度接口；移除不必要的 DTK 日志依赖以适配 DTK6 栈。"
+    },
+    {
+      "name": "startdde",
+      "repo": "linuxdeepin/startdde",
+      "ref": "eacff2668eb555a6ab71944b232d5c01814484e1",
+      "source": "git",
+      "enabled": true,
+      "depends": [
+        "dde-api",
+        "dde-daemon",
+        "deepin-desktop-schemas",
+        "dde-wloutput",
+        "dde-wloutput-daemon"
+      ],
+      "source_patches": [
+        "patches/startdde-display-daemon.patch"
+      ],
+      "_note": "仅打包 wl_display_daemon 为 dde-display-daemon，在 Treeland 用户会话注册完整 session-bus Display1；不安装 X11 startdde 及其 gnome-keyring 依赖。"
+    },
+    {
       "name": "dde-session",
       "repo": "linuxdeepin/dde-session",
       "ref": "master",
       "source": "git",
       "enabled": true,
       "depends": [
-        "dtkcore"
+        "dtkcore",
+        "startdde"
       ],
       "_note": "会话启动器。treeland.desktop / treeland-user.desktop 的 Exec 就是 /usr/bin/dde-session —— 没有它会话起不来。依赖 libcap-ng/libsecret/libsystemd/libx11 等，forky 全有。 摘掉 forky 无法提供的运行时依赖（dde-session-shell 是 Qt5/lightdm 老锁屏；deepin-security-loader/lastore-daemon 在 GitHub 无源或依赖已删的老包名）。",
       "source_fixes": [
+        {
+          "file": "debian/control",
+          "find": "Depends:\n jq,",
+          "replace": "Depends:\n dde-display-daemon,\n jq,",
+          "count": 1
+        },
         {
           "file": "debian/control",
           "find": " deepin-security-loader,\n",
@@ -732,12 +805,18 @@
         },
         {
           "file": "debian/control",
+          "find": " qml6-module-qt-labs-qmlmodels,\n",
+          "replace": " qml6-module-qt-labs-qmlmodels,\n qml6-module-qtmultimedia,\n",
+          "count": 2
+        },
+        {
+          "file": "debian/control",
           "find": "Breaks: dde-tray-loader (<= 2.0.44),\n",
           "replace": "",
           "count": 1
         }
       ],
-      "_note": "控制中心。forky 把我们需要的私有库都补齐了（libdareader/libdeepin-pw-check 自建）。qt6-wayland-dev-tools 已并入 qt6-wayland-dev → source_fix。 另：forky 无 systemd.pc → patch；Qt 6.11 下关掉 ENABLE_WARNINGS_AS_ERRORS 和 BUILD_TESTING（测试代码用旧 API）。 deepin-security-loader 无源 → 删 Depends。",
+      "_note": "控制中心。forky 把我们需要的私有库都补齐了（libdareader/libdeepin-pw-check 自建）。qt6-wayland-dev-tools 已并入 qt6-wayland-dev → source_fix。Qt 6.11 下显式使用 DTK Slider/ItemDelegate，避免 Qt Quick Controls 遮蔽 DTK 属性；补充 QtMultimedia QML 运行时供动态壁纸预览使用。deepin-security-loader 无源 → 删 Depends。",
       "source_patches": [
         "patches/dde-control-center-systemd-pkgconfig.patch",
         "patches/dde-control-center-forky-build.patch",

@@ -1,9 +1,186 @@
 diff --git a/src/plugin-accounts/qml/CustomAvatarCropper.qml b/src/plugin-accounts/qml/CustomAvatarCropper.qml
+index 063fcbe..f7379bb 100644
 --- a/src/plugin-accounts/qml/CustomAvatarCropper.qml
 +++ b/src/plugin-accounts/qml/CustomAvatarCropper.qml
-@@ -193,4 +193,4 @@ Control {
+@@ -193 +193 @@ Control {
 -        Slider {
 +        D.Slider {
-             id: scaleSlider
-             Accessible.id: "CustomAvatarCropper_Slider"
-             from: 1.0
+@@ -201 +201 @@ Control {
+-            handleType: Slider.HandleType.ArrowBottom
++            handleType: D.Slider.HandleType.ArrowBottom
+diff --git a/src/plugin-commoninfo/qml/BootPage.qml b/src/plugin-commoninfo/qml/BootPage.qml
+index 07e4a9e..a085ba9 100644
+--- a/src/plugin-commoninfo/qml/BootPage.qml
++++ b/src/plugin-commoninfo/qml/BootPage.qml
+@@ -8,0 +9 @@ import org.deepin.dtk 1.0
++import org.deepin.dtk 1.0 as D
+@@ -767 +768 @@ DccObject {
+-                    delegate: ItemDelegate {
++                    delegate: D.ItemDelegate {
+diff --git a/src/plugin-datetime/qml/RegionFormatDialog.qml b/src/plugin-datetime/qml/RegionFormatDialog.qml
+index f630bfe..3f36048 100644
+--- a/src/plugin-datetime/qml/RegionFormatDialog.qml
++++ b/src/plugin-datetime/qml/RegionFormatDialog.qml
+@@ -234 +234 @@ Loader {
+-                        ItemDelegate {
++                        D.ItemDelegate {
+diff --git a/src/plugin-display/qml/DisplayMain.qml b/src/plugin-display/qml/DisplayMain.qml
+index c8e8587..788bfad 100644
+--- a/src/plugin-display/qml/DisplayMain.qml
++++ b/src/plugin-display/qml/DisplayMain.qml
+@@ -624 +624 @@ DccObject {
+-        Slider {
++        D.Slider {
+@@ -1108 +1108 @@ DccObject {
+-                Slider {
++                D.Slider {
+diff --git a/src/plugin-dock/qml/DockMain.qml b/src/plugin-dock/qml/DockMain.qml
+index 32637ad..32b0687 100644
+--- a/src/plugin-dock/qml/DockMain.qml
++++ b/src/plugin-dock/qml/DockMain.qml
+@@ -158 +158 @@ DccObject {
+-                    handleType: Slider.HandleType.ArrowBottom
++                    handleType: D.Slider.HandleType.ArrowBottom
+diff --git a/src/plugin-keyboard/qml/Common.qml b/src/plugin-keyboard/qml/Common.qml
+index 67fe4db..8ac294a 100644
+--- a/src/plugin-keyboard/qml/Common.qml
++++ b/src/plugin-keyboard/qml/Common.qml
+@@ -89 +89 @@ DccObject {
+-                slider.handleType: Slider.HandleType.ArrowBottom
++                slider.handleType: D.Slider.HandleType.ArrowBottom
+@@ -95 +95 @@ DccObject {
+-                slider.snapMode: Slider.SnapAlways
++                slider.snapMode: D.Slider.SnapAlways
+@@ -204 +204 @@ DccObject {
+-                            slider.handleType: Slider.HandleType.ArrowBottom
++                            slider.handleType: D.Slider.HandleType.ArrowBottom
+@@ -210 +210 @@ DccObject {
+-                            slider.snapMode: Slider.SnapAlways
++                            slider.snapMode: D.Slider.SnapAlways
+diff --git a/src/plugin-mouse/qml/Common.qml b/src/plugin-mouse/qml/Common.qml
+index 966c132..1117d33 100644
+--- a/src/plugin-mouse/qml/Common.qml
++++ b/src/plugin-mouse/qml/Common.qml
+@@ -54 +54 @@ DccObject {
+-                slider.handleType: Slider.HandleType.ArrowBottom
++                slider.handleType: D.Slider.HandleType.ArrowBottom
+@@ -60 +60 @@ DccObject {
+-                slider.snapMode: Slider.SnapAlways
++                slider.snapMode: D.Slider.SnapAlways
+@@ -144 +144 @@ DccObject {
+-                        slider.handleType: Slider.HandleType.ArrowBottom
++                        slider.handleType: D.Slider.HandleType.ArrowBottom
+@@ -150 +150 @@ DccObject {
+-                        slider.snapMode: Slider.SnapAlways
++                        slider.snapMode: D.Slider.SnapAlways
+diff --git a/src/plugin-mouse/qml/MousePage.qml b/src/plugin-mouse/qml/MousePage.qml
+index c537222..31cdc62 100644
+--- a/src/plugin-mouse/qml/MousePage.qml
++++ b/src/plugin-mouse/qml/MousePage.qml
+@@ -42 +42 @@ DccObject {
+-                slider.handleType: Slider.HandleType.ArrowBottom
++                slider.handleType: D.Slider.HandleType.ArrowBottom
+@@ -48 +48 @@ DccObject {
+-                slider.snapMode: Slider.SnapAlways
++                slider.snapMode: D.Slider.SnapAlways
+diff --git a/src/plugin-mouse/qml/Touchpad.qml b/src/plugin-mouse/qml/Touchpad.qml
+index 8ab3d80..a5e040f 100644
+--- a/src/plugin-mouse/qml/Touchpad.qml
++++ b/src/plugin-mouse/qml/Touchpad.qml
+@@ -106 +106 @@ DccObject {
+-                slider.handleType: Slider.HandleType.ArrowBottom
++                slider.handleType: D.Slider.HandleType.ArrowBottom
+@@ -112 +112 @@ DccObject {
+-                slider.snapMode: Slider.SnapAlways
++                slider.snapMode: D.Slider.SnapAlways
+diff --git a/src/plugin-personalization/qml/FontSizePage.qml b/src/plugin-personalization/qml/FontSizePage.qml
+index 03f591b..86835b3 100644
+--- a/src/plugin-personalization/qml/FontSizePage.qml
++++ b/src/plugin-personalization/qml/FontSizePage.qml
+@@ -37 +37 @@ DccObject {
+-                slider.handleType: Slider.HandleType.ArrowBottom
++                slider.handleType: D.Slider.HandleType.ArrowBottom
+@@ -42 +42 @@ DccObject {
+-                slider.snapMode: Slider.SnapAlways
++                slider.snapMode: D.Slider.SnapAlways
+diff --git a/src/plugin-personalization/qml/WindowEffectPage.qml b/src/plugin-personalization/qml/WindowEffectPage.qml
+index f47138c..322dbb6 100644
+--- a/src/plugin-personalization/qml/WindowEffectPage.qml
++++ b/src/plugin-personalization/qml/WindowEffectPage.qml
+@@ -197 +197 @@ DccObject {
+-                slider.handleType: Slider.HandleType.ArrowBottom
++                slider.handleType: D.Slider.HandleType.ArrowBottom
+@@ -203 +203 @@ DccObject {
+-                slider.snapMode: Slider.SnapAlways
++                slider.snapMode: D.Slider.SnapAlways
+diff --git a/src/plugin-power/qml/GeneralPage.qml b/src/plugin-power/qml/GeneralPage.qml
+index c25399c..796a641 100644
+--- a/src/plugin-power/qml/GeneralPage.qml
++++ b/src/plugin-power/qml/GeneralPage.qml
+@@ -127 +127 @@ DccObject {
+-                slider.handleType: Slider.HandleType.ArrowBottom
++                slider.handleType: D.Slider.HandleType.ArrowBottom
+@@ -132 +132 @@ DccObject {
+-                slider.snapMode: Slider.SnapAlways
++                slider.snapMode: D.Slider.SnapAlways
+diff --git a/src/plugin-sound/qml/DeviceListView.qml b/src/plugin-sound/qml/DeviceListView.qml
+index dfcf52a..9b500a9 100644
+--- a/src/plugin-sound/qml/DeviceListView.qml
++++ b/src/plugin-sound/qml/DeviceListView.qml
+@@ -7,0 +8 @@ import org.deepin.dtk 1.0
++import org.deepin.dtk 1.0 as D
+@@ -30 +31 @@ Rectangle {
+-            delegate: ItemDelegate {
++            delegate: D.ItemDelegate {
+diff --git a/src/plugin-sound/qml/MicrophonePage.qml b/src/plugin-sound/qml/MicrophonePage.qml
+index c9e8f6c..a61732f 100644
+--- a/src/plugin-sound/qml/MicrophonePage.qml
++++ b/src/plugin-sound/qml/MicrophonePage.qml
+@@ -107 +107 @@ DccObject {
+-                Slider {
++                D.Slider {
+@@ -112 +112 @@ DccObject {
+-                    handleType: Slider.HandleType.NoArrowHorizontal
++                    handleType: D.Slider.HandleType.NoArrowHorizontal
+@@ -162 +162 @@ DccObject {
+-                    Slider {
++                    D.Slider {
+@@ -166 +166 @@ DccObject {
+-                        handleType: Slider.HandleType.NoArrowType
++                        handleType: D.Slider.HandleType.NoArrowType
+diff --git a/src/plugin-sound/qml/SpeakerPage.qml b/src/plugin-sound/qml/SpeakerPage.qml
+index cd5bb17..82094cb 100644
+--- a/src/plugin-sound/qml/SpeakerPage.qml
++++ b/src/plugin-sound/qml/SpeakerPage.qml
+@@ -8,0 +9 @@ import org.deepin.dtk 1.0
++import org.deepin.dtk 1.0 as D
+@@ -103 +104 @@ DccObject {
+-                Slider {
++                D.Slider {
+@@ -108 +109 @@ DccObject {
+-                    handleType: Slider.HandleType.NoArrowHorizontal
++                    handleType: D.Slider.HandleType.NoArrowHorizontal
+@@ -175 +176 @@ DccObject {
+-                Slider {
++                D.Slider {
+@@ -181 +182 @@ DccObject {
+-                    handleType: Slider.HandleType.ArrowBottom
++                    handleType: D.Slider.HandleType.ArrowBottom
+diff --git a/src/plugin-wacom/qml/WacomMain.qml b/src/plugin-wacom/qml/WacomMain.qml
+index a50ce39..897c950 100644
+--- a/src/plugin-wacom/qml/WacomMain.qml
++++ b/src/plugin-wacom/qml/WacomMain.qml
+@@ -77 +77 @@ DccObject {
+-                slider.handleType: Slider.HandleType.ArrowBottom
++                slider.handleType: D.Slider.HandleType.ArrowBottom
+@@ -83 +83 @@ DccObject {
+-                slider.snapMode: Slider.SnapAlways
++                slider.snapMode: D.Slider.SnapAlways
+diff --git a/src/plugin-personalization/qml/PersonalizationMain.qml b/src/plugin-personalization/qml/PersonalizationMain.qml
+index 26842c1..64b99d4 100644
+--- a/src/plugin-personalization/qml/PersonalizationMain.qml
++++ b/src/plugin-personalization/qml/PersonalizationMain.qml
+@@ -124,0 +125,3 @@ DccObject {
++                    if (currentIndex < 0 || currentIndex >= model.length || !model[currentIndex]) {
++                        return
++                    }

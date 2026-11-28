@@ -1,0 +1,64 @@
+diff --git a/debian/control b/debian/control
+index 231e14a..f7e8705 100644
+--- a/debian/control
++++ b/debian/control
+@@ -8,9 +8,7 @@ Build-Depends:
+  pkg-config,
+  cmake,
+  qtbase5-dev,
+- extra-cmake-modules,
+- libdtkcore-dev,
+- libdtkgui-dev
++ extra-cmake-modules
+ Standards-Version: 4.1.3
+ Homepage: http://www.deepin.org/
+ 
+diff --git a/src/CMakeLists.txt b/src/CMakeLists.txt
+index f4702e7..469fd58 100644
+--- a/src/CMakeLists.txt
++++ b/src/CMakeLists.txt
+@@ -13,7 +13,6 @@ add_executable(${TARGET_NAME} ${SC_FILES})
+ 
+ # Find the library
+ find_package(PkgConfig REQUIRED)
+-find_package(DtkCore REQUIRED)
+ find_package(Qt5 COMPONENTS
+     Core
+     Gui
+@@ -29,7 +28,6 @@ target_link_libraries(${BIN_NAME}
+     Qt5::Core
+     Qt5::DBus
+     Qt5::Widgets
+-    ${DtkCore_LIBRARIES}
+     DWaylandClient
+ )
+ 
+diff --git a/src/main.cpp b/src/main.cpp
+index e6b8975..51788cd 100644
+--- a/src/main.cpp
++++ b/src/main.cpp
+@@ -6,14 +6,10 @@
+ #include <QDebug>
+ #include <QString>
+ 
+-#include <DLog>
+-
+ #include "wloutput_interface.h"
+ 
+ const QString VERSION = "1.0.1";
+ 
+-DCORE_USE_NAMESPACE
+-
+ int main(int argc, char *argv[])
+ {
+     QGuiApplication a(argc, argv);
+@@ -22,9 +18,6 @@ int main(int argc, char *argv[])
+     a.setApplicationName("wloutput-interface");
+     a.setApplicationVersion(VERSION); // app version
+ 
+-    DLogManager::registerFileAppender();
+-    DLogManager::registerConsoleAppender();
+-
+     wloutput_interface object(&a);
+     Q_UNUSED(object);
+ 
