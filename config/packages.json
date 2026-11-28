@@ -902,7 +902,7 @@
         {
           "file": "src/CMakeLists.txt",
           "find": "if (QT_DESIRED_VERSION MATCHES 6 AND Qt6_VERSION VERSION_GREATER_EQUAL 6.10)\n    find_package(Qt6 REQUIRED COMPONENTS GuiPrivate)\nendif()\n",
-          "replace": "if (QT_DESIRED_VERSION MATCHES 6 AND Qt6_VERSION VERSION_GREATER_EQUAL 6.10)\n    find_package(Qt6 REQUIRED COMPONENTS GuiPrivate WaylandClientPrivate)\nendif()\n",
+          "replace": "if (QT_DESIRED_VERSION MATCHES 6 AND Qt6_VERSION VERSION_GREATER_EQUAL 6.10)\n    find_package(Qt6 REQUIRED COMPONENTS GuiPrivate)\n    find_package(Qt6WaylandClientPrivate REQUIRED)\nendif()\n",
           "count": 1
         },
         {
