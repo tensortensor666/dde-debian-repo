@@ -264,6 +264,32 @@
       "depends": [
         "deepin-wayland-protocols"
       ],
+      "source_fixes": [
+        {
+          "file": "src/server/drm_fourcc.h",
+          "find": "// These typedefs are copied from drm.h\ntypedef uint32_t __u32;\ntypedef uint64_t __u64;",
+          "replace": "// Use fixed-width types to avoid colliding with Linux UAPI typedefs.",
+          "count": 1
+        },
+        {
+          "file": "src/server/drm_fourcc.h",
+          "find": "((__u32)(a) | ((__u32)(b) << 8) | ((__u32)(c) << 16) | ((__u32)(d) << 24))",
+          "replace": "((uint32_t)(a) | ((uint32_t)(b) << 8) | ((uint32_t)(c) << 16) | ((uint32_t)(d) << 24))",
+          "count": 1
+        },
+        {
+          "file": "src/server/drm_fourcc.h",
+          "find": "(((__u64)DRM_FORMAT_MOD_VENDOR_##vendor)",
+          "replace": "(((uint64_t)DRM_FORMAT_MOD_VENDOR_##vendor)",
+          "count": 1
+        },
+        {
+          "file": "src/server/drm_fourcc.h",
+          "find": "(((__u64)val)",
+          "replace": "(((uint64_t)val)",
+          "count": 1
+        }
+      ],
       "_note": "Qt5 Wayland 客户端库；dde-wloutput 与 KWayland1 输出提供器的构建依赖。固定 Deepin 协议兼容版本。"
     },
     {
