@@ -266,6 +266,12 @@
       ],
       "source_fixes": [
         {
+          "file": "src/client/plasmawindowmanagement.cpp",
+          "find": "    activityLeftCallback,\n    windowIdCallback,",
+          "replace": "    activityLeftCallback,\n    nullptr,\n    windowIdCallback,",
+          "count": 1
+        },
+        {
           "file": "src/server/drm_fourcc.h",
           "find": "// These typedefs are copied from drm.h\ntypedef uint32_t __u32;\ntypedef uint64_t __u64;",
           "replace": "// Use fixed-width types to avoid colliding with Linux UAPI typedefs.",
@@ -290,7 +296,7 @@
           "count": 1
         }
       ],
-      "_note": "Qt5 Wayland 客户端库；dde-wloutput 与 KWayland1 输出提供器的构建依赖。固定 Deepin 协议兼容版本。"
+      "_note": "Qt5 Wayland 客户端库；dde-wloutput 与 KWayland1 输出提供器的构建依赖。固定 Deepin 协议兼容版本，并补齐 resource_name_changed 监听器槽位以匹配新版协议。"
     },
     {
       "name": "dde-wloutput",
