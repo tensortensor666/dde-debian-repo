@@ -12,12 +12,22 @@ WALLPAPER_OK=0
 APPEARANCE_OK=0
 AUDIO_OK=0
 CONTROL_CENTER_ACCOUNTS_OK=0
+DISPLAY_VALUE=""
 
 as_user() {
   runuser -u "$USER_NAME" -- env \
     HOME="$HOME_DIR" \
     XDG_RUNTIME_DIR="/run/user/$USER_UID" \
     DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/$USER_UID/bus" \
+    "$@"
+}
+
+as_user_display() {
+  runuser -u "$USER_NAME" -- env \
+    HOME="$HOME_DIR" \
+    XDG_RUNTIME_DIR="/run/user/$USER_UID" \
+    DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/$USER_UID/bus" \
+    DISPLAY="${DISPLAY_VALUE:-:0}" \
     "$@"
 }
 
@@ -40,9 +50,24 @@ fi
 
 deadline=$((SECONDS + 180))
 while (( SECONDS < deadline )); do
+  X11_SESSION_OK=0
+  for sid in $(loginctl list-sessions --no-legend 2>/dev/null | awk '{print $1}'); do
+    if [ "$(loginctl show-session "$sid" -p Name --value 2>/dev/null)" = "$USER_NAME" ] \
+        && [ "$(loginctl show-session "$sid" -p Type --value 2>/dev/null)" = "x11" ]; then
+      X11_SESSION_OK=1
+      break
+    fi
+  done
   if pgrep -u "$USER_NAME" -x dde-session >/dev/null 2>&1 \
       && pgrep -u "$USER_NAME" -x dde-shell >/dev/null 2>&1 \
-      && systemctl is-active --quiet treeland.service; then
+      && pgrep -u "$USER_NAME" -x kwin_x11 >/dev/null 2>&1 \
+      && pgrep -x Xorg >/dev/null 2>&1 \
+      && (( X11_SESSION_OK == 1 )); then
+    dde_pid="$(pgrep -u "$USER_NAME" -x dde-session | head -1)"
+    if [[ -n "$dde_pid" ]]; then
+      DISPLAY_VALUE="$(tr '\0' '\n' < "/proc/$dde_pid/environ" 2>/dev/null \
+        | sed -n 's/^DISPLAY=//p' | head -1)"
+    fi
     SESSION_OK=1
     break
   fi
@@ -152,10 +177,9 @@ if dpkg-query -W -f='${Status}' dde-control-center 2>/dev/null | grep -q 'instal
   CONTROL_CENTER_ACCOUNTS_LOG=$(mktemp)
   chmod 0644 "$CONTROL_CENTER_ACCOUNTS_LOG"
   pkill -u "$USER_NAME" -x dde-control-center 2>/dev/null || true
-  as_user timeout 10 env \
-    QT_QPA_PLATFORM=wayland \
+  as_user_display timeout 10 env \
+    QT_QPA_PLATFORM=xcb \
     QT_QUICK_BACKEND=software \
-    WAYLAND_DISPLAY=treeland.socket \
     dde-control-center -s -m accounts -l accounts \
     >"$CONTROL_CENTER_ACCOUNTS_LOG" 2>&1 || true
   if grep -q 'dde\.dcc\.main' "$CONTROL_CENTER_ACCOUNTS_LOG" \
@@ -179,8 +203,13 @@ ps -u "$USER_NAME" -o user,pid,ppid,stat,comm,args || true
 echo "--- DDM journal ---"
 journalctl -b -u ddm.service --no-pager -o short-precise || true
 
-echo "--- Treeland journal ---"
+echo "--- Treeland journal (DDM greeter) ---"
 journalctl -b -u treeland.service --no-pager -o short-precise || true
+
+echo "--- Xorg and KWin journal ---"
+journalctl -b _UID="$USER_UID" _SYSTEMD_USER_UNIT='dde-session@x11.service' \
+  --no-pager -o short-precise 2>/dev/null | tail -200 || true
+journalctl -b _UID="$USER_UID" -t kwin_x11 --no-pager -o short-precise 2>/dev/null | tail -200 || true
 
 echo "--- DDE user units ---"
 journalctl -b _UID="$USER_UID" _SYSTEMD_USER_UNIT='dde-session*' \
@@ -201,7 +230,7 @@ echo "--- user warnings and errors ---"
 journalctl -b _UID="$USER_UID" -p warning --no-pager -o short-precise 2>/dev/null | tail -300 || true
 
 echo "--- user session stderr ---"
-tail -200 "$HOME_DIR/.local/share/ddm/wayland-session.log" 2>/dev/null || true
+tail -200 "$HOME_DIR/.local/share/ddm/xorg-session.log" 2>/dev/null || true
 
 if (( SHELL_OK == 1 )); then
   echo "DDE_SHELL_CHECK_RESULT=PASS"

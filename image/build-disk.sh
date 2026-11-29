@@ -23,7 +23,12 @@ dde-session dde-shell dde-launchpad dde-application-manager
 dde-tray-loader dde-daemon dde-appearance dde-control-center dde-polkit-agent
 dde-services deepin-desktop-schemas deepin-icon-theme dde-api dde-desktop
 dde-file-manager dde-disk-mount-plugin deepin-wallpapers
-ddm treeland treeland-wayland-session
+ddm treeland
+kwin-x11
+xorg xinit xauth dbus-x11 x11-utils x11-xserver-utils
+xserver-xorg-core xserver-xorg-input-libinput
+xserver-xorg-video-vesa xserver-xorg-video-fbdev xinput redshift
+gnome-keyring libpam-gnome-keyring
 "
 
 BASE_PKGS="
