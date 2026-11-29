@@ -296,7 +296,7 @@
           "count": 1
         }
       ],
-      "_note": "Qt5 Wayland 客户端库；dde-wloutput 与 KWayland1 输出提供器的构建依赖。固定 Deepin 协议兼容版本，并补齐 resource_name_changed 监听器槽位以匹配新版协议。"
+      "_note": "Qt5 Wayland 客户端库；dde-wloutput-daemon 与 KWayland1 输出提供器的构建依赖。固定 Deepin 协议兼容版本，并补齐 resource_name_changed 监听器槽位以匹配新版协议。"
     },
     {
       "name": "dde-wloutput",
@@ -304,13 +304,11 @@
       "ref": "1431ca7cb77ff6bbe9e55f719ba316fbc06290d6",
       "source": "git",
       "enabled": true,
-      "depends": [
-        "dwayland"
-      ],
+      "depends": [],
       "source_patches": [
-        "patches/dde-wloutput-qt5-dev.patch"
+        "patches/dde-wloutput-wlr-protocol.patch"
       ],
-      "_note": "Treeland 的 Display1 输出查询/设置命令；上游 Debian control 漏列 qtbase5-dev。"
+      "_note": "Treeland 的 Display1 输出查询/设置命令；改用 zwlr_output_manager_v1，兼容 startdde 的 get/set 文本协议并移除 Qt5/DWayland 依赖。"
     },
     {
       "name": "dde-wloutput-daemon",
