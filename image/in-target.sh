@@ -72,6 +72,9 @@ if [[ -f "$TW" ]]; then
   cat > "$TW" <<'EOF'
 #!/bin/bash
 export TREELAND_RUN_MODE=user
+# 强制 QT_QPA_PLATFORM=wayland 会让 dde-shell 报
+# "failed to get screen for Wayland"，dock/托盘不显示；交给 Qt 自动探测。
+unset QT_QPA_PLATFORM
 export WLR_RENDERER=pixman
 export LIBGL_ALWAYS_SOFTWARE=1
 export GALLIUM_DRIVER=llvmpipe
@@ -201,7 +204,6 @@ EOF
 echo ">> 会话环境变量"
 mkdir -p /etc/environment.d
 cat > /etc/environment.d/90-dde.conf <<'EOF'
-QT_QPA_PLATFORM=wayland
 XDG_SESSION_TYPE=wayland
 XDG_CURRENT_DESKTOP=DDE
 XDG_SESSION_DESKTOP=Treeland
