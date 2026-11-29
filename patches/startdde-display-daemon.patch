@@ -81,10 +81,10 @@ index 681daab..bb49279 100644
 + Control Center on Treeland.
 diff --git a/debian/dde-display-daemon.service b/debian/dde-display-daemon.service
 new file mode 100644
-index 0000000..047f405
+index 0000000..4d10042
 --- /dev/null
 +++ b/debian/dde-display-daemon.service
-@@ -0,0 +1,15 @@
+@@ -0,0 +1,14 @@
 +[Unit]
 +Description=DDE Wayland Display Service
 +PartOf=dde-session-core.target
@@ -96,7 +96,6 @@ index 0000000..047f405
 +Type=dbus
 +BusName=org.deepin.dde.Display1
 +ExecStartPre=/bin/sh -c 'i=0; while [ "$i" -lt 30 ]; do test -n "$WAYLAND_DISPLAY" && test -S "$XDG_RUNTIME_DIR/$WAYLAND_DISPLAY" && exit 0; i=$((i + 1)); sleep 0.5; done; exit 1'
-+ExecStartPre=/bin/sh -c 'timeout 15 gdbus call --session --dest org.deepin.dde.KWayland1 --object-path /org/deepin/dde/KWayland1/Output --method org.deepin.dde.KWayland1.Output.ListOutput >/dev/null'
 +ExecStart=/usr/libexec/dde-display-daemon
 +Restart=on-failure
 +RestartSec=1

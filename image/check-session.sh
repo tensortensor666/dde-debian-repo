@@ -85,8 +85,8 @@ while (( SECONDS < deadline )); do
       && as_user busctl --user get-property org.deepin.dde.Display1 \
         /org/deepin/dde/Display1 org.deepin.dde.Display1 DisplayMode >/dev/null 2>&1 \
       && as_user timeout 10 dde_wloutput get 2>/dev/null | grep -q . \
-      && as_user timeout 10 busctl --user call org.deepin.dde.KWayland1 \
-        /org/deepin/dde/KWayland1/Output org.deepin.dde.KWayland1.Output ListOutput \
+      && as_user timeout 10 busctl --user call org.deepin.dde.Display1 \
+        /org/deepin/dde/Display1 org.deepin.dde.Display1 ListOutputNames \
         2>/dev/null | grep -qv '^\[ *\]$'; then
     DISPLAY1_OK=1
   fi
@@ -246,8 +246,8 @@ dpkg-query -W -f='${Package} ${Version} ${Status}\n' dde-display-daemon \
 as_user timeout 10 dde_wloutput get 2>&1 || true
 as_user busctl --user get-property org.deepin.dde.Display1 \
   /org/deepin/dde/Display1 org.deepin.dde.Display1 DisplayMode 2>&1 || true
-as_user busctl --user call org.deepin.dde.KWayland1 \
-  /org/deepin/dde/KWayland1/Output org.deepin.dde.KWayland1.Output ListOutput 2>&1 || true
+as_user timeout 10 busctl --user call org.deepin.dde.Display1 \
+  /org/deepin/dde/Display1 org.deepin.dde.Display1 ListOutputNames 2>&1 || true
 
 echo "--- Settings multimedia dependency ---"
 dpkg-query -W -f='${Package} ${Version} ${Status}\n' qml6-module-qtmultimedia 2>/dev/null || true
