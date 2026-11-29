@@ -65,6 +65,24 @@ EOF
 sed -i 's|^auth[[:space:]]*requisite[[:space:]]*pam_inhibit_autologin\.so|#auth requisite pam_inhibit_autologin.so|' /etc/pam.d/ddm-autologin 2>/dev/null || true
 rm -f /etc/systemd/system/getty@tty1.service.d/autologin.conf
 
+# VMware Workstation 默认不开 3D 加速；Mesa EGL 会报
+# "DRI2: failed to create screen"，treeland 随即退出并掉回文本 VT。
+# 让 DDM 启动的会话自己强制软件渲染，保证普通 VMware 配置也能进桌面。
+TW=/usr/bin/treeland-user-wrapper
+if [[ -f "$TW" ]]; then
+  cat > "$TW" <<'EOF'
+#!/bin/bash
+export TREELAND_RUN_MODE=user
+export WLR_RENDERER=pixman
+export LIBGL_ALWAYS_SOFTWARE=1
+export GALLIUM_DRIVER=llvmpipe
+export MESA_LOADER_DRIVER_OVERRIDE=llvmpipe
+export QT_QUICK_BACKEND=software
+exec /usr/bin/dde-session
+EOF
+  chmod 755 "$TW"
+fi
+
 echo ">> 图标主题与 hicolor 回退"
 APPEARANCE_CFG=/etc/dsg/configs/overrides/org.deepin.dde.appearance/org.deepin.dde.appearance
 mkdir -p "$APPEARANCE_CFG"
