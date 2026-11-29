@@ -757,6 +757,18 @@
           "find": "void LockScreen::onExternalLock(WSessionLock *lock)\n{\n    if (isVisible()) {\n",
           "replace": "void LockScreen::onExternalLock(WSessionLock *lock)\n{\n    if (isVisible() && m_greeterProxy->isLocked()) {\n",
           "count": 1
+        },
+        {
+          "file": "src/core/waylandserver.cpp",
+          "find": "#include <unistd.h>\n",
+          "replace": "#include <pwd.h>\n#include <unistd.h>\n",
+          "count": 1
+        },
+        {
+          "file": "src/core/waylandserver.cpp",
+          "find": "    // User dde does not has a real Logind session, so just pass \"0\" as id\n    m_sessionManager->updateActiveUserSession(QStringLiteral(\"dde\"), QStringLiteral(\"0\"));\n",
+          "replace": "    // User dde does not has a real Logind session, so just pass \"0\" as id\n    m_sessionManager->updateActiveUserSession(QStringLiteral(\"dde\"), QStringLiteral(\"0\"));\n    // Socket activation and logind locks must resolve the compositor's own user.\n    if (qEnvironmentVariable(\"TREELAND_RUN_MODE\") == QLatin1String(\"user\")) {\n        const QString username = QString::fromLocal8Bit(getpwuid(getuid())->pw_name);\n        const QString sessionId = qEnvironmentVariable(\"XDG_SESSION_ID\");\n        m_sessionManager->updateActiveUserSession(username, sessionId);\n    }\n",
+          "count": 1
         }
       ]
     },
