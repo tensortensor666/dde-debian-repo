@@ -73,14 +73,19 @@ if [[ -f "$TW" ]]; then
   cat > "$TW" <<'EOF'
 #!/bin/bash
 export TREELAND_RUN_MODE=user
-# 强制 QT_QPA_PLATFORM=wayland 会让 dde-shell 报
-# "failed to get screen for Wayland"，dock/托盘不显示；交给 Qt 自动探测。
-unset QT_QPA_PLATFORM
-export WLR_RENDERER=pixman
-export LIBGL_ALWAYS_SOFTWARE=1
-export GALLIUM_DRIVER=llvmpipe
-export MESA_LOADER_DRIVER_OVERRIDE=llvmpipe
-export QT_QUICK_BACKEND=software
+# VMware Workstation 默认不开 3D 加速：Mesa EGL 会报
+# "DRI2: failed to create screen"，treeland 退出后掉回文本 VT。
+# 另外强制 QT_QPA_PLATFORM=wayland 会让 dde-shell 报
+# "failed to get screen for Wayland"，dock/托盘不显示。
+# 只在 VMware 中改这些变量；QEMU CI 保持原来的驱动路径。
+if [ "$(systemd-detect-virt --vm 2>/dev/null || true)" = "vmware" ]; then
+  unset QT_QPA_PLATFORM
+  export WLR_RENDERER=pixman
+  export LIBGL_ALWAYS_SOFTWARE=1
+  export GALLIUM_DRIVER=llvmpipe
+  export MESA_LOADER_DRIVER_OVERRIDE=llvmpipe
+  export QT_QUICK_BACKEND=software
+fi
 exec /usr/bin/dde-session
 EOF
   chmod 755 "$TW"
@@ -205,6 +210,7 @@ EOF
 echo ">> 会话环境变量"
 mkdir -p /etc/environment.d
 cat > /etc/environment.d/90-dde.conf <<'EOF'
+QT_QPA_PLATFORM=wayland
 XDG_SESSION_TYPE=wayland
 XDG_CURRENT_DESKTOP=DDE
 XDG_SESSION_DESKTOP=Treeland
