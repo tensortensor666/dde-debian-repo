@@ -16,6 +16,7 @@ on:
       - patches/**
       - apt-repo/**
       - .github/workflows/**
+      - "!.github/workflows/build-image.yml"
 
 permissions:
   contents: read

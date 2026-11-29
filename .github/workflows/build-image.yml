@@ -7,10 +7,6 @@ on:
         description: "磁盘镜像大小（如 10G）"
         default: "10G"
         required: false
-  push:
-    paths:
-      - "image/**"
-      - ".github/workflows/build-image.yml"
 
 jobs:
   image:
