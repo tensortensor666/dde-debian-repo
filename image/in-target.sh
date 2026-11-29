@@ -209,7 +209,6 @@ EOF
 echo ">> 会话环境变量"
 mkdir -p /etc/environment.d
 cat > /etc/environment.d/90-dde.conf <<'EOF'
-QT_QPA_PLATFORM=wayland
 XDG_SESSION_TYPE=wayland
 XDG_CURRENT_DESKTOP=DDE
 XDG_SESSION_DESKTOP=Treeland
