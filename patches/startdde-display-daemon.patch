@@ -95,7 +95,7 @@ index 0000000..068d38e
 +[Service]
 +Type=dbus
 +BusName=org.deepin.dde.Display1
-+ExecStartPre=/bin/sh -c 'test -n "$WAYLAND_DISPLAY" && test -S "$XDG_RUNTIME_DIR/$WAYLAND_DISPLAY" && test -r "$XAUTHORITY" && test -n "$DISPLAY"'
++ExecStartPre=/bin/sh -c 'i=0; while [ "$i" -lt 30 ]; do test -n "$WAYLAND_DISPLAY" && test -S "$XDG_RUNTIME_DIR/$WAYLAND_DISPLAY" && exit 0; i=$((i + 1)); sleep 0.5; done; exit 1'
 +ExecStartPre=/bin/sh -c 'timeout 15 gdbus call --session --dest org.deepin.dde.KWayland1 --object-path /org/deepin/dde/KWayland1/Output --method org.deepin.dde.KWayland1.Output.ListOutput >/dev/null'
 +ExecStart=/usr/libexec/dde-display-daemon
 +Restart=on-failure
@@ -191,3 +191,16 @@ index 10a5d8b..0a2af59 100755
  
  ifeq ($(DEB_BUILD_ARCH),sw_64)
  override_dh_strip:
++diff --git a/wl_display/manager.go b/wl_display/manager.go
++index b967539..7e48445 100644
++--- a/wl_display/manager.go
+++++ b/wl_display/manager.go
++@@ -158,7 +158,7 @@ func (infos ModeInfos) Swap(i, j int, infos ModeInfos) {
++ func newManager(service *dbusutil.Service) *Manager {
++ 	conn, err := x.NewConn()
++ 	if err != nil {
++-		logger.Fatal(err)
+++		logger.Warning("Failed to connect to Xwayland; X11 brightness controls are disabled:", err)
++ 	}
++ 	m := &Manager{
++ 		xConn:      conn,

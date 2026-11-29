@@ -48,14 +48,15 @@ echo ">> DDM 自动登录（必须走真正的图形会话，否则 graphical-se
 # graphical-session.target，dde-shell 的桌面插件永远不启动，屏幕只有光标。
 DDM_CFG=/etc/dsg/configs/overrides/org.deepin.dde.ddm/org.deepin.dde.ddm
 mkdir -p "$DDM_CFG"
-# 复用 DDM 的 Treeland，避免用户合成器无法访问归 dde 所有的 0600 AuthInfo 套接字。
+# 使用用户会话包装器，确保 TREELAND_RUN_MODE=user 传给用户 systemd。
+# 直接复用 DDM 的 Treeland 会导致用户合成器无法访问归 dde 所有的 0600 AuthInfo 套接字。
 cat > "$DDM_CFG/autologin.json" <<EOF
 {
   "magic": "dsg.config.override",
   "version": "1.0",
   "contents": {
     "autologinUser": { "value": "$USER_NAME" },
-    "autologinSession": { "value": "treeland.desktop" }
+    "autologinSession": { "value": "treeland-user.desktop" }
   }
 }
 EOF
