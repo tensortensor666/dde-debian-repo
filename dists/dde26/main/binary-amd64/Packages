@@ -156,10 +156,10 @@ Homepage: https://github.com/linuxdeepin/dde-control-center
 Priority: optional
 Section: admin
 Filename: pool/main/d/dde-control-center/dde-control-center_6.1.113_amd64.deb
-Size: 55589852
-SHA256: e5a4ea53bcaf8c96c4c1cd6120a5a7e91b33aa0ec6db6828ef3fbe1d4f6b14aa
-SHA1: 5fa2c7025c1ef24dc47a948c431d401680adb067
-MD5sum: 2d75cd04b72de8b19e63af2881e540fc
+Size: 55587112
+SHA256: 83b1b8f77ed3c0d4e2b4aa328678efe6206d6b162cc68bd27543aac4929c6415
+SHA1: 6fd9b147c9cdb7d25c147c1d0821e2969cd6042c
+MD5sum: b2166e3bb34645d6221f446a41e843bd
 Description: New control center for Deepin Desktop Environment,
  Integrated control center with rich functions,Besides providing rich
  system setting items, the function level is simple, the logic is clear,
@@ -364,16 +364,16 @@ Source: startdde
 Version: 6.1.6+wb1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 8070
+Installed-Size: 8082
 Depends: dde-daemon, dde-wloutput, dde-wloutput-daemon, deepin-desktop-schemas, libc6 (>= 2.34), libglib2.0-0t64 (>= 2.70.0), libgtk-3-0t64 (>= 3.0.0), libgudev-1.0-0 (>= 234), libx11-6, libxi6 (>= 2:1.2.99.4)
 Homepage: http://github.com/linuxdeepin/startdde
 Priority: optional
 Section: x11
 Filename: pool/main/s/startdde/dde-display-daemon_6.1.6+wb1_amd64.deb
-Size: 2590948
-SHA256: 3900152276755f2043d97e57970c99fdfb8d9c55fdda3d7fca8039bdd4367327
-SHA1: 0707ee8ffd7e4cfa34f0dc924ef898c8ced897b7
-MD5sum: 9db1ed18177d8f8c401ecf0273f27896
+Size: 2595012
+SHA256: a75071b75049fecd1db4b3b63215bab05be8062a6fa9ac98f385b407fcf41cc6
+SHA1: 2ffe0aefb47f785c80dc35ecfb32fd6b56ecbb95
+MD5sum: 9ca2c2d8c06c40d062737b0c5a47caa2
 Description: Wayland display configuration service for DDE
  Provides the session-bus org.deepin.dde.Display1 service used by the DDE
  Control Center on Treeland.
@@ -773,6 +773,40 @@ SHA1: 108aa11aa4bbe93630c3befbed80886af649b4d4
 MD5sum: 48a5154f248d0b5eaaa3c74b39a43329
 Description: deepin desktop-environment - wireless casting plugin for dde-dock
  wireless casting plugin module
+
+Package: dde-wloutput
+Version: 2.0.2.1
+Architecture: amd64
+Maintainer: liuyong <liuyong@deepin.com>
+Installed-Size: 52
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libwayland-client0 (>= 1.20.0)
+Homepage: https://github.com/linuxdeepin/dde-wloutput
+Priority: optional
+Section: devel
+Filename: pool/main/d/dde-wloutput/dde-wloutput_2.0.2.1_amd64.deb
+Size: 14252
+SHA256: 4f63dfa88cd3f346bbab678e9f75febc1c49a112303159e26797b44413494e85
+SHA1: bbf230bf6d7c83b25619ec0b1c2a1e1469ecc665
+MD5sum: a9f8e5498cf1997f5006f42023e2ace2
+Description: this is dde-wloutput
+ for wayland
+
+Package: dde-wloutput-daemon
+Version: 2.0.4
+Architecture: amd64
+Maintainer: guonafu <guonafu@uniontech.com>
+Installed-Size: 207
+Depends: libc6 (>= 2.34), libdwaylandclient5 (>= 5.25.0-kwayland.5.24.3), libgcc-s1 (>= 3.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.6.0~beta), libqt5gui5t64 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libstdc++6 (>= 5)
+Homepage: http://www.deepin.org/
+Priority: optional
+Section: devel
+Filename: pool/main/d/dde-wloutput-daemon/dde-wloutput-daemon_2.0.4_amd64.deb
+Size: 53384
+SHA256: f34935c70697b3a041d80b31ecf246114ceb9497ccb0cf17da3242260416470d
+SHA1: 26e8fd02a4c07fe24aa64d35bc22c0acd42422e4
+MD5sum: 7fda02b3c67df756e9ca2db25cc6c0fe
+Description: this is dde-wloutput-daemom
+ for wayland
 
 Package: dde-wlroots-dev
 Source: dde-wlroots
@@ -1228,6 +1262,25 @@ SHA1: 11304eaedab3ddd1ce87c49ef4b0ebd702354adc
 MD5sum: 42c5e5d609dcb61cd44f296a667d54be
 Description: debug symbols for dtk6widget-examples
 Build-Ids: 13a1be1578b4b67221fe19494d6f0e91456c785e
+
+Package: dwayland-data
+Source: dwayland
+Version: 5.25.0-kwayland.5.24.3
+Architecture: amd64
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 18
+Multi-Arch: same
+Homepage: https://invent.kde.org/plasma/kwayland-server
+Priority: optional
+Section: libs
+Filename: pool/main/d/dwayland/dwayland-data_5.25.0-kwayland.5.24.3_amd64.deb
+Size: 3556
+SHA256: 3c8308102867d2cfbd0990ee4b809ef7ea7091d95c1ccb44153d3f95057f8264
+SHA1: 192761b1a6ea503f5f5c6acbcb13cfaa0952eb96
+MD5sum: 3807ee90b24e5066803e2da07185eb41
+Description: Qt library wrapper for Wayland libraries - data files
+ DWayland provides a Qt-style Server library wrapper for
+ the Wayland libraries.
 
 Package: golang-github-erikstmartin-go-testdb-dev
 Source: golang-github-erikstmartin-go-testdb
@@ -2653,6 +2706,96 @@ MD5sum: 91e2e47740cf51bd5d699d59378b0377
 Description: dtk common files
  Used to store public configuration files
 
+Package: libdwayland-dev
+Source: dwayland
+Version: 5.25.0-kwayland.5.24.3
+Architecture: amd64
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 895
+Depends: libdwaylandclient5 (= 5.25.0-kwayland.5.24.3), libdwaylandserver5 (= 5.25.0-kwayland.5.24.3), libwayland-dev (>= 1.13~), qtbase5-dev (>= 5.15.0~), extra-cmake-modules (>= 5.90.0~)
+Recommends: libdwayland-doc (= 5.25.0-kwayland.5.24.3)
+Breaks: dwayland-dev (<< 4:5.23.0-2~)
+Replaces: dwayland-dev (<< 4:5.23.0-2~)
+Homepage: https://invent.kde.org/plasma/kwayland-server
+Priority: optional
+Section: libdevel
+Filename: pool/main/d/dwayland/libdwayland-dev_5.25.0-kwayland.5.24.3_amd64.deb
+Size: 104976
+SHA256: 2327b4cca9efbaa6b92564f66501e2662abd9cbbf8ef6e9e64e8fc2d572f3b3d
+SHA1: 59dfc109c9fb4522eb7bb7efd5972b8ccf4373f5
+MD5sum: e2582e0d35510f053fa23d6864dceca0
+Description: development files for dwayland
+ DWayland provides a Qt-style Client and Server library wrapper for
+ the Wayland libraries.
+ .
+ Contains development files for dwayland.
+
+Package: libdwayland-doc
+Source: dwayland
+Version: 5.25.0-kwayland.5.24.3
+Architecture: all
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 785
+Multi-Arch: foreign
+Homepage: https://invent.kde.org/plasma/kwayland-server
+Priority: optional
+Section: doc
+Filename: pool/main/d/dwayland/libdwayland-doc_5.25.0-kwayland.5.24.3_all.deb
+Size: 522384
+SHA256: a289315af0f04b9d77f10b32aa2753f82978e17d86741f82c07ec076f76afebd
+SHA1: 5b3b81ddd57ba4219a3d1711ed657576d3e1837b
+MD5sum: 15733cba15a1959f870d90795b0b86da
+Description: Qt library wrapper for Wayland libraries (documentation)
+ DWayland provides a Qt-style Client and Server library wrapper for
+ the Wayland libraries.
+ .
+ This package contains the qch documentation files.
+
+Package: libdwaylandclient5
+Source: dwayland
+Version: 5.25.0-kwayland.5.24.3
+Architecture: amd64
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 1414
+Depends: dwayland-data (= 5.25.0-kwayland.5.24.3), libc6 (>= 2.14), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.15.0~) | libqt5gui5-gles (>= 5.15.0~), libstdc++6 (>= 5.2), libwayland-client0 (>= 1.20.0)
+Breaks: libkf5plasmaquick5 (<< 5.54)
+Multi-Arch: same
+Homepage: https://invent.kde.org/plasma/kwayland-server
+Priority: optional
+Section: libs
+Filename: pool/main/d/dwayland/libdwaylandclient5_5.25.0-kwayland.5.24.3_amd64.deb
+Size: 234252
+SHA256: 7fc82837e885c68a212301cbd1ccad548e38f4b4678b83b4f0c01344ac366191
+SHA1: 20a73bcffd77c2fa607adab982281479bfe5d426
+MD5sum: a1335411f8166882bf30fa4dd375cfc5
+Description: Qt library wrapper for Wayland libraries
+ DWayland provides a Qt-style Client library wrapper for
+ the Wayland libraries.
+
+Package: libdwaylandserver5
+Source: dwayland
+Version: 5.25.0-kwayland.5.24.3
+Architecture: amd64
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 2413
+Depends: dwayland-data (= 5.25.0-kwayland.5.24.3), libc6 (>= 2.14), libegl1, libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.15.0~) | libqt5gui5-gles (>= 5.15.0~), libstdc++6 (>= 5.2), libwayland-server0 (>= 1.18~)
+Breaks: libkwin4-effect-builtins1
+Provides: libdwaylandserver5-5.25
+Multi-Arch: same
+Homepage: https://invent.kde.org/plasma/kwayland-server
+Priority: optional
+Section: libs
+Filename: pool/main/d/dwayland/libdwaylandserver5_5.25.0-kwayland.5.24.3_amd64.deb
+Size: 409136
+SHA256: 47bfb809931954a22c6217f8693c9cf5595d602c74ff4f7813eeae5c78dbc460
+SHA1: 9a6d783a90aa5042ae58995e16be6d43041473f7
+MD5sum: 29cf7204fbec1f5083341e7beea837df
+Description: Qt library wrapper for Wayland libraries
+ DWaylandServier provides a Qt-style Server library wrapper for
+ the Wayland libraries.
+ .
+ This package contains the shared library.
+
 Package: libimageeditor6
 Source: image-editor
 Version: 6.5.2
@@ -2946,10 +3089,10 @@ Homepage: https://github.com/linuxdeepin/treeland.git
 Priority: optional
 Section: dde
 Filename: pool/main/t/treeland/treeland_0.12.1_amd64.deb
-Size: 4048008
-SHA256: 9b9708565d1ef231b693627dde57b05c397bed96618e29895f60a11f25a78347
-SHA1: 3efc77353c9aa156097ccf6dc4a57c77f3f6655b
-MD5sum: 47e5c7bb552ba071026743eea3dcbd59
+Size: 4042964
+SHA256: ad495f4d1f39bbde0f53fac86bc3bf93441ae2aa5f73903b6875d49bef848c78
+SHA1: 00bf1326789aafe4e7206d0b7b7fd16ebe63ef88
+MD5sum: 8249296c4eb06cb9491d949fe0569ba1
 Description: a Wayland compositor based on wlroots and QML, designed with an attractive and elegant appearance.
 
 Package: treeland-data
