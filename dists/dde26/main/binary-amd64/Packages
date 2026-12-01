@@ -156,10 +156,10 @@ Homepage: https://github.com/linuxdeepin/dde-control-center
 Priority: optional
 Section: admin
 Filename: pool/main/d/dde-control-center/dde-control-center_6.1.113_amd64.deb
-Size: 55587112
-SHA256: 83b1b8f77ed3c0d4e2b4aa328678efe6206d6b162cc68bd27543aac4929c6415
-SHA1: 6fd9b147c9cdb7d25c147c1d0821e2969cd6042c
-MD5sum: b2166e3bb34645d6221f446a41e843bd
+Size: 55586588
+SHA256: b365e93aba0322244c2003ed425b8b9528c47260cc9ffd48be27b271f574cc34
+SHA1: bf3148de169e8b55a219568515d292c16c48a37d
+MD5sum: 7ea368226a010e44eea5ce612c7b3986
 Description: New control center for Deepin Desktop Environment,
  Integrated control center with rich functions,Besides providing rich
  system setting items, the function level is simple, the logic is clear,
@@ -392,10 +392,10 @@ Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
 Filename: pool/main/d/dde-file-manager/dde-file-manager_6.6.11_amd64.deb
-Size: 39033492
-SHA256: 4ae1433edf5fc72b9d3f6663b748f0e7edc22e24996b6e447b8e5ec4ddb9b022
-SHA1: ecd42023a7d0611787a1ecef0cb8f50b71e8a1cd
-MD5sum: f72bb43d198059af46d4242ac0ad9c7d
+Size: 39032548
+SHA256: 665bc68c9d7c29c6937ec3ff84b4a9efe5ded65412deef55bcdb0985b1a83ca1
+SHA1: f9e74a354ae1277a8033c50862311ff48f535fa2
+MD5sum: c716b92775d05481966739051bac91ce
 Description: File manager front end
  File manager front-end of Deepin OS
 
@@ -429,10 +429,10 @@ Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
 Filename: pool/main/d/dde-file-manager/dde-file-manager-services-plugins_6.6.11_amd64.deb
-Size: 233180
-SHA256: 64433462f48e815e60f1f6a032dfe701cf44a9c194ddf82a5e6dc7bf9759b4b5
-SHA1: de9a80ee702fe11a2ba0bd04a2f9dd30c35c3710
-MD5sum: 9d7f71d1435fc2d45e7e14e1b16e2c8a
+Size: 233620
+SHA256: d121dd5cabc70b05b03df0b4752672e13bcf0286cacc66e2280ce561ef2da455
+SHA1: 3dc41b1a3e0838f1ed24ceae4f2acda2ddc6dcae
+MD5sum: 071c10019bde1d4542ab444ac2aa357f
 Description: deepin desktop-environment - deepin-service-manager plugins module
  Deepin Desktop Environment (DDE) - deepin-service-manager plugins module.
 
@@ -447,10 +447,10 @@ Replaces: dde-launcher
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-launchpad/dde-launchpad_2.0.52_amd64.deb
-Size: 715168
-SHA256: d1a2421a51c3669c41dd33a131dad0018e6edb5dc00c725fd35e91b856655696
-SHA1: 932b8b9dae74c2e63c2ba9c03e94ea948c21cbb4
-MD5sum: 04d0278098f418219249b96c85705f42
+Size: 715152
+SHA256: 04a1da325f9302807ff92eb2524d27b23a6d4e2485acede5daa46c83b67e4a92
+SHA1: 1de7b1a74aa00ecb939b0af5f40049ee8476acff
+MD5sum: 41b0f4dfbc0bda144bfa547935d53038
 Description: The "launcher" or "start menu" component for DDE
  Display all installed applications and allow user to launch applications, which is convenient for users to operate quickly
 
@@ -623,7 +623,7 @@ Package: dde-shell
 Version: 2.0.61+wb1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 9144
+Installed-Size: 9157
 Depends: dde-session (>= 2.0.33), dde-tray-loader (>= 2.0.41), libdde-shell (= 2.0.61+wb1), libdde-shell-dock (= 2.0.61+wb1), libdtk6declarative, libqt6sql6-sqlite, libqt6svg6, qml6-module-qt-labs-platform, qml6-module-qt-labs-qmlmodels, qml6-module-qtquick-controls2-styles-chameleon, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qt6-wayland (>= 6.8), dde-application-manager (>> 1.2.55), libc6 (>= 2.34), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6widget (>= 6.7.54), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6sql6 (>= 6.8.2), libqt6waylandclient6 (>= 6.10.2), libqt6waylandcompositor6 (>= 6.8.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.2.0), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-res0 (>= 1.10), libxcb1, libyaml-cpp0.9 (>= 0.7.0), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-waylandcompositor-private-abi (= 6.11.2)
 Breaks: dde-clipboard (<< 1:6.0.14), libdde-shell-dev (<< 2.0.38)
 Replaces: libdde-shell-dev (<< 2.0.38)
@@ -631,10 +631,10 @@ Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/dde-shell_2.0.61+wb1_amd64.deb
-Size: 1793312
-SHA256: 4ef7efcb48df40a4cade22653e7d9936ae4027710e9978496832cf2c6ca7d35c
-SHA1: 5a6f041a20dc6bd4dbd0ffa10b30ca2151a13969
-MD5sum: 1e384dac9534e6f5017c8454ef311a87
+Size: 1797044
+SHA256: 9d77fb6c4f3c6600ea833c237ff2d3cb85e97a1aecdbe2d41cb3fc9fe50bee73
+SHA1: 44f721e6d07a96c01b28aacc3cd8e6698af8f542
+MD5sum: 0a9e35b650730e9925a5e1d66e212d5a
 Description: Wrapper for dde-shell plugin system
  DDE Shell is a plugin-based desktop shell framework. This package
  provides the runtime components including dock, notification, OSD,
@@ -701,7 +701,7 @@ Package: dde-tray-loader
 Version: 2.0.44
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 5635
+Installed-Size: 5647
 Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6widget (>= 6.7.54), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-composite0, libxcb-damage0, libxcb-ewmh2 (>= 0.4.2), libxcb-image0 (>= 0.2), libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb-xtest0, libxcb1 (>= 1.8), libxcursor1 (>> 1.1.2), libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), deepin-desktop-schemas (>= 5.9.14), dde-qt6xcb-plugin, dde-daemon (>= 6.1.26)
 Conflicts: dde-dock, dde-dock-onboard-plugin
 Breaks: dde-shell (<< 2.0.55)
@@ -710,10 +710,10 @@ Homepage: http://www.deepin.org/
 Priority: optional
 Section: unknown
 Filename: pool/main/d/dde-tray-loader/dde-tray-loader_2.0.44_amd64.deb
-Size: 1034844
-SHA256: 3435e663c59ec823d7e4fec39ac6710433e0b93bb2de78e24974a34cbb91c3a3
-SHA1: 5bd8abb9a15dee51bfda6ca1e939ee299fc8beaf
-MD5sum: d9951cdab9f40c2f193534e91cd0db90
+Size: 1040952
+SHA256: 220d109fdfeb5fe76abf43fefb8bf3e9af9dae3b803ff3c5bde5f7c9d75eb5fe
+SHA1: fc3d300c4d64a0dbf5dcb9132ec5e92fddc317a5
+MD5sum: e20d2ba2c50c6fb6c4344a23df8a58f4
 Description: deepin desktop-environment - the plugins of tray for dde-dock
  Tray plugins module
 
@@ -1004,10 +1004,10 @@ Homepage: https://www.deepin.org/
 Priority: extra
 Section: libdevel
 Filename: pool/main/d/deepin-movie-reborn/deepin-movie_6.5.62_amd64.deb
-Size: 9967420
-SHA256: 3be564a33453ae5e110681f2c86d16331c1bab5f4cdd0c98a0915fb92f98a89e
-SHA1: 5c572b6da3d353760201245353f9f2e2c2135dea
-MD5sum: c1a0ed43d69ff757d62b57777b80cb97
+Size: 9969428
+SHA256: 3ecb478e4e692e0738b9edff64578130b0bbc671f00c67214a157d71106c3222
+SHA1: 454e5ea27c9e715a86ef79a761b9027e83eb7508
+MD5sum: b784609bf94ece1e990ebc0b74ec40b6
 Description: movie player
  Movie is a full-featured video player, supporting playing local and streaming media in multiple video formats.
 
@@ -1557,7 +1557,7 @@ Source: dde-file-manager
 Version: 6.6.11
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 16276
+Installed-Size: 16280
 Depends: libappimage1.0abi1t64 (>= 1.0.4-3~), libc6 (>= 2.38), libdfm-extension (= 6.6.11), libdfm6-burn, libdfm6-io, libdfm6-mount, libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6log (>= 6.7.54), libdtk6widget (>= 6.7.54), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.58.0), libheif1 (>= 1.0.0), libicu78 (>= 78.1-1~), libminizip1t64, libmount1 (>= 2.19.1), libpoppler-cpp3 (>= 26.07.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.1.2), libqt6sql6 (>= 6.8.2), libqt6svg6 (>= 6.6.0), libqt6svgwidgets6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.7.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libx11-6, zlib1g (>= 1:1.1.4), gvfs-backends (>= 1.27.3), cryptsetup, gnome-keyring
 Conflicts: dfmplugin-disk-encrypt
 Breaks: dde-file-manager (<< 6.5.147)
@@ -1567,10 +1567,10 @@ Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
 Filename: pool/main/d/dde-file-manager/libdde-file-manager_6.6.11_amd64.deb
-Size: 3940732
-SHA256: 084234a890aeb99a93abde3cdb7a2619b7205241b5c2b671bac4d3aa69bc3b62
-SHA1: 2bc1b8da05c20e16b95a33c49a10c8c50bdad382
-MD5sum: 26c40179aa88a4417a67ef0ba82915ef
+Size: 3938956
+SHA256: 73fe0d0b6de849731fb9685fef964ca9a803275b4745e868562a75acdbe2311f
+SHA1: 00a81b528021e185aed9233b360e7208c0c23632
+MD5sum: b5ccf438424342451aa50fa60cad1e3f
 Description: DDE File Manager core librarys
  This package contains the shared libraries.
 
@@ -1626,10 +1626,10 @@ Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/libdde-shell_2.0.61+wb1_amd64.deb
-Size: 205152
-SHA256: 0d1bfa2ed0d222de21079d3ba5c93fe15261e52fb0ec90d29b77eb8815aea123
-SHA1: eb52eb045c35e451f4d1f0e4391b229e83f3c239
-MD5sum: 2b772f1ce13ee0c8aa31fb7a78f9c704
+Size: 205172
+SHA256: 018b23a2338d9849ca0e0f62941917e6440c90602cc8cf81f2cf5cd5d97c3d52
+SHA1: c53b5259d6b2387a2d947cbdb3a387cbab20cebe
+MD5sum: 54b0c576e7efadb6bce456e7ecace282
 Description: DDE Shell library
  DDE Shell is a plugin system that integrates plugins
  developed based on this plugin system into DDE.
@@ -2112,10 +2112,10 @@ Homepage: https://www.deepin.org/
 Priority: extra
 Section: libdevel
 Filename: pool/main/d/deepin-movie-reborn/libdmr_6.5.62_amd64.deb
-Size: 428200
-SHA256: cddf807de502d81c5daf0ad3753f1705c33f9a4d25b35be6b06b76e0ddf858d7
-SHA1: 4f96b3f56fea8b7f79741814d317c411dfcaceff
-MD5sum: f0cb09372dcc873fec9615e755271a09
+Size: 427804
+SHA256: 69a5269163ae748b16eb38d691a1dfda9347cb33b451ee23bcd00cc71ff64812
+SHA1: 1a5add8ff4732b620d20d320fd30f81b93100a0e
+MD5sum: 6a7331a845e8c5042eee5d42503f9a6d
 Description: movie player widget library
  deepin movie player widget library
 
@@ -3079,7 +3079,7 @@ Package: treeland
 Version: 0.12.1
 Architecture: amd64
 Maintainer: rewine <luhongxu@deepin.org>
-Installed-Size: 19786
+Installed-Size: 19770
 Depends: qml6-module-qtquick-layouts, qml6-module-qtquick-effects, qml6-module-qtquick-particles, treeland-data (= 0.12.1), xwayland, accountsservice, treeland-wallpaper-factory, libc6 (>= 2.35), libddm (>= 0.5.0), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.122), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6systemsettings (>= 6.6.22), libegl1, libgbm1 (>= 21.1.0), libgcc-s1 (>= 3.0), libgles2, libinput10 (>= 1.26.0), liblcms2-2 (>= 2.6), libliftoff0 (>= 0.4.1), libopengl0, libpam0g (>= 0.99.7.1), libpixman-1-0 (>= 0.44.0), libqt6concurrent6 (>= 6.8.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6httpserver6 (>= 6.8.2), libqt6network6 (>= 6.8.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.8.2), libqt6quickcontrols2-6 (>= 6.8.0), libqt6quicktemplates2-6 (>= 6.8.0), libqt6remoteobjects6 (>= 6.7.2), libqt6waylandclient6 (>= 6.10.2), libqt6websockets6 (>= 6.6.0), libseat1 (>= 0.5.0), libstdc++6 (>= 14), libsystemd0 (>= 254), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.1), libwayland-server0 (>= 1.24.0), libxau6 (>= 1:1.0.11), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-errors0 (>= 1.0.1), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-present0, libxcb-randr0 (>= 1.3), libxcb-render-util0, libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-xfixes0 (>= 1.15), libxcb-xinput0 (>= 1.17.0), libxcb1 (>= 1.11.1), libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-remoteobjects-private-abi (= 6.11.2)
 Recommends: ddm (>= 0.5.0)
 Conflicts: libwaylib, qwlroots
@@ -3089,10 +3089,10 @@ Homepage: https://github.com/linuxdeepin/treeland.git
 Priority: optional
 Section: dde
 Filename: pool/main/t/treeland/treeland_0.12.1_amd64.deb
-Size: 4042964
-SHA256: ad495f4d1f39bbde0f53fac86bc3bf93441ae2aa5f73903b6875d49bef848c78
-SHA1: 00bf1326789aafe4e7206d0b7b7fd16ebe63ef88
-MD5sum: 8249296c4eb06cb9491d949fe0569ba1
+Size: 4039492
+SHA256: 51e8ec90174e0c36f9e3f2805e6c13194b230044bb408ce806884c3a1836a994
+SHA1: 869066c165bbade7d237e242a28cc1b49e21e6f1
+MD5sum: 3be107386d6b55f718ef3248a3140186
 Description: a Wayland compositor based on wlroots and QML, designed with an attractive and elegant appearance.
 
 Package: treeland-data
