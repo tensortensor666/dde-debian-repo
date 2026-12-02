@@ -2,16 +2,16 @@ Package: dde-api
 Version: 6.0.49
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 86102
+Installed-Size: 86104
 Depends: adduser, alsa-utils, bc, blur-effect, coreutils (>= 8.30), fontconfig, libcanberra-pulse, locales, rfkill, fonts-unifont, systemd | systemd-standalone-sysusers | systemd-sysusers, libasound2t64 (>= 1.0.16), libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.70.0), libgtk-3-0t64 (>= 3.0.0), libpulse0 (>= 0.99.1), libx11-6
 Homepage: http://www.deepin.org
 Priority: optional
 Section: devel
 Filename: pool/main/d/dde-api/dde-api_6.0.49_amd64.deb
-Size: 18758508
-SHA256: d0acb8b9904454ee889ea5fe0fcf7e96f56c00900ea8c2941aa78744402496ac
-SHA1: 79e2df1e5b1b66f3ae934390c7e148aa8bc5738f
-MD5sum: dc43a5f388ff38800d984cbcc3be7205
+Size: 18759072
+SHA256: 8639cdc2764ade5a27e53f0f07fd62bb4f6be38a2a092a9892fea97b23c4697d
+SHA1: d1b70b3e228d8d6504eef659efffaf77396f9496
+MD5sum: 6ba3ef261ab4fbb78f9d61cf5ad13d7c
 Description: Go-lang bingdings for dde-daemon
  DDE API provides some dbus interfaces that is used for screen zone
  detecting, thumbnail generating, sound playing, etc.
@@ -41,16 +41,16 @@ Source: dde-api
 Version: 6.0.49
 Architecture: all
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 337
+Installed-Size: 412
 Depends: golang-github-linuxdeepin-go-lib-dev (>= 1.2.13), golang-gir-gio-2.0-dev (>> 1.2.0+), golang-gir-glib-2.0-dev (>> 1.2.0+), golang-gir-gobject-2.0-dev (>> 1.2.0+), golang-gir-gudev-1.0-dev (>> 1.2.0+), golang-github-gosexy-gettext-dev, golang-github-linuxdeepin-go-dbus-factory-dev (>> 0.7.0+), golang-github-linuxdeepin-go-x11-client-dev (>= 0.0.4), golang-gopkg-alecthomas-kingpin.v2-dev, libcairo2-dev, libcanberra-dev, libfreetype6-dev, libgdk-pixbuf-2.0-dev, libgtk-3-dev, libpoppler-glib-dev, librsvg2-dev, libxi-dev
 Homepage: http://www.deepin.org
 Priority: optional
 Section: devel
 Filename: pool/main/d/dde-api/dde-api-dev_6.0.49_all.deb
-Size: 56056
-SHA256: d7d6d895fc23ef684185f7f5c37c7fdc136e39beb384679406766683399da250
-SHA1: 2b1570c3632beafd33e0533b770daa84f7f43c48
-MD5sum: 0ff320afd9ba89fb435bc42f1e2f102d
+Size: 69912
+SHA256: fc02bd310c581a067878aa24c6cff21103519389f5bf277c25f584c864e2c42b
+SHA1: 157985d50ac97ce0bc993b9d5567e47447bd31e2
+MD5sum: 76c291f544d9a8c82e177fa00c885adf
 Description: Go-lang bindings for dde-daemon -- dev file
  DDE API provides some dbus interfaces that is used for screen zone
  detecting, thumbnail generating, sound playing, etc.
@@ -77,15 +77,15 @@ Version: 1.2.63
 Architecture: amd64
 Maintainer: He YuMing <heyuming@deepin.org>
 Installed-Size: 2215
-Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.54), libgcc-s1 (>= 3.0), libqt6concurrent6 (>= 6.1.2), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6waylandclient6 (>= 6.10.2), libstdc++6 (>= 14), libsystemd0 (>= 237), libwayland-client0 (>= 1.20.0), qt6-base-private-abi (= 6.11.2)
+Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.55), libgcc-s1 (>= 3.0), libqt6concurrent6 (>= 6.1.2), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6waylandclient6 (>= 6.10.2), libstdc++6 (>= 14), libsystemd0 (>= 237), libwayland-client0 (>= 1.20.0), qt6-base-private-abi (= 6.11.2)
 Homepage: https://github.com/linuxdeepin/dde-application-manager
 Priority: optional
 Section: utils
 Filename: pool/main/d/dde-application-manager/dde-application-manager_1.2.63_amd64.deb
-Size: 530220
-SHA256: c7e39dc070292f9c50edf2f3e52e70510a3a5acbd8c6d08cd49733599a422bcc
-SHA1: c49e62e9f80fb01b6125a1b75cfdddb4981aed9b
-MD5sum: ae1334ada38775171434b27c21e354de
+Size: 529572
+SHA256: 8d9a807d9252bdca1f7b696769c0d9d499d6bf696b7512aa361b65bfe6f5af0c
+SHA1: ff402a88e2c1b594ad227b0b24d9073d9cf12c4e
+MD5sum: 79c363488a14601519f29e2767a42cbc
 Description: Application manager for DDE.
   Launch applications by systemd for more caps.
 
@@ -147,8 +147,8 @@ Package: dde-control-center
 Version: 6.1.113
 Architecture: amd64
 Maintainer: Deepin Sysdev <sysdev@deepin.com>
-Installed-Size: 82952
-Depends: libc6 (>= 2.34), libdareader1, libdde-shell (>= 2.0.61+wb1), libdeepin-pw-check, libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6widget (>= 6.7.54), libffmpegthumbnailer4v5 (>= 2.3.1+dfsg), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6qmlmodels6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libxcursor1 (>> 1.1.2), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qt-labs-qmlmodels, qml6-module-qtmultimedia, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, libdtk6declarative (>> 6.7.40), netselect, dde-daemon (>> 6.1.99), deepin-screensaver, dde-services (>> 1.0.39)
+Installed-Size: 83354
+Depends: libc6 (>= 2.34), libdareader1, libdde-shell (>= 2.0.61+wb1), libdeepin-pw-check, libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6widget (>= 6.7.55), libffmpegthumbnailer4v5 (>= 2.3.1+dfsg), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6qmlmodels6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libxcursor1 (>> 1.1.2), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qt-labs-qmlmodels, qml6-module-qtmultimedia, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, libdtk6declarative (>> 6.7.40), netselect, dde-daemon (>> 6.1.99), deepin-screensaver, dde-services (>> 1.0.39)
 Recommends: dde-tray-loader, uos-license-content
 Conflicts: dde-control-center-dock
 Replaces: dde-control-center-dock, dde-tray-loader (<= 2.0.44)
@@ -156,10 +156,10 @@ Homepage: https://github.com/linuxdeepin/dde-control-center
 Priority: optional
 Section: admin
 Filename: pool/main/d/dde-control-center/dde-control-center_6.1.113_amd64.deb
-Size: 55586588
-SHA256: b365e93aba0322244c2003ed425b8b9528c47260cc9ffd48be27b271f574cc34
-SHA1: bf3148de169e8b55a219568515d292c16c48a37d
-MD5sum: 7ea368226a010e44eea5ce612c7b3986
+Size: 55641856
+SHA256: 0f29b9bf8acba05ed7b60a12bf916faba43a3ef30a9d47f9584f9f9df792c90b
+SHA1: e5d349c8f8043111350bf085253e713f1d750878
+MD5sum: 4a1eff544f47059d03a61a4d7719a33a
 Description: New control center for Deepin Desktop Environment,
  Integrated control center with rich functions,Besides providing rich
  system setting items, the function level is simple, the logic is clear,
@@ -305,22 +305,22 @@ Description: deepin desktop-environment - dde-dconfig-editor module
 
 Package: dde-desktop
 Source: dde-file-manager
-Version: 6.6.11
+Version: 6.6.13
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 7219
-Depends: libc6 (>= 2.34), libdde-file-manager (= 6.6.11), libdde-shell (>= 2.0.61+wb1), libdfm6-io, libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6widget (>= 6.7.54), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 14), libxcb1, qt6-base-private-abi (= 6.11.2), libqt6sql6-sqlite, qt6-translations-l10n, libimageeditor6
+Installed-Size: 7220
+Depends: libc6 (>= 2.34), libdde-file-manager (= 6.6.13), libdde-shell (>= 2.0.61+wb1), libdfm6-io, libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6widget (>= 6.7.55), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 14), libxcb1, qt6-base-private-abi (= 6.11.2), libqt6sql6-sqlite, qt6-translations-l10n, libimageeditor6
 Recommends: deepin-screensaver
 Conflicts: dde-desktop-plugins, dde-file-manager-oem, dde-workspace (<< 2.90.5)
 Replaces: dde-desktop-plugins, dde-file-manager (<< 6.0.1), dde-file-manager-oem
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dde-file-manager/dde-desktop_6.6.11_amd64.deb
-Size: 1648304
-SHA256: 5caf5f3ac8147f808c9b841d1b44898acd0a087a2574d6accc549b0397096b71
-SHA1: 647e94c1be7681bdda1cb8bd5c6e523ea2931433
-MD5sum: d05f37164b5b51aeacb913c35399ef60
+Filename: pool/main/d/dde-file-manager/dde-desktop_6.6.13_amd64.deb
+Size: 1649224
+SHA256: c820e6809420a4612bdf9253b55080f0c501d6a4f8ed99ab228738e9edfaadcf
+SHA1: 96b0b9443d2a0aafa100aca0266a513c2c2a99a2
+MD5sum: 21899192ffb6dd247076db51bb8bf38b
 Description: deepin desktop-environment - desktop module
  Deepin Desktop Environment (DDE) - desktop module.
 
@@ -343,19 +343,19 @@ Description: Device formatter
 
 Package: dde-disk-mount-plugin
 Source: dde-file-manager
-Version: 6.6.11
+Version: 6.6.13
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 556
-Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6widget (>= 6.7.54), libgcc-s1 (>= 3.0), libmount1 (>= 2.19.1), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.11.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5)
+Installed-Size: 557
+Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6widget (>= 6.7.55), libgcc-s1 (>= 3.0), libmount1 (>= 2.19.1), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.11.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5)
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dde-file-manager/dde-disk-mount-plugin_6.6.11_amd64.deb
-Size: 169168
-SHA256: 856c5f07bb460936e336d269cc10965317de936eb89139bddebb543edcf2c0f9
-SHA1: 3bbf60d1aceaec57d158eef346b3ec8c2e37d800
-MD5sum: 3851ae1df42e05e057ef5662449abdf6
+Filename: pool/main/d/dde-file-manager/dde-disk-mount-plugin_6.6.13_amd64.deb
+Size: 169980
+SHA256: 617c3dea6484f2fb26211f3291406d4a50503ec308ace1cf52ba60c3cbee1cb6
+SHA1: 0dbb541c226d553831b6203c49c801d7be618f1e
+MD5sum: 8f149278e648472803af80840a374399
 Description: plugin of dde-dock
  Disk mount plugin of dde-dock which is created by dde-file-manager
 
@@ -379,11 +379,11 @@ Description: Wayland display configuration service for DDE
  Control Center on Treeland.
 
 Package: dde-file-manager
-Version: 6.6.11
+Version: 6.6.13
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 77947
-Depends: libc6 (>= 2.38), libcryptsetup12 (>= 2:2.4), libdde-file-manager (= 6.6.11), libdeepin-pdfium, libdevmapper1.02.1 (>= 2:1.02.197), libdfm6-io, libdfm6-mount, libdfm6-search, libdmr, libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6widget (>= 6.7.54), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libicu78 (>= 78.1-1~), libkf6syntaxhighlighting6 (>= 6.0.0), libmd4c0 (>= 0.2.7), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.1.2), libqt6sql6 (>= 6.8.2), libqt6svgwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.7.2), libsecret-1-0 (>= 0.7), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libtag2 (>= 2.0), qt6-base-private-abi (= 6.11.2), pkexec, socat, cryfs, dde-device-formatter, libblockdev-crypto2 | libblockdev-crypto3, dde-file-manager-services-plugins (= 6.6.11), qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, tpm2-abrmd, libtss2-tcti-pcap0t64, libtss2-tcti-tabrmd0
+Installed-Size: 82925
+Depends: libc6 (>= 2.38), libcryptsetup12 (>= 2:2.4), libdde-file-manager (= 6.6.13), libdeepin-pdfium, libdevmapper1.02.1 (>= 2:1.02.197), libdfm6-io, libdfm6-mount, libdfm6-search, libdmr, libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6widget (>= 6.7.55), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libicu78 (>= 78.1-1~), libkf6syntaxhighlighting6 (>= 6.0.0), libmd4c0 (>= 0.2.7), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.1.2), libqt6sql6 (>= 6.8.2), libqt6svgwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.7.2), libsecret-1-0 (>= 0.7), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libtag2 (>= 2.0), qt6-base-private-abi (= 6.11.2), pkexec, socat, cryfs, dde-device-formatter, libblockdev-crypto2 | libblockdev-crypto3, dde-file-manager-services-plugins (= 6.6.13), qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, tpm2-abrmd, libtss2-tcti-pcap0t64, libtss2-tcti-tabrmd0
 Recommends: avfs, samba
 Conflicts: dde-file-manager-common-plugins, dde-file-manager-daemon-plugins, dde-file-manager-plugins, dde-file-manager-preview, dde-file-manager-preview-plugins
 Breaks: dde-desktop (<< 6.5.102), dde-file-manager-services-plugins (<< 6.5.102)
@@ -391,48 +391,48 @@ Replaces: dde-desktop (<< 6.5.102), dde-file-manager-common-plugins, dde-file-ma
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dde-file-manager/dde-file-manager_6.6.11_amd64.deb
-Size: 39032548
-SHA256: 665bc68c9d7c29c6937ec3ff84b4a9efe5ded65412deef55bcdb0985b1a83ca1
-SHA1: f9e74a354ae1277a8033c50862311ff48f535fa2
-MD5sum: c716b92775d05481966739051bac91ce
+Filename: pool/main/d/dde-file-manager/dde-file-manager_6.6.13_amd64.deb
+Size: 43639604
+SHA256: 2ce89e122d7976ab73192615f84caf0e7f2bb5f55d70045e759f4e3887758ab4
+SHA1: 8d7178d8834923dd073454d021ff563ae69dda73
+MD5sum: 3395b7f5ac13cdb4a70c0137df8055ab
 Description: File manager front end
  File manager front-end of Deepin OS
 
 Package: dde-file-manager-dev
 Source: dde-file-manager
-Version: 6.6.11
+Version: 6.6.13
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 285
-Depends: libdde-file-manager (= 6.6.11), libdfm6-io-dev, libdfm6-mount-dev, libdfm6-burn-dev
+Installed-Size: 286
+Depends: libdde-file-manager (= 6.6.13), libdfm6-io-dev, libdfm6-mount-dev, libdfm6-burn-dev
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dde-file-manager/dde-file-manager-dev_6.6.11_amd64.deb
-Size: 65200
-SHA256: 6e8ec8a86deeaf3c70550efcc56327d3ec969f620652e0ba2455b859df0d6d17
-SHA1: b03e01f548f49991490e3c2d92423a6db7fd34c5
-MD5sum: 7b1e4c5122633415526e677e2f152385
+Filename: pool/main/d/dde-file-manager/dde-file-manager-dev_6.6.13_amd64.deb
+Size: 65640
+SHA256: 4f5ba9b36af82fdb360823935d14aae1ebea2a383d7cb228141afaf5d7153826
+SHA1: 5d38e2edb85549c373f175b44e1304094c508a0c
+MD5sum: fb6256f1e6302f11929362f5a150ff65
 Description: DDE File Manager Devel library
  This package contains the header files and static libraries
  of dde-file-manager
 
 Package: dde-file-manager-services-plugins
 Source: dde-file-manager
-Version: 6.6.11
+Version: 6.6.13
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 861
-Depends: libc6 (>= 2.14), libcryptsetup12 (>= 2:2.0), libdde-file-manager (>= 6.6.11), libdfm6-mount, libdtk6core (>= 6.7.54), libgcc-s1 (>= 3.0), libmount1 (>= 2.20.1), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libstdc++6 (>= 14)
+Installed-Size: 862
+Depends: libc6 (>= 2.14), libcryptsetup12 (>= 2:2.0), libdde-file-manager (>= 6.6.13), libdfm6-mount, libdtk6core (>= 6.7.55), libgcc-s1 (>= 3.0), libmount1 (>= 2.20.1), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libstdc++6 (>= 14)
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dde-file-manager/dde-file-manager-services-plugins_6.6.11_amd64.deb
-Size: 233620
-SHA256: d121dd5cabc70b05b03df0b4752672e13bcf0286cacc66e2280ce561ef2da455
-SHA1: 3dc41b1a3e0838f1ed24ceae4f2acda2ddc6dcae
-MD5sum: 071c10019bde1d4542ab444ac2aa357f
+Filename: pool/main/d/dde-file-manager/dde-file-manager-services-plugins_6.6.13_amd64.deb
+Size: 233900
+SHA256: 717ea46414072fac51401a0cf3d12ec2b04f73af7448a65b95090c9969d2fa30
+SHA1: 1776eec7c077e8d36fcf9b0c620e1c168b42b22f
+MD5sum: cc464a40f3a9490ba259f3abba9b9dce
 Description: deepin desktop-environment - deepin-service-manager plugins module
  Deepin Desktop Environment (DDE) - deepin-service-manager plugins module.
 
@@ -623,18 +623,18 @@ Package: dde-shell
 Version: 2.0.61+wb1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 9157
-Depends: dde-session (>= 2.0.33), dde-tray-loader (>= 2.0.41), libdde-shell (= 2.0.61+wb1), libdde-shell-dock (= 2.0.61+wb1), libdtk6declarative, libqt6sql6-sqlite, libqt6svg6, qml6-module-qt-labs-platform, qml6-module-qt-labs-qmlmodels, qml6-module-qtquick-controls2-styles-chameleon, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qt6-wayland (>= 6.8), dde-application-manager (>> 1.2.55), libc6 (>= 2.34), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6widget (>= 6.7.54), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6sql6 (>= 6.8.2), libqt6waylandclient6 (>= 6.10.2), libqt6waylandcompositor6 (>= 6.8.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.2.0), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-res0 (>= 1.10), libxcb1, libyaml-cpp0.9 (>= 0.7.0), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-waylandcompositor-private-abi (= 6.11.2)
+Installed-Size: 9221
+Depends: dde-session (>= 2.0.33), dde-tray-loader (>= 2.0.41), libdde-shell (= 2.0.61+wb1), libdde-shell-dock (= 2.0.61+wb1), libdtk6declarative, libqt6sql6-sqlite, libqt6svg6, qml6-module-qt-labs-platform, qml6-module-qt-labs-qmlmodels, qml6-module-qtquick-controls2-styles-chameleon, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qt6-wayland (>= 6.8), dde-application-manager (>> 1.2.55), libc6 (>= 2.34), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6widget (>= 6.7.55), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6sql6 (>= 6.8.2), libqt6waylandclient6 (>= 6.10.2), libqt6waylandcompositor6 (>= 6.8.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.2.0), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-res0 (>= 1.10), libxcb1, libyaml-cpp0.9 (>= 0.7.0), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-waylandcompositor-private-abi (= 6.11.2)
 Breaks: dde-clipboard (<< 1:6.0.14), libdde-shell-dev (<< 2.0.38)
 Replaces: libdde-shell-dev (<< 2.0.38)
 Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/dde-shell_2.0.61+wb1_amd64.deb
-Size: 1797044
-SHA256: 9d77fb6c4f3c6600ea833c237ff2d3cb85e97a1aecdbe2d41cb3fc9fe50bee73
-SHA1: 44f721e6d07a96c01b28aacc3cd8e6698af8f542
-MD5sum: 0a9e35b650730e9925a5e1d66e212d5a
+Size: 1810348
+SHA256: 72674c991d338bb24b3b6588136d8a068bd74267d86ae3730cc57d8a4eca94db
+SHA1: 9fe1a1c1b63461dbf4e9ae13a90edd680e31095e
+MD5sum: 61f24475c2e42d6037d6634cca30853d
 Description: Wrapper for dde-shell plugin system
  DDE Shell is a plugin-based desktop shell framework. This package
  provides the runtime components including dock, notification, OSD,
@@ -664,16 +664,16 @@ Version: 2.0.61+wb1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
 Installed-Size: 240
-Depends: libdde-shell (= 2.0.61+wb1), qml6-module-qt-labs-platform, libc6 (>= 2.32), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6widget (>= 6.7.54), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5)
+Depends: libdde-shell (= 2.0.61+wb1), qml6-module-qt-labs-platform, libc6 (>= 2.32), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6widget (>= 6.7.55), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5)
 Multi-Arch: same
 Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/dde-shell-example_2.0.61+wb1_amd64.deb
 Size: 60472
-SHA256: 5c24d9c3f9c4c61e870e52639c39794d3ee4a86772ec5cab3de7cc306f364803
-SHA1: 8a65f24a466572474738fe2ffa93929bcf8d9b8e
-MD5sum: 9ed10c9a47c7e8c2fc0aab3187a8c5bf
+SHA256: 179e4cf7dc2a5f8e8484cb4871a1d465575dfa36aaf0214c1b10a39895fbb80a
+SHA1: 4cb9567836d931bc3fa6d1b3e91880498f64af8a
+MD5sum: 3a5d31c62a8208373fea2ec0299fc7c3
 Description: Example plugins for dde-shell
  This package contains example plugins demonstrating the
  dde-shell plugin system.
@@ -701,8 +701,8 @@ Package: dde-tray-loader
 Version: 2.0.44
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 5647
-Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6widget (>= 6.7.54), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-composite0, libxcb-damage0, libxcb-ewmh2 (>= 0.4.2), libxcb-image0 (>= 0.2), libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb-xtest0, libxcb1 (>= 1.8), libxcursor1 (>> 1.1.2), libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), deepin-desktop-schemas (>= 5.9.14), dde-qt6xcb-plugin, dde-daemon (>= 6.1.26)
+Installed-Size: 5645
+Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6widget (>= 6.7.55), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-composite0, libxcb-damage0, libxcb-ewmh2 (>= 0.4.2), libxcb-image0 (>= 0.2), libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb-xtest0, libxcb1 (>= 1.8), libxcursor1 (>> 1.1.2), libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), deepin-desktop-schemas (>= 5.9.14), dde-qt6xcb-plugin, dde-daemon (>= 6.1.26)
 Conflicts: dde-dock, dde-dock-onboard-plugin
 Breaks: dde-shell (<< 2.0.55)
 Replaces: dde-dock, dde-dock-onboard-plugin
@@ -710,10 +710,10 @@ Homepage: http://www.deepin.org/
 Priority: optional
 Section: unknown
 Filename: pool/main/d/dde-tray-loader/dde-tray-loader_2.0.44_amd64.deb
-Size: 1040952
-SHA256: 220d109fdfeb5fe76abf43fefb8bf3e9af9dae3b803ff3c5bde5f7c9d75eb5fe
-SHA1: fc3d300c4d64a0dbf5dcb9132ec5e92fddc317a5
-MD5sum: e20d2ba2c50c6fb6c4344a23df8a58f4
+Size: 1039192
+SHA256: be616e0f749b5a6598606f5981c1321964477728404e96a7ec45c84d5fd06744
+SHA1: 401301269b7f0cbee6dae9deeb6cdcba95d8ffa8
+MD5sum: 7d3e419722eb3ae2ca9d53ad3876864f
 Description: deepin desktop-environment - the plugins of tray for dde-dock
  Tray plugins module
 
@@ -761,16 +761,16 @@ Version: 6.1.113
 Architecture: amd64
 Maintainer: Deepin Sysdev <sysdev@deepin.com>
 Installed-Size: 921
-Depends: libc6 (>= 2.14), libdde-shell (>= 2.0.61+wb1), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6widget (>= 6.7.54), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14)
+Depends: libc6 (>= 2.14), libdde-shell (>= 2.0.61+wb1), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6widget (>= 6.7.55), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14)
 Recommends: dde-tray-loader
 Homepage: https://github.com/linuxdeepin/dde-control-center
 Priority: optional
 Section: admin
 Filename: pool/main/d/dde-control-center/dde-wirelesscasting-plugin_6.1.113_amd64.deb
 Size: 232108
-SHA256: 0efc54e9cd42ed01e62e25099f890f1efbaf2112f054bd52ea52f77aeb2cfed4
-SHA1: 108aa11aa4bbe93630c3befbed80886af649b4d4
-MD5sum: 48a5154f248d0b5eaaa3c74b39a43329
+SHA256: 18a5ff07b0f9b69c11820d5d02887622fe48d4890bf124fe009a71f510e73aa9
+SHA1: 3f9c799c5dc930bd593dfadb6a6610ea5ce88bb2
+MD5sum: 782174e841e76a38b7b6c82681e8a3f4
 Description: deepin desktop-environment - wireless casting plugin for dde-dock
  wireless casting plugin module
 
@@ -994,20 +994,20 @@ Description: dde live wallpaper - Summer Night Breeze
 
 Package: deepin-movie
 Source: deepin-movie-reborn
-Version: 6.5.62
+Version: 6.5.63
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
 Installed-Size: 23846
-Depends: libc6 (>= 2.38), libdrm2 (>= 2.3.1), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6widget (>= 6.7.54), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libmpris-qt6-1 (>= 1.0.0.1), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.7.2), libqt6opengl6 (>= 6.1.2), libqt6openglwidgets6 (>= 6.1.2), libqt6sql6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libqt6svgwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 14), libva-x11-2 (>= 1.0.3), libva2 (>= 1.0.3), libx11-6, libxcb-shape0, libxcb1, libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), dconf-gsettings-backend | gsettings-backend, va-driver-all, libavcodec63 (>= 7:6.0), libavformat63 (>= 7:6.0), libavutil61 (>= 7:6.0), libffmpegthumbnailer4v5, libmpv1 (>= 0.29) | libmpv2 (>= 0.36), libpulse0 (>= 0.99.1), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.4.0)
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.3.1), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6widget (>= 6.7.55), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libmpris-qt6-1 (>= 1.0.0.1), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.7.2), libqt6opengl6 (>= 6.1.2), libqt6openglwidgets6 (>= 6.1.2), libqt6sql6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libqt6svgwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 14), libva-x11-2 (>= 1.0.3), libva2 (>= 1.0.3), libx11-6, libxcb-shape0, libxcb1, libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), dconf-gsettings-backend | gsettings-backend, va-driver-all, libavcodec63 (>= 7:6.0), libavformat63 (>= 7:6.0), libavutil61 (>= 7:6.0), libffmpegthumbnailer4v5, libmpv1 (>= 0.29) | libmpv2 (>= 0.36), libpulse0 (>= 0.99.1), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.4.0)
 Recommends: libgpuinfo, uos-reporter, deepin-event-log
 Homepage: https://www.deepin.org/
 Priority: extra
 Section: libdevel
-Filename: pool/main/d/deepin-movie-reborn/deepin-movie_6.5.62_amd64.deb
-Size: 9969428
-SHA256: 3ecb478e4e692e0738b9edff64578130b0bbc671f00c67214a157d71106c3222
-SHA1: 454e5ea27c9e715a86ef79a761b9027e83eb7508
-MD5sum: b784609bf94ece1e990ebc0b74ec40b6
+Filename: pool/main/d/deepin-movie-reborn/deepin-movie_6.5.63_amd64.deb
+Size: 9968624
+SHA256: dc03d5e6ce448c258a6719d9dfe7b22eb0b17f6be8597371c95d70903a306c03
+SHA1: 01340c5b6ee7b68080c12b7cd23f5fe9810c7f72
+MD5sum: d68aa0c72294231a6e586d9143c5d7d5
 Description: movie player
  Movie is a full-featured video player, supporting playing local and streaming media in multiple video formats.
 
@@ -1189,19 +1189,19 @@ Description: Wayland protocols for Deepin
 
 Package: dtk6-exhibition
 Source: dtkdeclarative
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 21973
-Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.54), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), libdtk6declarative (= 6.7.54), qml6-module-qtquick-controls2-styles-chameleon (= 6.7.54)
+Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.55), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), libdtk6declarative (= 6.7.55), qml6-module-qtquick-controls2-styles-chameleon (= 6.7.55)
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libs
-Filename: pool/main/d/dtkdeclarative/dtk6-exhibition_6.7.54_amd64.deb
+Filename: pool/main/d/dtkdeclarative/dtk6-exhibition_6.7.55_amd64.deb
 Size: 10563400
-SHA256: 1bada8a7503836734432080bcc49bb0dec64b684896f450e03b8ac82a4883941
-SHA1: 7df70ea38ec6c5a42dffd122457e720e280bfde2
-MD5sum: 72710059cc5945f516404b973d47c32f
+SHA256: 7eb7c2c19a7e55dc7c6a90c9724863b57e10f44909342a64d947c48dd12b98c6
+SHA1: 3c4d605e54d73ceeea9cc263595bad5c466ed9db
+MD5sum: 344e1716954337469130348746051506
 Description: Deepin Tool Kit QML Controls example (DTK6 with Qt6)
  This package contains an application.
  .
@@ -1227,18 +1227,18 @@ Build-Ids: 5eb00f052101df31b3a804f625d5659a573a42a3
 
 Package: dtk6widget-examples
 Source: dtkwidget
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 18650
-Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6widget (= 6.7.54), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6printsupport6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5), libdtkdata
+Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6widget (= 6.7.55), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6printsupport6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5), libdtkdata
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkwidget/dtk6widget-examples_6.7.54_amd64.deb
-Size: 14805440
-SHA256: a7bb7b6d55ef8f4a677af30d746cd6021c71785584172f51c115804078284161
-SHA1: a9dcf6d25b286ac47ea6e973de0e3d0caab07633
-MD5sum: 2aa93cd5cb1f1deab7506cb86eec581a
+Filename: pool/main/d/dtkwidget/dtk6widget-examples_6.7.55_amd64.deb
+Size: 14803680
+SHA256: 532a83ac7b419a6c2f4a50e1ce8c0003a3e660b240078599cb19c1242c445be7
+SHA1: 63362fb1ea1601c8a15a82aaf8ee0b10bb4aa7f9
+MD5sum: 3ce379b627b36d065da70291b6efae11
 Description: dtk6widget-examples is generated by dtk6widget.
  DtkWidget is Deepin graphical user interface for deepin desktop development.
  .
@@ -1554,11 +1554,11 @@ Build-Ids: 7a9404a49cf6898688d0f2947dbc9fbaab393fbb
 
 Package: libdde-file-manager
 Source: dde-file-manager
-Version: 6.6.11
+Version: 6.6.13
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 16280
-Depends: libappimage1.0abi1t64 (>= 1.0.4-3~), libc6 (>= 2.38), libdfm-extension (= 6.6.11), libdfm6-burn, libdfm6-io, libdfm6-mount, libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6log (>= 6.7.54), libdtk6widget (>= 6.7.54), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.58.0), libheif1 (>= 1.0.0), libicu78 (>= 78.1-1~), libminizip1t64, libmount1 (>= 2.19.1), libpoppler-cpp3 (>= 26.07.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.1.2), libqt6sql6 (>= 6.8.2), libqt6svg6 (>= 6.6.0), libqt6svgwidgets6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.7.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libx11-6, zlib1g (>= 1:1.1.4), gvfs-backends (>= 1.27.3), cryptsetup, gnome-keyring
+Installed-Size: 16305
+Depends: libappimage1.0abi1t64 (>= 1.0.4-3~), libc6 (>= 2.38), libdfm-extension (= 6.6.13), libdfm6-burn, libdfm6-io, libdfm6-mount, libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6log0 (>= 6.7.53), libdtk6widget (>= 6.7.55), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.58.0), libheif1 (>= 1.0.0), libicu78 (>= 78.1-1~), libminizip1t64, libmount1 (>= 2.19.1), libpoppler-cpp3 (>= 26.07.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.1.2), libqt6sql6 (>= 6.8.2), libqt6svg6 (>= 6.6.0), libqt6svgwidgets6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.7.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libx11-6, zlib1g (>= 1:1.1.4), gvfs-backends (>= 1.27.3), cryptsetup, gnome-keyring
 Conflicts: dfmplugin-disk-encrypt
 Breaks: dde-file-manager (<< 6.5.147)
 Replaces: dde-file-manager (<< 6.5.147), dfmplugin-disk-encrypt
@@ -1566,11 +1566,11 @@ Multi-Arch: same
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dde-file-manager/libdde-file-manager_6.6.11_amd64.deb
-Size: 3938956
-SHA256: 73fe0d0b6de849731fb9685fef964ca9a803275b4745e868562a75acdbe2311f
-SHA1: 00a81b528021e185aed9233b360e7208c0c23632
-MD5sum: b5ccf438424342451aa50fa60cad1e3f
+Filename: pool/main/d/dde-file-manager/libdde-file-manager_6.6.13_amd64.deb
+Size: 3945488
+SHA256: eace0baf89ae958b2800dd587ce1a5f73e4d6a281dd7e215b3e4650eeb38ef8a
+SHA1: 7c322f2329d44834595c8d46cbe7d01e1852f838
+MD5sum: 18fd71e08bc599f61d5a475c067097e7
 Description: DDE File Manager core librarys
  This package contains the shared libraries.
 
@@ -1620,16 +1620,16 @@ Version: 2.0.61+wb1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
 Installed-Size: 789
-Depends: libc6 (>= 2.14), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.2.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quicktemplates2-6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-shape0, libxcb1, libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
+Depends: libc6 (>= 2.14), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.2.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quicktemplates2-6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-shape0, libxcb1, libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
 Multi-Arch: same
 Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/libdde-shell_2.0.61+wb1_amd64.deb
 Size: 205172
-SHA256: 018b23a2338d9849ca0e0f62941917e6440c90602cc8cf81f2cf5cd5d97c3d52
-SHA1: c53b5259d6b2387a2d947cbdb3a387cbab20cebe
-MD5sum: 54b0c576e7efadb6bce456e7ecace282
+SHA256: 19d1ec4890119812d6ea74af51b1fa3f7e808634a7b2c5c3df858ff414fb7379
+SHA1: b5156d203ce9cb055351a1c8a3b618fbf5daebe2
+MD5sum: 6ba85eacfec3af8c9539a8731ce3f953
 Description: DDE Shell library
  DDE Shell is a plugin system that integrates plugins
  developed based on this plugin system into DDE.
@@ -1678,7 +1678,7 @@ Version: 2.0.61+wb1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
 Installed-Size: 136
-Depends: libc6 (>= 2.14), libdde-shell (>= 2.0.61+wb1), libdtk6core (>= 6.7.54), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libstdc++6 (>= 5)
+Depends: libc6 (>= 2.14), libdde-shell (>= 2.0.61+wb1), libdtk6core (>= 6.7.55), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libstdc++6 (>= 5)
 Breaks: libdde-shell-dock-dev (<< 2.0.39)
 Replaces: libdde-shell-dock-dev (<< 2.0.39)
 Multi-Arch: same
@@ -1687,9 +1687,9 @@ Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/libdde-shell-dock_2.0.61+wb1_amd64.deb
 Size: 51560
-SHA256: bc66f1914d7e7421996f907ff1efa0f051217f49578643b855e32cd0e41e9afd
-SHA1: d81daa5b936cf029f345a5d72042fcfca4bdb768
-MD5sum: 808650feceafab4d8ef48decd5ca6a0c
+SHA256: 703f1d406929ac6ea4dc54a1506d8f599057c0806a55d13e15ee8dcc07e39665
+SHA1: 505546793d1a21fd1dea41f62d95facb3fd924e6
+MD5sum: aadaa823be530cccac20d6c472ec46a0
 Description: DDE Shell dock library
  DDE Shell Dock is a library for dock item info.
 
@@ -1912,37 +1912,37 @@ Description: deepin desktop-environment - service frame for development
 
 Package: libdfm-extension
 Source: dde-file-manager
-Version: 6.6.11
+Version: 6.6.13
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 92
+Installed-Size: 93
 Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dde-file-manager/libdfm-extension_6.6.11_amd64.deb
-Size: 38052
-SHA256: ab333756551c46c0d4b75f850a24725feaba72a7895281df0117ba9737107563
-SHA1: 5389bef32c7875f47cc5624e5c86ad11f4e90898
-MD5sum: 00058ed18e3c0def7ef67942d87cd25c
+Filename: pool/main/d/dde-file-manager/libdfm-extension_6.6.13_amd64.deb
+Size: 38468
+SHA256: bb555903b86125d17968cd3ebac58515782563ab59cd71f0090baa1d934f3ae1
+SHA1: f34449cac861560e4a28cf8552bbf73b2e493504
+MD5sum: 619c3c0b7858f95122fe42d9ce65f180
 Description: extension library of dde-file-manager
  Extension library of dde-file-manager which is provided for third parties
 
 Package: libdfm-extension-dev
 Source: dde-file-manager
-Version: 6.6.11
+Version: 6.6.13
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 63
-Depends: libdfm-extension (= 6.6.11)
+Installed-Size: 64
+Depends: libdfm-extension (= 6.6.13)
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dde-file-manager/libdfm-extension-dev_6.6.11_amd64.deb
-Size: 30036
-SHA256: 31d24507de107b1c78011b1544b5e083add63681cbc3bd91ef5273d6e12824ae
-SHA1: 00fad119373431a74a65de6f8076f86ba828c912
-MD5sum: 1bf3d7c85d23fc591625e5774013489e
+Filename: pool/main/d/dde-file-manager/libdfm-extension-dev_6.6.13_amd64.deb
+Size: 30484
+SHA256: 38bc04ce0eb2406a7e5d8f4f23771653a72dba293a6e9672706b563298add5fd
+SHA1: 8921cda2398b135558f71888ccdd66ea8ac55626
+MD5sum: 4ef6f6ff773abf3e650928f05ff70198
 Description: Development package for libdfm-extension
  This package contains the header files and pkgconfig
  of libdfm-extension
@@ -2102,56 +2102,56 @@ Description: A library about searching files dev.
 
 Package: libdmr
 Source: deepin-movie-reborn
-Version: 6.5.62
+Version: 6.5.63
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
 Installed-Size: 1400
-Depends: libc6 (>= 2.38), libdrm2 (>= 2.3.1), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6widget (>= 6.7.54), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.7.2), libqt6opengl6 (>= 6.1.2), libqt6openglwidgets6 (>= 6.1.2), libqt6sql6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), qt6-base-private-abi (= 6.11.2), libavcodec63 (>= 7:6.0), libavformat63 (>= 7:6.0), libavutil61 (>= 7:6.0), libffmpegthumbnailer4v5, libmpv1 (>= 0.29) | libmpv2 (>= 0.36), libpulse0 (>= 0.99.1), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.4.0)
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.3.1), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6widget (>= 6.7.55), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.7.2), libqt6opengl6 (>= 6.1.2), libqt6openglwidgets6 (>= 6.1.2), libqt6sql6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), qt6-base-private-abi (= 6.11.2), libavcodec63 (>= 7:6.0), libavformat63 (>= 7:6.0), libavutil61 (>= 7:6.0), libffmpegthumbnailer4v5, libmpv1 (>= 0.29) | libmpv2 (>= 0.36), libpulse0 (>= 0.99.1), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.4.0)
 Multi-Arch: same
 Homepage: https://www.deepin.org/
 Priority: extra
 Section: libdevel
-Filename: pool/main/d/deepin-movie-reborn/libdmr_6.5.62_amd64.deb
-Size: 427804
-SHA256: 69a5269163ae748b16eb38d691a1dfda9347cb33b451ee23bcd00cc71ff64812
-SHA1: 1a5add8ff4732b620d20d320fd30f81b93100a0e
-MD5sum: 6a7331a845e8c5042eee5d42503f9a6d
+Filename: pool/main/d/deepin-movie-reborn/libdmr_6.5.63_amd64.deb
+Size: 428416
+SHA256: 91b658dcb5076c92f4ad8b489ca9eb7e8d09727aa59f828bf6b8f7798d7c6636
+SHA1: 6147c6776864da4edc618f8d2904e21f3f0f5dcd
+MD5sum: 6d9ca44e060de61f6713e00072a9212b
 Description: movie player widget library
  deepin movie player widget library
 
 Package: libdmr-dev
 Source: deepin-movie-reborn
-Version: 6.5.62
+Version: 6.5.63
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
 Installed-Size: 59
-Depends: libdmr (= 6.5.62), libgsettings-qt-dev
+Depends: libdmr (= 6.5.63), libgsettings-qt-dev
 Homepage: https://www.deepin.org/
 Priority: extra
 Section: libdevel
-Filename: pool/main/d/deepin-movie-reborn/libdmr-dev_6.5.62_amd64.deb
-Size: 19768
-SHA256: 36adf85632c0daa8aab46aa134972ff938db3b4c602af05eee2da5368a5e3680
-SHA1: cf740a3730f4a7309ead6ee47bf6c3132034dbf1
-MD5sum: 8b494e8bda2c4b3cbbf6eb6c4b911e15
+Filename: pool/main/d/deepin-movie-reborn/libdmr-dev_6.5.63_amd64.deb
+Size: 20208
+SHA256: 995641a570229ee9af01e431c3d7a0d65fcb9f9230e97afb460b3c1ba0b9d464
+SHA1: 778616ffb6ebb742a7ebf0b934cecdb8b361e4a9
+MD5sum: cf0bdc275208fa51c4e9b33853c23f4e
 Description: movie player widget library development headers
  deepin movie player widget library development headers
 
 Package: libdtk6core
 Source: dtkcore
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 1405
-Depends: libc6 (>= 2.34), libdbus-1-3 (>= 1.10), libdtk6log (>= 6.7.54), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 14), qt6-base-private-abi (= 6.11.2), lshw
+Depends: libc6 (>= 2.34), libdbus-1-3 (>= 1.10), libdtk6log0 (>= 6.7.53), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 14), qt6-base-private-abi (= 6.11.2), lshw
 Multi-Arch: same
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkcore/libdtk6core_6.7.54_amd64.deb
-Size: 505864
-SHA256: 298e42cb545904c4ca59df9c111bd847d573cfe6a891ca1dd9b76b8bd12abe61
-SHA1: 5c1da96757778d627ca4a1416213cd33f12007aa
-MD5sum: da867858683b47e110771ac501e8b494
+Filename: pool/main/d/dtkcore/libdtk6core_6.7.55_amd64.deb
+Size: 505516
+SHA256: 8f0d57b7a78b44cc27bcf539ebde821f5f8bfcb90a119dd1ef4574774ac1f824
+SHA1: c853e9b8ef45455e2c4e28968bd456e9d2ac0312
+MD5sum: 95384876f9d5f371cf60e399067ba051
 Description: Development ToolKit Core Library (DTK6 with Qt6)
  DTK Core is the base library of deepin Qt/C++ applications.
  .
@@ -2159,18 +2159,18 @@ Description: Development ToolKit Core Library (DTK6 with Qt6)
 
 Package: libdtk6core-bin
 Source: dtkcore
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 819
-Depends: libc6 (>= 2.34), libdtk6core (= 6.7.54), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.7.2), libqt6xml6 (>= 6.1.2), libstdc++6 (>= 13.1), qt6-base-private-abi (= 6.11.2)
+Depends: libc6 (>= 2.34), libdtk6core (= 6.7.55), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.7.2), libqt6xml6 (>= 6.1.2), libstdc++6 (>= 13.1), qt6-base-private-abi (= 6.11.2)
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkcore/libdtk6core-bin_6.7.54_amd64.deb
-Size: 333604
-SHA256: e77ed61874bbb3bdcd7c493227f5e842f1fecc0f1ef30c90f8cd91596a3435cf
-SHA1: 2281c9e1e7164c9c98ea40fd780622fc4a246ab7
-MD5sum: 023e289c498b45d695a4cfdc32016e18
+Filename: pool/main/d/dtkcore/libdtk6core-bin_6.7.55_amd64.deb
+Size: 333524
+SHA256: 6cd58ae2252d584c83065da5f74a5de25ebeb01839f6345aa9130cff07b3337a
+SHA1: 9f71149c41d3d60bde4e05f1c69a3c80d11e7c60
+MD5sum: bf7067246e6162baea9bc317af3d05b2
 Description: Development ToolKit Core Utilities (DTK6 with Qt6)
  DTK Core is the base library of deepin Qt/C++ applications.
  .
@@ -2215,18 +2215,18 @@ Build-Ids: aa99bc65623fed28d4b8ad67c0d0c2eff6178562
 
 Package: libdtk6core-dev
 Source: dtkcore
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 283
-Depends: libdtk6core (= 6.7.54), libdtk6core-bin (= 6.7.54), libdtkcommon-dev (>= 5.6.16), libdtk6log-dev
+Depends: libdtk6core (= 6.7.55), libdtk6core-bin (= 6.7.55), libdtkcommon-dev (>= 5.6.16), libdtk6log-dev
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkcore/libdtk6core-dev_6.7.54_amd64.deb
-Size: 40800
-SHA256: d94c940069fad523feeb1c57fea2028b56d89befe6e0dc39fcd0858ff2be7ea7
-SHA1: c543c271bbcc6e6b337dc76e722a2a355cbce74b
-MD5sum: 6f32fa9df3803d3ad2885a0356e08ed0
+Filename: pool/main/d/dtkcore/libdtk6core-dev_6.7.55_amd64.deb
+Size: 40816
+SHA256: d34014c708808737de66c956f4a350fd641ba65ec9135ffbadffbc67a9e4c5b5
+SHA1: 9335758c6ec6a225472e7e7985eed900557863e9
+MD5sum: 667f9fba116e7aa6441af4f762e7f773
 Description: Development ToolKit Core Devel Library (DTK6 with Qt6)
  DTK Core is the base library of deepin Qt/C++ applications.
  .
@@ -2234,17 +2234,17 @@ Description: Development ToolKit Core Devel Library (DTK6 with Qt6)
 
 Package: libdtk6core-doc
 Source: dtkcore
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 2626
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkcore/libdtk6core-doc_6.7.54_amd64.deb
-Size: 1876068
-SHA256: 02162b6e09f16b53b33596bc4baad8e900bcb0a2957c0b0dfdf2013ed7c40ed3
-SHA1: 72863307cd9698259c926401775238f7b8bcbfb8
-MD5sum: 143a7b5c5fe64de5590d7a7e55e64f7d
+Filename: pool/main/d/dtkcore/libdtk6core-doc_6.7.55_amd64.deb
+Size: 1876592
+SHA256: 9873ff5a62d1b74f481d172be743fe1c20223df5d872954cd32ad2e957d824bf
+SHA1: fc2b0d144a35c8fc77f448512c11bc869ecf48ec
+MD5sum: ef32cf8f6d517f30f2ac7f95192e866f
 Description: Development ToolKit Core Documentation
  DTK Core is the base library of deepin Qt/C++ applications.
  .
@@ -2252,20 +2252,20 @@ Description: Development ToolKit Core Documentation
 
 Package: libdtk6declarative
 Source: dtkdeclarative
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 8036
-Depends: libc6 (>= 2.32), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libgcc-s1 (>= 3.0), libgl1, libopengl0, libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.9.1), libqt6opengl6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6qmlmodels6 (>= 6.6.0), libqt6quick6 (>= 6.8.2), libstdc++6 (>= 14), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
+Depends: libc6 (>= 2.32), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libgcc-s1 (>= 3.0), libgl1, libopengl0, libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.9.1), libqt6opengl6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6qmlmodels6 (>= 6.6.0), libqt6quick6 (>= 6.8.2), libstdc++6 (>= 14), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
 Multi-Arch: same
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libs
-Filename: pool/main/d/dtkdeclarative/libdtk6declarative_6.7.54_amd64.deb
-Size: 1518052
-SHA256: 60c28250009d72a12596339a3ea93712146225589200a1a2fcfd23c6de0fa168
-SHA1: 46e86a010499b41907e0984c6c0d22f873b92e55
-MD5sum: df3e4446903ac2888e7849b61b90ecf9
+Filename: pool/main/d/dtkdeclarative/libdtk6declarative_6.7.55_amd64.deb
+Size: 1521480
+SHA256: 46164f5b4df609f2e7ec8d478fb0c6bb2bdc9be3d1d8e407e51ac95f0059ab03
+SHA1: d2485b8be465bb95d19a917b810d2251501a733d
+MD5sum: 9d6ef1f20678cceff1162355c8a1f64c
 Description: Deepin Tool Kit Declarative library (DTK6 with Qt6)
  Dtkdeclarative is base library of Deepin Qt/QtQuick applications.
  .
@@ -2293,19 +2293,19 @@ Build-Ids: 1e85622093485ddd4152d3d3c7f69635d92edba2 a42a4cef67c7bc4734e831c3b90c
 
 Package: libdtk6declarative-dev
 Source: dtkdeclarative
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 119
-Depends: libdtk6declarative (= 6.7.54), libdtk6core-dev, libdtk6gui-dev (>> 6.7.42), libdtkcommon-dev (>> 6.7.42), qt6-base-dev, qt6-declarative-dev
+Depends: libdtk6declarative (= 6.7.55), libdtk6core-dev, libdtk6gui-dev (>> 6.7.42), libdtkcommon-dev (>> 6.7.42), qt6-base-dev, qt6-declarative-dev
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libs
-Filename: pool/main/d/dtkdeclarative/libdtk6declarative-dev_6.7.54_amd64.deb
-Size: 21980
-SHA256: cd57f9301ad9b74439a9f17d1014e46c36f1fd7a167bf20da379250bc446e4a8
-SHA1: 38b8058e650fd08af1058c19ca2ccaec8eb6ae5e
-MD5sum: a3456657d3fede4c9eb016e74d256b91
+Filename: pool/main/d/dtkdeclarative/libdtk6declarative-dev_6.7.55_amd64.deb
+Size: 22020
+SHA256: e39a86bb80421dd4ccf607918bff16364ec1af10559495bc1c36aa6e2ebeec37
+SHA1: d15eb685bb078f81176b5001d9c143e758bb2c49
+MD5sum: 383ee70926cbf0fab5a0f8e347fc7dd6
 Description: Deepin Tool Kit Declarative Devel library (DTK6 with Qt6)
  Dtkdeclarative is base library of Deepin Qt/QtQuick applications.
  .
@@ -2314,36 +2314,36 @@ Description: Deepin Tool Kit Declarative Devel library (DTK6 with Qt6)
 
 Package: libdtk6declarative-doc
 Source: dtkdeclarative
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 4688
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libs
-Filename: pool/main/d/dtkdeclarative/libdtk6declarative-doc_6.7.54_amd64.deb
-Size: 3527684
-SHA256: 9ff9959745be80e21ec1b4ebf0c7347a1aa6fb4ed4a7094d4e1d74613e681f3d
-SHA1: ff00c5b66e84309e2b2201fa2e479a38ace078a6
-MD5sum: d9adf69f718596e694b9bc2fbe5b89dc
+Filename: pool/main/d/dtkdeclarative/libdtk6declarative-doc_6.7.55_amd64.deb
+Size: 3529616
+SHA256: 897cb7de802dd96ee5e9a5f9fd7777c912edc238682a6052567b31297a101659
+SHA1: 6690995a0e31c204a0e8967fb8f7eac8faff7fef
+MD5sum: d670b1a614eb02a2d9fbf6d7cd3ff38f
 Description: Deepin Tool Kit Declarative Devel library (DTK6 with Qt6 Document)
  Dtkdeclarative is base library of Deepin Qt/QtQuick applications.
 
 Package: libdtk6gui
 Source: dtkgui
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 1668
-Depends: libc6 (>= 2.29), libdtk6core (>= 6.7.54), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libgomp1 (>= 4.9), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.8.2), libqt6network6 (>= 6.1.2), libqt6waylandclient6 (>= 6.10.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), qt6-base-private-abi (= 6.11.2), qt6-image-formats-plugins
+Depends: libc6 (>= 2.29), libdtk6core (>= 6.7.55), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libgomp1 (>= 4.9), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.8.2), libqt6network6 (>= 6.1.2), libqt6waylandclient6 (>= 6.10.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), qt6-base-private-abi (= 6.11.2), qt6-image-formats-plugins
 Multi-Arch: same
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkgui/libdtk6gui_6.7.54_amd64.deb
-Size: 443384
-SHA256: ae4b80d57e24b47c62e19774daa86ab067cb46f2fbdfbdb3780a8991079e2698
-SHA1: c292d690e1fc761cbfed02def422263be3e7f0ab
-MD5sum: e2025ee18803c1a60e10fd1206e6f01b
+Filename: pool/main/d/dtkgui/libdtk6gui_6.7.55_amd64.deb
+Size: 443376
+SHA256: 35b3123a96be3db65ac7c18e3c9683078a88461c88fd35df4b3442f53323c71f
+SHA1: 4eadea60ecad6a54514e56dc2a15f93f4723c406
+MD5sum: ffc0aac473789dc7b960d571f25f577a
 Description: Development ToolKit Gui Library (DTK6 with Qt6)
  DTK Gui is the base library of deepin Qt/C++ applications.
  .
@@ -2351,18 +2351,18 @@ Description: Development ToolKit Gui Library (DTK6 with Qt6)
 
 Package: libdtk6gui-bin
 Source: dtkgui
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 308
-Depends: libc6 (>= 2.38), libdtk6core (>= 6.7.54), libdtk6gui (= 6.7.54), libgcc-s1 (>= 3.0), libqt6concurrent6 (>= 6.1.2), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 13.1), libx11-6
+Depends: libc6 (>= 2.38), libdtk6core (>= 6.7.55), libdtk6gui (= 6.7.55), libgcc-s1 (>= 3.0), libqt6concurrent6 (>= 6.1.2), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 13.1), libx11-6
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkgui/libdtk6gui-bin_6.7.54_amd64.deb
-Size: 76832
-SHA256: 86f5d669cda536e102c8b474ce0bcc79589ae3f4e200e8c24ee4d300eea640f2
-SHA1: d917e559f7cce5cf126db7399b14a0d5127e298e
-MD5sum: 1aa7bd4eccf23969cdc9c853c50744ed
+Filename: pool/main/d/dtkgui/libdtk6gui-bin_6.7.55_amd64.deb
+Size: 76860
+SHA256: 08649ebe175c49d16b5d98f91d43c46eb7700d49cd3572aff361e1407c7c35e7
+SHA1: c184c8e59d02220b95d89c381de21a01f711c3f0
+MD5sum: 1adfbbbe888d4f96935b4f526cc0450a
 Description: Development ToolKit Gui Utilities (DTK6 with Qt6)
  DTK Gui is the base library of deepin Qt/C++ applications.
  .
@@ -2407,18 +2407,18 @@ Build-Ids: e7673e0b3722872dff08d5c01619d09df8daae1a
 
 Package: libdtk6gui-dev
 Source: dtkgui
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 146
-Depends: libdtk6gui (= 6.7.54), libdtk6gui-bin (= 6.7.54), libdtkcommon-dev (>= 5.6.16), libdtk6core-dev
+Depends: libdtk6gui (= 6.7.55), libdtk6gui-bin (= 6.7.55), libdtkcommon-dev (>= 5.6.16), libdtk6core-dev
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkgui/libdtk6gui-dev_6.7.54_amd64.deb
-Size: 24712
-SHA256: 0177d15029a3e141a03c4bbe776de5065c43fc7ff311f3c6cf7cf5f65c77f3b9
-SHA1: 2e947b73ebb12f323012bd588a90fc73a7ec9e17
-MD5sum: fe19141c284e3dd0c29fe66ff9bdb47c
+Filename: pool/main/d/dtkgui/libdtk6gui-dev_6.7.55_amd64.deb
+Size: 24740
+SHA256: 93fdf0247efdb7c17471c328767334877c1a402c840dc0dcdd9d80e84a91bed4
+SHA1: 7326a258253bca5529ca4a2194580e121ecbebe4
+MD5sum: 50ac51243911677f9415efffa86e1b85
 Description: Development ToolKit Gui Devel Library (DTK6 with Qt6)
  DTK Gui is the base library of deepin Qt/C++ applications.
  .
@@ -2426,17 +2426,17 @@ Description: Development ToolKit Gui Devel Library (DTK6 with Qt6)
 
 Package: libdtk6gui-doc
 Source: dtkgui
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 4229
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkgui/libdtk6gui-doc_6.7.54_amd64.deb
-Size: 2925296
-SHA256: bdcfa907a7fb7ad5490cef697fbe2ab9f90a87b7435d555cd8ae7505736e8501
-SHA1: 5e749b511ac8ab9288ac01c39dd06c1973e7716a
-MD5sum: 35fabcd5b240da9e2bc1bb61e901d615
+Filename: pool/main/d/dtkgui/libdtk6gui-doc_6.7.55_amd64.deb
+Size: 2923548
+SHA256: 430d6c30d17fc46e591f88c51aa2c5474ebd05fd1381ea08809c30a36e704da8
+SHA1: 37a8ce9772e9027ff072453227fe8825e36eb7c3
+MD5sum: 5ed3c64f5df1761efa414e82fc3af3c4
 Description: Development ToolKit Gui (Document)
  DTK Gui is the base library of deepin Qt/C++ applications.
  .
@@ -2554,19 +2554,19 @@ Description: Deepin Tool Kit systemsettings devel library (DTK6 with Qt6)
 
 Package: libdtk6widget
 Source: dtkwidget
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 4675
-Depends: libc6 (>= 2.38), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.1.2), libqt6printsupport6 (>= 6.1.2), libqt6widgets6 (>= 6.7.2), libstartup-notification0 (>= 0.10), libstdc++6 (>= 14), libx11-6 (>= 2:1.2.99.901), libxcb-util1 (>= 0.4.0), libxcb1, libxext6, libxi6 (>= 2:1.2.99.4), qt6-base-private-abi (= 6.11.2), libdtkdata
+Depends: libc6 (>= 2.38), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.1.2), libqt6printsupport6 (>= 6.1.2), libqt6widgets6 (>= 6.7.2), libstartup-notification0 (>= 0.10), libstdc++6 (>= 14), libx11-6 (>= 2:1.2.99.901), libxcb-util1 (>= 0.4.0), libxcb1, libxext6, libxi6 (>= 2:1.2.99.4), qt6-base-private-abi (= 6.11.2), libdtkdata
 Multi-Arch: same
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkwidget/libdtk6widget_6.7.54_amd64.deb
-Size: 1174644
-SHA256: e2125eedc7a04f57c023c19063503d296e7f64b45cd3a16d8a90db4ebca05fed
-SHA1: 66a0484560ce0a4d1790a52060cbf4bf2839b9b6
-MD5sum: a4477e0e4314d6f6d99c822d2e1d98e8
+Filename: pool/main/d/dtkwidget/libdtk6widget_6.7.55_amd64.deb
+Size: 1175316
+SHA256: 8329cdde8434233a8d7459b344a886161e1ae956bc06854b375b4a2b7633d6ae
+SHA1: bc0306f4cce777a41d08fe6ff3939d96adec8560
+MD5sum: 3633ecdd9deb4833a2c9978df43a4c91
 Description: Deepin graphical user interface library (DTK6 with Qt6)
  DtkWidget is Deepin graphical user interface for deepin desktop development.
  .
@@ -2574,18 +2574,18 @@ Description: Deepin graphical user interface library (DTK6 with Qt6)
 
 Package: libdtk6widget-bin
 Source: dtkwidget
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 44
-Depends: libc6 (>= 2.34), libdtk6gui (>= 6.7.54), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libstdc++6 (>= 4.1.1), libdtk6widget (= 6.7.54)
+Depends: libc6 (>= 2.34), libdtk6gui (>= 6.7.55), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libstdc++6 (>= 4.1.1), libdtk6widget (= 6.7.55)
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkwidget/libdtk6widget-bin_6.7.54_amd64.deb
-Size: 15652
-SHA256: f0c15b92ee2fe32343e98c9368e992563359b1bd8d2ea95cc9ba7b4b289b0d37
-SHA1: 0f728c871dfa881a98e6922fcbdcf510a8100a2a
-MD5sum: bd55397547c9cd5de45a4fad58d377b9
+Filename: pool/main/d/dtkwidget/libdtk6widget-bin_6.7.55_amd64.deb
+Size: 15664
+SHA256: bb8407af0a9484112592222f61328b1c7df2b3b1d904a739a01ff389028c9bfa
+SHA1: af3dd90081a9b31848f34020d8a7dcfd90dc0864
+MD5sum: af0539e271820fc2877e07dd8f87895f
 Description: Deepin graphical user interface library utilities (DTK6 with Qt6)
  DtkWidget is Deepin graphical user interface for deepin desktop development.
  .
@@ -2631,18 +2631,18 @@ Build-Ids: 655d4c9fb5194f3df4dd44e2288f6d753e3c5d43
 
 Package: libdtk6widget-dev
 Source: dtkwidget
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 511
-Depends: libdtk6widget (= 6.7.54), libdtk6core-dev, libdtk6gui-dev, libcups2-dev
+Depends: libdtk6widget (= 6.7.55), libdtk6core-dev, libdtk6gui-dev, libcups2-dev
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkwidget/libdtk6widget-dev_6.7.54_amd64.deb
-Size: 63416
-SHA256: ce1bfc21f21a08e76afc452b0168169a735ba3539f1103feaf2552dd54e63c2c
-SHA1: 45b73bc8e642c51f6e7ec706942421436e8518d7
-MD5sum: 6fcff5f566b7b02793eb71f9c563e9e1
+Filename: pool/main/d/dtkwidget/libdtk6widget-dev_6.7.55_amd64.deb
+Size: 63452
+SHA256: 7d2aa6818953a84d76eed4f8ca3c6f7def0c3e07013fde368f416e57b9d98b0d
+SHA1: b01749b1379d4e914077e693056a3afd894ec9c2
+MD5sum: 22bec3e09fc4e1f8c2b6578a58cddf5e
 Description: Deepin graphical user interface library (DTK6 with Qt6)
  DtkWidget is Deepin graphical user interface for deepin desktop development.
  .
@@ -2651,17 +2651,17 @@ Description: Deepin graphical user interface library (DTK6 with Qt6)
 
 Package: libdtk6widget-doc
 Source: dtkwidget
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 9655
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkwidget/libdtk6widget-doc_6.7.54_amd64.deb
-Size: 7565072
-SHA256: 292ccaac5fbd60c6b8c3103299a6a9a9a7900e42eba9a79301944da76179b75d
-SHA1: b392b4e60cbcdff18870fdd8667ce1ccc3870ce7
-MD5sum: f3e8595490e920eaed8d4fb83318dab3
+Filename: pool/main/d/dtkwidget/libdtk6widget-doc_6.7.55_amd64.deb
+Size: 7563376
+SHA256: 08c07098e77e7cd6642c8c436bbdb73aef2ca68bdf27e73324d9f0a20cb5da63
+SHA1: 015b1a3a351595e95920667fdac0c2a7575573c4
+MD5sum: 936ad4545735f0b762cb8218902d9d4f
 Description: Deepin graphical user interface library (DTK6 with Qt6 Document)
  DtkWidget is Deepin graphical user interface for deepin desktop development.
  .
@@ -2670,7 +2670,7 @@ Description: Deepin graphical user interface library (DTK6 with Qt6 Document)
 
 Package: libdtkcommon-dev
 Source: dtkcommon
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
 Installed-Size: 25
@@ -2679,17 +2679,17 @@ Replaces: libdtkcore-dev (<< 5.4.10)
 Homepage: http://www.deepin.org/
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkcommon/libdtkcommon-dev_6.7.54_amd64.deb
-Size: 5900
-SHA256: af02b5a69c038b986e6cc0b716e044b060dd3264d46488319c5d1f7536560b68
-SHA1: 63d692ee623851839b707472617e93d510d1d0c1
-MD5sum: b41f85accca62f5a1bf8ba0421a59904
+Filename: pool/main/d/dtkcommon/libdtkcommon-dev_6.7.55_amd64.deb
+Size: 5920
+SHA256: 4b0e41c4ae0a3f9928e250e18f33289bfd97254237ccc6a1aacac8bcb4f111d5
+SHA1: ce7af820a19f49bc0e8a76bcf8e501ff8176898d
+MD5sum: 80d69f99b94cdb9748d31c37b3c3b184
 Description: dtk common files
  Used to store public build files
 
 Package: libdtkdata
 Source: dtkcommon
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
 Installed-Size: 18
@@ -2698,11 +2698,11 @@ Replaces: libdtkcommon
 Homepage: http://www.deepin.org/
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dtkcommon/libdtkdata_6.7.54_amd64.deb
-Size: 4804
-SHA256: d1905094691bbab36a5d3eb042202b44fc1ae8a065b4595860b61fb0c4233cb2
-SHA1: 4b58709f954ae59c799abf1734a1c5f6ad5c64fb
-MD5sum: 91e2e47740cf51bd5d699d59378b0377
+Filename: pool/main/d/dtkcommon/libdtkdata_6.7.55_amd64.deb
+Size: 4828
+SHA256: 088a55ca7a16aa9294f5d90678350a228624482d3010d9f8d032120833ba16b7
+SHA1: 1e1c18fb60e8096d4f2d957acfcfc72290932d3b
+MD5sum: d951a3d7ef745225e9071b56006973c3
 Description: dtk common files
  Used to store public configuration files
 
@@ -2998,19 +2998,19 @@ Build-Ids: 101411bc6d67f08fb6728c1b3be8a2ab9903a2f9 1d207f4467dbf2322242d39e2b01
 
 Package: qml6-module-qtquick-controls2-styles-chameleon
 Source: dtkdeclarative
-Version: 6.7.54
+Version: 6.7.55
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
 Installed-Size: 127
-Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.11.2), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-shapes, qml6-module-qt5compat-graphicaleffects, qml6-module-qtqml-workerscript, qml6-module-qtquick-templates, qml6-module-qtquick-effects, libdtk6declarative (= 6.7.54)
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.11.2), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-shapes, qml6-module-qt5compat-graphicaleffects, qml6-module-qtqml-workerscript, qml6-module-qtquick-templates, qml6-module-qtquick-effects, libdtk6declarative (= 6.7.55)
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libs
-Filename: pool/main/d/dtkdeclarative/qml6-module-qtquick-controls2-styles-chameleon_6.7.54_amd64.deb
-Size: 24672
-SHA256: ffbd52f4a7c4bf3d4e9e99bb11421637acf7586a55a1e0b72459e71a8eba3eea
-SHA1: 81d061ceb337975a16e83aebf4f6ab653507a41c
-MD5sum: 45430fff84883a322d0e45841dc83eb2
+Filename: pool/main/d/dtkdeclarative/qml6-module-qtquick-controls2-styles-chameleon_6.7.55_amd64.deb
+Size: 24756
+SHA256: de1b9f8d1c469278e2c60b7599b48be2ef9c6a6567685549a434173e1baf158a
+SHA1: fa459b8cf98f741cb4498c41a1300e61e13161ea
+MD5sum: 5184aa74702e0ffd2c229cf44112472a
 Description: Deepin Tool Kit Qt Quick Controls 2 QML module (DTK6 with Qt6)
  Dtkdeclarative is base library of Deepin Qt/QtQuick applications.
  .
@@ -3076,11 +3076,11 @@ Description: Deepin Sea Icons
  This package is DeepinIconTheme Sea
 
 Package: treeland
-Version: 0.12.1
+Version: 0.12.2
 Architecture: amd64
 Maintainer: rewine <luhongxu@deepin.org>
-Installed-Size: 19770
-Depends: qml6-module-qtquick-layouts, qml6-module-qtquick-effects, qml6-module-qtquick-particles, treeland-data (= 0.12.1), xwayland, accountsservice, treeland-wallpaper-factory, libc6 (>= 2.35), libddm (>= 0.5.0), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.122), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libdtk6systemsettings (>= 6.6.22), libegl1, libgbm1 (>= 21.1.0), libgcc-s1 (>= 3.0), libgles2, libinput10 (>= 1.26.0), liblcms2-2 (>= 2.6), libliftoff0 (>= 0.4.1), libopengl0, libpam0g (>= 0.99.7.1), libpixman-1-0 (>= 0.44.0), libqt6concurrent6 (>= 6.8.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6httpserver6 (>= 6.8.2), libqt6network6 (>= 6.8.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.8.2), libqt6quickcontrols2-6 (>= 6.8.0), libqt6quicktemplates2-6 (>= 6.8.0), libqt6remoteobjects6 (>= 6.7.2), libqt6waylandclient6 (>= 6.10.2), libqt6websockets6 (>= 6.6.0), libseat1 (>= 0.5.0), libstdc++6 (>= 14), libsystemd0 (>= 254), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.1), libwayland-server0 (>= 1.24.0), libxau6 (>= 1:1.0.11), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-errors0 (>= 1.0.1), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-present0, libxcb-randr0 (>= 1.3), libxcb-render-util0, libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-xfixes0 (>= 1.15), libxcb-xinput0 (>= 1.17.0), libxcb1 (>= 1.11.1), libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-remoteobjects-private-abi (= 6.11.2)
+Installed-Size: 19910
+Depends: qml6-module-qtquick-layouts, qml6-module-qtquick-effects, qml6-module-qtquick-particles, treeland-data (= 0.12.2), xwayland, accountsservice, treeland-wallpaper-factory, libc6 (>= 2.35), libddm (>= 0.5.0), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.122), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6systemsettings (>= 6.6.22), libegl1, libgbm1 (>= 21.1.0), libgcc-s1 (>= 3.0), libgles2, libinput10 (>= 1.26.0), liblcms2-2 (>= 2.6), libliftoff0 (>= 0.4.1), libopengl0, libpam0g (>= 0.99.7.1), libpixman-1-0 (>= 0.44.0), libqt6concurrent6 (>= 6.8.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6httpserver6 (>= 6.8.2), libqt6network6 (>= 6.8.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.8.2), libqt6quickcontrols2-6 (>= 6.8.0), libqt6quicktemplates2-6 (>= 6.8.0), libqt6remoteobjects6 (>= 6.7.2), libqt6waylandclient6 (>= 6.10.2), libqt6websockets6 (>= 6.6.0), libseat1 (>= 0.5.0), libstdc++6 (>= 14), libsystemd0 (>= 254), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.23.1), libwayland-server0 (>= 1.24.0), libxau6 (>= 1:1.0.11), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-errors0 (>= 1.0.1), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-present0, libxcb-randr0 (>= 1.3), libxcb-render-util0, libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-xfixes0 (>= 1.15), libxcb-xinput0 (>= 1.17.0), libxcb1 (>= 1.11.1), libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-remoteobjects-private-abi (= 6.11.2)
 Recommends: ddm (>= 0.5.0)
 Conflicts: libwaylib, qwlroots
 Replaces: libwaylib, qwlroots
@@ -3088,27 +3088,27 @@ Multi-Arch: same
 Homepage: https://github.com/linuxdeepin/treeland.git
 Priority: optional
 Section: dde
-Filename: pool/main/t/treeland/treeland_0.12.1_amd64.deb
-Size: 4039492
-SHA256: 51e8ec90174e0c36f9e3f2805e6c13194b230044bb408ce806884c3a1836a994
-SHA1: 869066c165bbade7d237e242a28cc1b49e21e6f1
-MD5sum: 3be107386d6b55f718ef3248a3140186
+Filename: pool/main/t/treeland/treeland_0.12.2_amd64.deb
+Size: 4074748
+SHA256: d923753342db46132a37610e3a304f6a4905f530e2a8d8ecbe2d4227fdf5f2ae
+SHA1: 0b0aa303d80a83f8c072589ad9899d5df5e7d1eb
+MD5sum: 70b3dfee4c88f479b303ac4b2b906f83
 Description: a Wayland compositor based on wlroots and QML, designed with an attractive and elegant appearance.
 
 Package: treeland-data
 Source: treeland
-Version: 0.12.1
+Version: 0.12.2
 Architecture: all
 Maintainer: rewine <luhongxu@deepin.org>
-Installed-Size: 107
+Installed-Size: 115
 Homepage: https://github.com/linuxdeepin/treeland.git
 Priority: optional
 Section: dde
-Filename: pool/main/t/treeland/treeland-data_0.12.1_all.deb
-Size: 29380
-SHA256: 9ccc8702afab00536938b20b5dfd875bd63ae6d228dd7ddbb20353deae8512e3
-SHA1: 24b2fa98c4d29757476bb68888faedb2d59bdce4
-MD5sum: 1d511eec24775a1ce2b0256799caa9f3
+Filename: pool/main/t/treeland/treeland-data_0.12.2_all.deb
+Size: 30864
+SHA256: 0aeaa2cd7550738502306a95faf1ba7e1bff0c4a7aedc0c3a612962a77eed5c9
+SHA1: 185435207c5c4f1db8490e5f83c8fe1d7e1f7b64
+MD5sum: 953545f047726dd8db3dc4070663f08b
 Description: data files of treeland.
 
 Package: treeland-dbgsym
@@ -3132,20 +3132,20 @@ Build-Ids: 248183eb2c4a2cf927c4d8281bf9d79c6a3be2d8 3591f926b150e3c01a9a624c0bd6
 
 Package: treeland-examples
 Source: treeland
-Version: 0.12.1
+Version: 0.12.2
 Architecture: amd64
 Maintainer: rewine <luhongxu@deepin.org>
 Installed-Size: 2258
-Depends: libc6 (>= 2.38), libegl1, libgcc-s1 (>= 3.0), libgl1, libopengl0, libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.0), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.8.0), libqt6quickcontrols2-6 (>= 6.8.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.8.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.23.1), libxcb1, qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), treeland (>= 0.12.1)
+Depends: libc6 (>= 2.38), libegl1, libgcc-s1 (>= 3.0), libgl1, libopengl0, libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.0), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.8.0), libqt6quickcontrols2-6 (>= 6.8.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.8.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.23.1), libxcb1, qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), treeland (>= 0.12.2)
 Multi-Arch: same
 Homepage: https://github.com/linuxdeepin/treeland.git
 Priority: optional
 Section: dde
-Filename: pool/main/t/treeland/treeland-examples_0.12.1_amd64.deb
-Size: 599544
-SHA256: 3fb62099d112374bae49717fa591a9e3cabf2bb188b26261145bd220b79760e8
-SHA1: 26cd3d412781185a2634c22a35ec4b7fc58aca7a
-MD5sum: 5edd2c26d07416d61d4495cf7c54ff0a
+Filename: pool/main/t/treeland/treeland-examples_0.12.2_amd64.deb
+Size: 599336
+SHA256: 9f464a213282fe5e6f4817a5ff72cd0d8051feb4f0a488010a5269cfe7a0580a
+SHA1: 725e5750e6e69a10c1ee8d5cb173f37427987265
+MD5sum: ccac2565affb97b7919c3dcd81e8010d
 Description: examples for treeland.
 
 Package: treeland-examples-dbgsym
@@ -3184,19 +3184,19 @@ Description: wayland protocols of treeland.
 
 Package: treeland-wallpaper-factory
 Source: treeland
-Version: 0.12.1
+Version: 0.12.2
 Architecture: amd64
 Maintainer: rewine <luhongxu@deepin.org>
 Installed-Size: 232
-Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.54), libgcc-s1 (>= 3.0), libmpv2 (>= 0.29), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.8.0), libqt6opengl6 (>= 6.8.0), libqt6qml6 (>= 6.8.0), libqt6quick6 (>= 6.8.0), libqt6waylandclient6 (>= 6.10.2), libstdc++6 (>= 5.2), libwayland-client0 (>= 1.23.1), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), treeland (= 0.12.1)
+Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.55), libgcc-s1 (>= 3.0), libmpv2 (>= 0.29), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.8.0), libqt6opengl6 (>= 6.8.0), libqt6qml6 (>= 6.8.0), libqt6quick6 (>= 6.8.0), libqt6waylandclient6 (>= 6.10.2), libstdc++6 (>= 5.2), libwayland-client0 (>= 1.23.1), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), treeland (= 0.12.2)
 Homepage: https://github.com/linuxdeepin/treeland.git
 Priority: optional
 Section: dde
-Filename: pool/main/t/treeland/treeland-wallpaper-factory_0.12.1_amd64.deb
-Size: 80072
-SHA256: 711b3f65e97f3dfea86ccbe4797390c1b7d0062594329aa80e7a4f9291661111
-SHA1: 801cb124ff74f38e16b05e9a6204a1c42d4e604e
-MD5sum: 9f545b564b80c5ce5f4852bd0a580291
+Filename: pool/main/t/treeland/treeland-wallpaper-factory_0.12.2_amd64.deb
+Size: 79864
+SHA256: e5882182fe2f3482ca85eaf47e5510c82609bbe474487b7c86caed116aa659bd
+SHA1: 1d667d69efb569801aede5bd12105694b8188ef7
+MD5sum: 0846731436607600fb572de51ce1c0cc
 Description: Treeland wallpaper factory client.
 
 Package: treeland-wallpaper-factory-dbgsym
@@ -3219,19 +3219,19 @@ Build-Ids: 9628de134b6617746b9456a1ab568df06e2e960f
 
 Package: treeland-wayland-session
 Source: treeland
-Version: 0.12.1
+Version: 0.12.2
 Architecture: all
 Maintainer: rewine <luhongxu@deepin.org>
 Installed-Size: 26
-Depends: treeland (= 0.12.1)
+Depends: treeland (= 0.12.2)
 Homepage: https://github.com/linuxdeepin/treeland.git
 Priority: optional
 Section: dde
-Filename: pool/main/t/treeland/treeland-wayland-session_0.12.1_all.deb
-Size: 16172
-SHA256: bb16f7593e0d1fa4ec74b6af5c2dbdf0e8e85d6d37218312d0588e09adddb8c3
-SHA1: 61bf476bd34d841e6941a80c32e685f5eb45d695
-MD5sum: 162f18bfcc2222852d3197cab8e13606
+Filename: pool/main/t/treeland/treeland-wayland-session_0.12.2_all.deb
+Size: 16348
+SHA256: 90aa990e7fa56936a8c9e78eb898d3de2201bdca1180b9be0c76fbb7de4b885b
+SHA1: 8016186cb686c365e68370602b8b66181aef8e7a
+MD5sum: b0e050804bc23b753a2d817183ff9617
 Description: treeland user session files of treeland.
 
 Package: wlr-protocols
