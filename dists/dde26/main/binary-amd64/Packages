@@ -534,7 +534,7 @@ Version: 1.0.50
 Architecture: amd64
 Maintainer: Deepin Sysdev <sysdev@deepin.com>
 Installed-Size: 5334
-Depends: libc6 (>= 2.38), libdtk6core (>= 6.7.54), libdtk6gui (>= 6.7.54), libgcc-s1 (>= 3.0), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), libx11-6, libx11-xcb1, libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.1), libxcb-xinput0 (>= 1.17.0), libxcb-xtest0, libxcb1 (>= 1.8), libxext6, libxkbcommon0 (>= 0.5.0), libxss1, libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), deepin-service-manager (>> 1.0.21), dbus, deepin-power-control (>= 2.0.6), dde-daemon (>> 6.1.104)
+Depends: libc6 (>= 2.38), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libgcc-s1 (>= 3.0), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), libx11-6, libx11-xcb1, libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.1), libxcb-record0, libxcb-xinput0 (>= 1.17.0), libxcb-xtest0, libxcb1 (>= 1.8), libxext6, libxkbcommon0 (>= 0.5.0), libxss1, qt6-base-private-abi (= 6.11.2), deepin-service-manager (>> 1.0.21), dbus, deepin-power-control (>= 2.0.6), dde-daemon (>> 6.1.104)
 Recommends: iio-sensor-proxy
 Breaks: dde-daemon (<< 6.1.104.1)
 Replaces: dde-daemon (<< 6.1.104.1)
@@ -542,10 +542,10 @@ Homepage: https://github.com/linuxdeepin
 Priority: optional
 Section: admin
 Filename: pool/main/d/dde-services/dde-services_1.0.50_amd64.deb
-Size: 1163820
-SHA256: 4f06cbb4293276eaeeec3da69ced66e51e98b0dbc51f41fab854fb1a71edb966
-SHA1: c5e71569b657035b4450b398607852d062196929
-MD5sum: 31d63f4baa2a856f29e9bc3a3f2ef09c
+Size: 1162112
+SHA256: 713bc0f1f3df3989c7907529bf7b9ec2b234b2e60f154b7bfa9e4be1c02ba9eb
+SHA1: e105e25a5563271e776f86659be5be8e8ab9166a
+MD5sum: dddf2e483d55c82fdb11c1bb3ab287a3
 Description: deepin desktop-environment plugins service
  This package provides various system service plugins for Deepin Desktop
  Environment, including:
@@ -997,17 +997,17 @@ Source: deepin-movie-reborn
 Version: 6.5.63
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 23846
+Installed-Size: 23854
 Depends: libc6 (>= 2.38), libdrm2 (>= 2.3.1), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6widget (>= 6.7.55), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libmpris-qt6-1 (>= 1.0.0.1), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.7.2), libqt6opengl6 (>= 6.1.2), libqt6openglwidgets6 (>= 6.1.2), libqt6sql6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libqt6svgwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 14), libva-x11-2 (>= 1.0.3), libva2 (>= 1.0.3), libx11-6, libxcb-shape0, libxcb1, libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), dconf-gsettings-backend | gsettings-backend, va-driver-all, libavcodec63 (>= 7:6.0), libavformat63 (>= 7:6.0), libavutil61 (>= 7:6.0), libffmpegthumbnailer4v5, libmpv1 (>= 0.29) | libmpv2 (>= 0.36), libpulse0 (>= 0.99.1), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.4.0)
 Recommends: libgpuinfo, uos-reporter, deepin-event-log
 Homepage: https://www.deepin.org/
 Priority: extra
 Section: libdevel
 Filename: pool/main/d/deepin-movie-reborn/deepin-movie_6.5.63_amd64.deb
-Size: 9969384
-SHA256: 5e5473848246d5f800a4037a8b8a42be764906c69f10a98078cee71f7a8a1757
-SHA1: 11ab05bc2c87cff6d0f1acecad57ad38c2aa6425
-MD5sum: 7f43c170e5665d17cfbb36dc6b1f7158
+Size: 9972576
+SHA256: aed2aa52ee67c3da9e95037a26cc091b6ca9cdac37344c6c3c18e686974001d5
+SHA1: 5ba96539d6bb457b6e679a65f4337099d8bbb842
+MD5sum: 4eef1035abfb59a469f2387e85eb33f8
 Description: movie player
  Movie is a full-featured video player, supporting playing local and streaming media in multiple video formats.
 
@@ -2105,17 +2105,17 @@ Source: deepin-movie-reborn
 Version: 6.5.63
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 1400
+Installed-Size: 1412
 Depends: libc6 (>= 2.38), libdrm2 (>= 2.3.1), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6widget (>= 6.7.55), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.7.2), libqt6opengl6 (>= 6.1.2), libqt6openglwidgets6 (>= 6.1.2), libqt6sql6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), qt6-base-private-abi (= 6.11.2), libavcodec63 (>= 7:6.0), libavformat63 (>= 7:6.0), libavutil61 (>= 7:6.0), libffmpegthumbnailer4v5, libmpv1 (>= 0.29) | libmpv2 (>= 0.36), libpulse0 (>= 0.99.1), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.4.0)
 Multi-Arch: same
 Homepage: https://www.deepin.org/
 Priority: extra
 Section: libdevel
 Filename: pool/main/d/deepin-movie-reborn/libdmr_6.5.63_amd64.deb
-Size: 427968
-SHA256: 4e3c13d4cfbf252dd3cce775918d592888e5fa584851f1fba6b9fc25a5c6d284
-SHA1: 6fc0d027a681b176bcad4cde058587ac6685ad36
-MD5sum: da38bbe0bb3f66268a6fc781c2e6b3b5
+Size: 432612
+SHA256: 9eb5436c52fa4770fa75124191ccc2291484036cef89c2fc1efba588d3eb98e3
+SHA1: f6ae12fcae7e5f6edce3a0f12cdd60abc5d32e38
+MD5sum: 68a42a06b0854177530a54d6aa1bb43d
 Description: movie player widget library
  deepin movie player widget library
 
