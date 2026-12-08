@@ -701,7 +701,7 @@ Package: dde-tray-loader
 Version: 2.0.44
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 5645
+Installed-Size: 5781
 Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.55), libdtk6gui (>= 6.7.55), libdtk6widget (>= 6.7.55), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-composite0, libxcb-damage0, libxcb-ewmh2 (>= 0.4.2), libxcb-image0 (>= 0.2), libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb-xtest0, libxcb1 (>= 1.8), libxcursor1 (>> 1.1.2), libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), deepin-desktop-schemas (>= 5.9.14), dde-qt6xcb-plugin, dde-daemon (>= 6.1.26)
 Conflicts: dde-dock, dde-dock-onboard-plugin
 Breaks: dde-shell (<< 2.0.55)
@@ -710,10 +710,10 @@ Homepage: http://www.deepin.org/
 Priority: optional
 Section: unknown
 Filename: pool/main/d/dde-tray-loader/dde-tray-loader_2.0.44_amd64.deb
-Size: 1039192
-SHA256: be616e0f749b5a6598606f5981c1321964477728404e96a7ec45c84d5fd06744
-SHA1: 401301269b7f0cbee6dae9deeb6cdcba95d8ffa8
-MD5sum: 7d3e419722eb3ae2ca9d53ad3876864f
+Size: 1068176
+SHA256: 09f47bb4e811acbe30ac29c0acef827986438020eccbb2ab839affce19428a38
+SHA1: bfe908caa21baddb65b93fd8210da410a29c5ab7
+MD5sum: df50a687916d5016496f162d0d7d82d2
 Description: deepin desktop-environment - the plugins of tray for dde-dock
  Tray plugins module
 
@@ -740,7 +740,7 @@ Source: dde-tray-loader
 Version: 2.0.44
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 67
+Installed-Size: 68
 Conflicts: dde-dock-dev
 Replaces: dde-dock-dev
 Provides: dde-dock-dev (= 6.1.0)
@@ -748,10 +748,10 @@ Homepage: http://www.deepin.org/
 Priority: optional
 Section: unknown
 Filename: pool/main/d/dde-tray-loader/dde-tray-loader-dev_2.0.44_amd64.deb
-Size: 19948
-SHA256: 53fc0c2c4b8b385c0b43e7611ad3e7b9965dcaadd3e7c6c50c2f8880bf7bcdfb
-SHA1: db4762ade4ad6fb6cbde9ecbc82fa27d3bd23219
-MD5sum: f2d75251bfb2f889e3f7b446b2823922
+Size: 20012
+SHA256: ef0867ca9af927f4d24756b5bf9dd024f1b4f728c915e2db45bf333a5b2b2e77
+SHA1: be3eed843b004e9ffc2c77413c8493b6151059a0
+MD5sum: cd498f992127341ec3c8f92912db224c
 Description: deepin desktop-environment - tray plugins module development files
  Tray plugins module development files of deepin desktop-environment
 
@@ -994,7 +994,7 @@ Description: dde live wallpaper - Summer Night Breeze
 
 Package: deepin-movie
 Source: deepin-movie-reborn
-Version: 6.5.63
+Version: 6.5.64
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
 Installed-Size: 23854
@@ -1003,11 +1003,11 @@ Recommends: libgpuinfo, uos-reporter, deepin-event-log
 Homepage: https://www.deepin.org/
 Priority: extra
 Section: libdevel
-Filename: pool/main/d/deepin-movie-reborn/deepin-movie_6.5.63_amd64.deb
-Size: 9972576
-SHA256: aed2aa52ee67c3da9e95037a26cc091b6ca9cdac37344c6c3c18e686974001d5
-SHA1: 5ba96539d6bb457b6e679a65f4337099d8bbb842
-MD5sum: 4eef1035abfb59a469f2387e85eb33f8
+Filename: pool/main/d/deepin-movie-reborn/deepin-movie_6.5.64_amd64.deb
+Size: 9972592
+SHA256: 534aabb1a4963d7dc9173f872e158dd04621338bfc8e30b897bc1d1e9d508e99
+SHA1: 276b688416f4c1caa531f136142faea3f0466c60
+MD5sum: 3321113100c61ee880347db3783bf216
 Description: movie player
  Movie is a full-featured video player, supporting playing local and streaming media in multiple video formats.
 
@@ -2067,17 +2067,17 @@ Source: util-dfm
 Version: 1.4.6
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 1316
-Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.54), libgcc-s1 (>= 3.0), liblucene++0t64 (>= 3.0.9), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.4.0), libstdc++6 (>= 13.1)
+Installed-Size: 1341
+Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.55), libgcc-s1 (>= 3.0), liblucene++0t64 (>= 3.0.9), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.4.0), libstdc++6 (>= 13.1)
 Multi-Arch: same
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
 Filename: pool/main/u/util-dfm/libdfm6-search_1.4.6_amd64.deb
-Size: 346052
-SHA256: fd1572b6977488aaefec0da129dfdeb01e986866aa837065f1f25c60a2f88848
-SHA1: c11272b8d516cb6fce8adf553c4f22465dbb808f
-MD5sum: 6f974db654513e3434ee62bf4a74bd4d
+Size: 355488
+SHA256: ee130df0eb2986ab3bc62c1e81d589690d9bf7b43988770e8eb88269784aaf0a
+SHA1: 3a364b38a300777d3a01faa6cd80a5828e108f43
+MD5sum: 0fdc4da5cb9769ca5a2c87d846f15a7d
 Description: A library about searching files.
  A library that provides file searching interface.
 
@@ -2102,7 +2102,7 @@ Description: A library about searching files dev.
 
 Package: libdmr
 Source: deepin-movie-reborn
-Version: 6.5.63
+Version: 6.5.64
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
 Installed-Size: 1412
@@ -2111,29 +2111,29 @@ Multi-Arch: same
 Homepage: https://www.deepin.org/
 Priority: extra
 Section: libdevel
-Filename: pool/main/d/deepin-movie-reborn/libdmr_6.5.63_amd64.deb
-Size: 432612
-SHA256: 9eb5436c52fa4770fa75124191ccc2291484036cef89c2fc1efba588d3eb98e3
-SHA1: f6ae12fcae7e5f6edce3a0f12cdd60abc5d32e38
-MD5sum: 68a42a06b0854177530a54d6aa1bb43d
+Filename: pool/main/d/deepin-movie-reborn/libdmr_6.5.64_amd64.deb
+Size: 432364
+SHA256: 1b21736b5501a6ca2b4e9b0fb652e8d5076754a0225ca7cc3818bc8818e1c564
+SHA1: ef99c12ed200a07da17fd8d21c62ace75338f34b
+MD5sum: 56f354e6d325ff3fbd9585ea35c8e358
 Description: movie player widget library
  deepin movie player widget library
 
 Package: libdmr-dev
 Source: deepin-movie-reborn
-Version: 6.5.63
+Version: 6.5.64
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
 Installed-Size: 59
-Depends: libdmr (= 6.5.63), libgsettings-qt-dev
+Depends: libdmr (= 6.5.64), libgsettings-qt-dev
 Homepage: https://www.deepin.org/
 Priority: extra
 Section: libdevel
-Filename: pool/main/d/deepin-movie-reborn/libdmr-dev_6.5.63_amd64.deb
-Size: 20208
-SHA256: 995641a570229ee9af01e431c3d7a0d65fcb9f9230e97afb460b3c1ba0b9d464
-SHA1: 778616ffb6ebb742a7ebf0b934cecdb8b361e4a9
-MD5sum: cf0bdc275208fa51c4e9b33853c23f4e
+Filename: pool/main/d/deepin-movie-reborn/libdmr-dev_6.5.64_amd64.deb
+Size: 20332
+SHA256: 03bc1bd8a03a145b3271d930bdd2d868c35e0c3ef7aad08c681fc8f68d64c3ab
+SHA1: 5a903e118cf9cc18bab37199d31489187f2c8618
+MD5sum: 5bc5c7f108468070448b1cf4563a31b4
 Description: movie player widget library development headers
  deepin movie player widget library development headers
 
@@ -2148,10 +2148,10 @@ Multi-Arch: same
 Priority: optional
 Section: libdevel
 Filename: pool/main/d/dtkcore/libdtk6core_6.7.55_amd64.deb
-Size: 508784
-SHA256: 058e39f9fc6d034f53b497aaf7a6f7c91a1828008afc3064b903b7735abeea29
-SHA1: ad2b53de0d4631ebc00ceb424293288ce8eb4d40
-MD5sum: e5fcf79228e98dbb86065621eac106b5
+Size: 509168
+SHA256: 239498fbd4c87ae8adbd7d713b4de0ce68a1e6f7f816faed56143a96744522d3
+SHA1: 6ffefb5ae76a872181f5ee21bf45a4b88a2760ff
+MD5sum: e10ee028e62608674659e007ec1c9750
 Description: Development ToolKit Core Library (DTK6 with Qt6)
  DTK Core is the base library of deepin Qt/C++ applications.
  .
@@ -2262,10 +2262,10 @@ Homepage: http://www.deepin.org
 Priority: optional
 Section: libs
 Filename: pool/main/d/dtkdeclarative/libdtk6declarative_6.7.55_amd64.deb
-Size: 1518552
-SHA256: be6035ae84bd3e85db9f50b219b5a8d536b21ecfd5fe072b2eedc0656762f102
-SHA1: d785139603cd1360ffaefc8ac7cfbb4daa3e6c6b
-MD5sum: 5fdf78a105113a0fc210d2af96991da7
+Size: 1524672
+SHA256: 229085a476f4990ac9aefa00080bed1c1bb2910673a919e8ae19ce97a00e76cb
+SHA1: 3e60dd9fdf23f81e5a74fed13eed4a6ca419a9e2
+MD5sum: da163b08647f8e63a0b1f06e4693cc22
 Description: Deepin Tool Kit Declarative library (DTK6 with Qt6)
  Dtkdeclarative is base library of Deepin Qt/QtQuick applications.
  .
@@ -2322,10 +2322,10 @@ Homepage: http://www.deepin.org
 Priority: optional
 Section: libs
 Filename: pool/main/d/dtkdeclarative/libdtk6declarative-doc_6.7.55_amd64.deb
-Size: 3530344
-SHA256: ae894fb7a0102ca2f30ba34cd11b8f154e670b17fe3a842c362839ef1df93737
-SHA1: fd3978e6ab21b72f436a27df893391aaf1a11d85
-MD5sum: b50933596f2786a7c82a6fa70aad836f
+Size: 3530360
+SHA256: 9e89928890447d5f1a1f5447014394fde55f4e3687e3b10a270be23c06f4f399
+SHA1: a195fe5e7d4267ca4dac5c3d65099f2ccd4af7a8
+MD5sum: d76cdb3cf8622fb6bb229473074437c6
 Description: Deepin Tool Kit Declarative Devel library (DTK6 with Qt6 Document)
  Dtkdeclarative is base library of Deepin Qt/QtQuick applications.
 
