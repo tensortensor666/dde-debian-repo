@@ -2,7 +2,7 @@ Origin: dde-debian
 Label: DDE for Debian
 Suite: forky
 Codename: dde26
-Date: Sat, 12 Dec 2026 09:21:23 UTC
+Date: Sun, 13 Dec 2026 07:29:10 UTC
 Architectures: amd64
 Components: main
 Description: Deepin Desktop Environment rebuilt for Debian forky (14, testing)
