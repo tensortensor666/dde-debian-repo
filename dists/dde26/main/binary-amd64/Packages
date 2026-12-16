@@ -156,10 +156,10 @@ Homepage: https://github.com/linuxdeepin/dde-control-center
 Priority: optional
 Section: admin
 Filename: pool/main/d/dde-control-center/dde-control-center_6.3.0_amd64.deb
-Size: 55720840
-SHA256: 9c76dd1de311be03f35e504a820c36c6c9848e61f810e1ae1420475015993d8d
-SHA1: f2ef5ead603e0e9c2b93d5d3641babbfa16341d9
-MD5sum: 843df321eb415b4ba79eb23d45ea0a68
+Size: 55720824
+SHA256: 4e28175c3556c165ec8dca10b7fdc49b0bb9ea0f4dcea1a009431f383bd2e8df
+SHA1: 903f51e1e691a459ffe9e747bae9b97596fd82ad
+MD5sum: 249e2180f938a93fab223493d5199826
 Description: New control center for Deepin Desktop Environment,
  Integrated control center with rich functions,Besides providing rich
  system setting items, the function level is simple, the logic is clear,
@@ -535,7 +535,7 @@ Version: 6.3.0
 Architecture: amd64
 Maintainer: Deepin Sysdev <sysdev@deepin.com>
 Installed-Size: 5343
-Depends: libc6 (>= 2.38), libdtk6core (>= 6.7.56), libdtk6gui (>= 6.7.56), libgcc-s1 (>= 3.0), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), libx11-6, libx11-xcb1, libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.1), libxcb-record0, libxcb-xinput0 (>= 1.17.0), libxcb-xtest0, libxcb1 (>= 1.8), libxext6, libxkbcommon0 (>= 0.5.0), libxss1, qt6-base-private-abi (= 6.11.2), deepin-service-manager (>> 1.0.21), dbus, deepin-power-control (>= 2.0.6), dde-daemon (>> 6.1.104)
+Depends: libc6 (>= 2.38), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libgcc-s1 (>= 3.0), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), libx11-6, libx11-xcb1, libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.1), libxcb-record0, libxcb-xinput0 (>= 1.17.0), libxcb-xtest0, libxcb1 (>= 1.8), libxext6, libxkbcommon0 (>= 0.5.0), libxss1, qt6-base-private-abi (= 6.11.2), deepin-service-manager (>> 1.0.21), dbus, deepin-power-control (>= 2.0.6), dde-daemon (>> 6.1.104)
 Recommends: iio-sensor-proxy
 Breaks: dde-daemon (<< 6.1.104.1)
 Replaces: dde-daemon (<< 6.1.104.1)
@@ -543,10 +543,10 @@ Homepage: https://github.com/linuxdeepin
 Priority: optional
 Section: admin
 Filename: pool/main/d/dde-services/dde-services_6.3.0_amd64.deb
-Size: 1168304
-SHA256: 641e97c32c13a05efbff2b8dc8aa83061102cd12da1a671e060796580ca25604
-SHA1: 00893b52078d1a5691f93852621c7da670ff35d3
-MD5sum: 80fed62a7703bb020ae27634a48fc2b6
+Size: 1167208
+SHA256: cffb4d8cf17ab9d3e18ccb97202da32f30145494c03beb92a306d481969bd89a
+SHA1: 2b7059c4906197cf98409220111725b63cfd40f5
+MD5sum: beb71c0481f12ff50bf84a7a6c55b249
 Description: deepin desktop-environment plugins service
  This package provides various system service plugins for Deepin Desktop
  Environment, including:
@@ -566,17 +566,17 @@ Package: dde-session
 Version: 6.3.0
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 2886
-Depends: dde-display-daemon, jq, sed (>= 4), dde-daemon (>= 6.1.102), dde-session-ui (>> 6.0.48), libdtkdata (>= 5.7.18), libdtk6core (>= 6.7.56), systemd, libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.26.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libsecret-1-0 (>= 0.18), libstdc++6 (>= 14), libsystemd0, libx11-6, libxcb1, libxcursor1 (>> 1.1.2), libxfixes3
+Installed-Size: 2885
+Depends: dde-display-daemon, jq, sed (>= 4), dde-daemon (>= 6.1.102), dde-session-ui (>> 6.0.48), libdtkdata (>= 5.7.18), libdtk6core (>= 6.7.57), systemd, libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.26.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libsecret-1-0 (>= 0.18), libstdc++6 (>= 14), libsystemd0, libx11-6, libxcb1, libxcursor1 (>> 1.1.2), libxfixes3
 Breaks: dde-shell (<< 2.0.55)
 Homepage: https://www.deepin.org
 Priority: optional
 Section: devel
 Filename: pool/main/d/dde-session/dde-session_6.3.0_amd64.deb
-Size: 347512
-SHA256: a6ad6306a0232ae8424d049ac978af5882d1a09b3b48906dd4e4da9e21f01da0
-SHA1: ee2a4986355458ae944621f1c0949ec51446e922
-MD5sum: aad537efcc29fea53f27086bb23e103a
+Size: 347492
+SHA256: 9250aa95b29822458600434d2880cf59569c353aafd9ee786271adbaec518836
+SHA1: 18f3ea8f712695fc9f68ab79921eb5552b6e1469
+MD5sum: 0049ea4f9bb2511249fe59bb24f1e3e9
 Description: dde session module
   dde-session is used for launching DDE components systemd service project.
 
@@ -624,7 +624,7 @@ Package: dde-shell
 Version: 6.3.0
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 9234
+Installed-Size: 9467
 Depends: dde-session (>= 2.0.33), dde-tray-loader (>= 2.0.41), libdde-shell (= 6.3.0), libdde-shell-dock (= 6.3.0), libdtk6declarative, libqt6sql6-sqlite, libqt6svg6, qml6-module-qt-labs-platform, qml6-module-qt-labs-qmlmodels, qml6-module-qtquick-controls2-styles-chameleon, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qt6-wayland (>= 6.8), dde-application-manager (>> 1.2.55), libc6 (>= 2.34), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libdtk6widget (>= 6.7.57), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6sql6 (>= 6.8.2), libqt6waylandclient6 (>= 6.10.2), libqt6waylandcompositor6 (>= 6.8.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.2.0), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-res0 (>= 1.10), libxcb1, libyaml-cpp0.9 (>= 0.7.0), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-waylandcompositor-private-abi (= 6.11.2)
 Breaks: dde-clipboard (<< 1:6.0.14), libdde-shell-dev (<< 2.0.38)
 Replaces: libdde-shell-dev (<< 2.0.38)
@@ -632,10 +632,10 @@ Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/dde-shell_6.3.0_amd64.deb
-Size: 1815628
-SHA256: 9a9e26433d88f86c5732f7eee241b086cc6c62f8ccaaf24a912b130c99f9427f
-SHA1: 07a83bc8b09008c9ed5003c20d6501fec364a031
-MD5sum: 779bc22637ae869db02d1615eb65b646
+Size: 1866004
+SHA256: 7774807abd8aeb7206708975cee816602d864022459ac02fde25c4ecd3e40dcd
+SHA1: 4ded1e1077b97a07fe1b67178ed580507ca69a27
+MD5sum: b7b3c3ef56ac098341b6fd6b0fed929d
 Description: Wrapper for dde-shell plugin system
  DDE Shell is a plugin-based desktop shell framework. This package
  provides the runtime components including dock, notification, OSD,
@@ -711,10 +711,10 @@ Homepage: http://www.deepin.org/
 Priority: optional
 Section: unknown
 Filename: pool/main/d/dde-tray-loader/dde-tray-loader_6.3.0_amd64.deb
-Size: 1070932
-SHA256: 10fdb500739ce6414036c05c84e9c8be05482584b9b90a11f125067651d49609
-SHA1: 091b067eb00323e1699881eb8200a9cbcdc5b079
-MD5sum: 29cb1988cdc0ab0c90802d1d74190ba0
+Size: 1071796
+SHA256: f0f625811dd1b8f942ccb18c9867532db4f25fd7415bb060f9a1c997403d15a7
+SHA1: fa09d2fa1e0083e1c30a08ff4d651b41515d48e2
+MD5sum: 70a5e32be11774e91869058f8d97292a
 Description: deepin desktop-environment - the plugins of tray for dde-dock
  Tray plugins module
 
@@ -811,7 +811,7 @@ Description: this is dde-wloutput-daemom
 
 Package: dde-wlroots-dev
 Source: dde-wlroots
-Version: 0.20.2.2
+Version: 0.20.2.3
 Architecture: amd64
 Maintainer: rewine <luhongxu@deepin.org>
 Installed-Size: 4194
@@ -820,11 +820,11 @@ Multi-Arch: same
 Homepage: https://github.com/linuxdeepin/dde-wlroots
 Priority: optional
 Section: libdevel
-Filename: pool/main/d/dde-wlroots/dde-wlroots-dev_0.20.2.2_amd64.deb
-Size: 658924
-SHA256: e474d11c576fd7599b83bb779b56ae48827af82242e11ed72cfa54ab89806d2f
-SHA1: 19b4e77e544cadd4661bf59c2523c659bf7a2ad5
-MD5sum: 60945d12762d94968e339fd8a0eef264
+Filename: pool/main/d/dde-wlroots/dde-wlroots-dev_0.20.2.3_amd64.deb
+Size: 656448
+SHA256: 54e15cc55717758b99dc7e7ff8017316545f586ad3de9f1be9e631607f0b5a09
+SHA1: 7ef7b4110aedfe86510f179deff633edae594260
+MD5sum: 458063733bd1896980da4fc5ee5850cf
 Description: static wlroots for treeland - development files
  wlroots 0.20.2 built as a static library (libdde-wlroots.a), with the
  public headers, the wlroots-private protocol XMLs and the dde-wlroots
