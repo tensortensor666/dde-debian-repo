@@ -147,7 +147,7 @@ Package: dde-control-center
 Version: 6.3.0
 Architecture: amd64
 Maintainer: Deepin Sysdev <sysdev@deepin.com>
-Installed-Size: 83689
+Installed-Size: 83704
 Depends: libc6 (>= 2.34), libdareader1, libdde-shell (>= 6.3.0), libdeepin-pw-check, libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libdtk6log (>= 6.7.57), libdtk6widget (>= 6.7.57), libffmpegthumbnailer5 (>= 2.4.2+dfsg), libgcc-s1 (>= 3.0), libglx0, libicu78 (>= 78.1-1~), libopengl0, libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6qmlmodels6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libqt6xml6 (>= 6.1.2), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libxcursor1 (>> 1.1.2), qt6-declarative-private-abi (= 6.11.2), qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qt-labs-qmlmodels, qml6-module-qtmultimedia, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, libdtk6declarative (>> 6.7.40), netselect, dde-daemon (>> 6.1.99), deepin-screensaver, dde-services (>> 1.0.39)
 Recommends: dde-tray-loader, uos-license-content
 Conflicts: dde-control-center-dock
@@ -156,10 +156,10 @@ Homepage: https://github.com/linuxdeepin/dde-control-center
 Priority: optional
 Section: admin
 Filename: pool/main/d/dde-control-center/dde-control-center_6.3.0_amd64.deb
-Size: 55720824
-SHA256: 4e28175c3556c165ec8dca10b7fdc49b0bb9ea0f4dcea1a009431f383bd2e8df
-SHA1: 903f51e1e691a459ffe9e747bae9b97596fd82ad
-MD5sum: 249e2180f938a93fab223493d5199826
+Size: 55722600
+SHA256: 3ffd6ae98d460ce79c23036eae59e4e08fae0e3fdd4db7e8b8c740f4e4442eb6
+SHA1: 30599b1d5b8e3ddb2795df672c8bfa8b7df6e4ca
+MD5sum: fd3ee4648cac710d06d9ceb53ca2fed4
 Description: New control center for Deepin Desktop Environment,
  Integrated control center with rich functions,Besides providing rich
  system setting items, the function level is simple, the logic is clear,
@@ -632,10 +632,10 @@ Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/dde-shell_6.3.0_amd64.deb
-Size: 1866004
-SHA256: 7774807abd8aeb7206708975cee816602d864022459ac02fde25c4ecd3e40dcd
-SHA1: 4ded1e1077b97a07fe1b67178ed580507ca69a27
-MD5sum: b7b3c3ef56ac098341b6fd6b0fed929d
+Size: 1866020
+SHA256: 40823a3b93b2a76b078d07c2cf7302c4091de16fdd8f36b8071ae54153edd2aa
+SHA1: d043bd864aae1b27b76bce6629942946963e6723
+MD5sum: 22a0fc6ee1c47c48045e89642b2eec5f
 Description: Wrapper for dde-shell plugin system
  DDE Shell is a plugin-based desktop shell framework. This package
  provides the runtime components including dock, notification, OSD,
