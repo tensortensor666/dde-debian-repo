@@ -59,16 +59,16 @@ Package: dde-appearance
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 1514
+Installed-Size: 1518
 Depends: dde-daemon (>> 6.1.99), libc6 (>= 2.38), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.16.0), libgsettings-qt6-1 (>= 1.1.1), libgtk-3-0t64 (>= 3.0.0), libkf6configcore6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), libx11-6, libxcursor1 (>> 1.1.2), libxfixes3, deepin-service-manager
 Homepage: http://www.deepin.org
 Priority: optional
 Section: devel
 Filename: pool/main/d/dde-appearance/dde-appearance_6.3.1_amd64.deb
-Size: 480680
-SHA256: c070a3adc2b9cb849052eb9cb084d1555011e341532be0fb0c7e1e5eb9b32e06
-SHA1: 408e4314b59ccaf983e1e81e4c9f27ff58fb645d
-MD5sum: 54169b9c95c8736577513f4d990e1367
+Size: 482452
+SHA256: 070b027c50349a08aad6bc2ff8d47685b165f17badb7875e243fcc3e48d54360
+SHA1: cd8dfe77b7328cf7ac49c9cd26ac4aea629b86da
+MD5sum: cd56a6dda667cfa3741a26ebe728fcf3
 Description: deepin desktop-environment - dde-appearance module
  dde appearance Provides application resource management and control services for the dde desktop environment.
 
@@ -82,10 +82,10 @@ Homepage: https://github.com/linuxdeepin/dde-application-manager
 Priority: optional
 Section: utils
 Filename: pool/main/d/dde-application-manager/dde-application-manager_6.3.1_amd64.deb
-Size: 541372
-SHA256: ff4c5e85c4ed544ee990a40582c16d3407b3c002465765982155277f9765aad2
-SHA1: 29ebfb5fdd57c523fbf7b7d40c0c8fd8802cca42
-MD5sum: 40bac247e9cdf7a8c40e8e9723965dcf
+Size: 541860
+SHA256: 2fca125a07d4334f31d6d6baa5a8f7eb610ea29be5ccbd61d731f1dad5e84ff7
+SHA1: 0cca1c73a13fa76e884fcdd91abd0ad6ef4bbb0d
+MD5sum: 25574aa5f7ae27b734293f298bad53cd
 Description: Application manager for DDE.
   Launch applications by systemd for more caps.
 
@@ -147,7 +147,7 @@ Package: dde-control-center
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Deepin Sysdev <sysdev@deepin.com>
-Installed-Size: 84134
+Installed-Size: 83891
 Depends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libdareader1, libdde-shell (>= 6.3.1), libdeepin-pw-check, libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libdtk6log (>= 6.7.57), libdtk6widget (>= 6.7.57), libffmpegthumbnailer5 (>= 2.4.2+dfsg), libgcc-s1 (>= 3.0), libglx0, libicu78 (>= 78.1-1~), libopengl0, libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6qmlmodels6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libqt6xml6 (>= 6.1.2), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libxcursor1 (>> 1.1.2), qt6-declarative-private-abi (= 6.11.2), qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qt-labs-qmlmodels, qml6-module-qtmultimedia, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, libdtk6declarative (>> 6.7.40), netselect, dde-daemon (>> 6.1.99), deepin-screensaver, dde-services (>> 1.0.39)
 Recommends: dde-tray-loader, uos-license-content
 Conflicts: dde-control-center-dock
@@ -156,10 +156,10 @@ Homepage: https://github.com/linuxdeepin/dde-control-center
 Priority: optional
 Section: admin
 Filename: pool/main/d/dde-control-center/dde-control-center_6.3.1_amd64.deb
-Size: 55830372
-SHA256: f2f1c68fb94ebce9aa47050e59faefef070bca3f733c95ae8c893d49d556320b
-SHA1: e68b28dfffe588cbb77d9b75ea391e1291dcbd5a
-MD5sum: 997c16208f903ab1fad90547cbd6f1f7
+Size: 55792772
+SHA256: 612cc67c0bf311d4d4ad8d2269bc0a3a66ce644fcd3fce7845c63ece5a501f35
+SHA1: 073842eac740332a49d38dcbb6a21fdea96b4799
+MD5sum: 759d23894a5b6dc809080758662f5917
 Description: New control center for Deepin Desktop Environment,
  Integrated control center with rich functions,Besides providing rich
  system setting items, the function level is simple, the logic is clear,
@@ -441,17 +441,17 @@ Package: dde-launchpad
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Gary Wang <wangzichong@deepin.org>
-Installed-Size: 3675
+Installed-Size: 3683
 Depends: libappstreamqt3 (>= 1.2.3), libc6 (>= 2.27), libdde-shell (>= 6.3.1), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 14), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), dde-application-manager (>> 1.2.51), dde-application-wizard-daemon-compat, libdtk6declarative (>= 6.0.19), dde-shell (>> 2.0.61), qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-controls2-styles-chameleon, qml6-module-qt-labs-platform, qml6-module-qt5compat-graphicaleffects
 Conflicts: dde-launcher
 Replaces: dde-launcher
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-launchpad/dde-launchpad_6.3.1_amd64.deb
-Size: 780416
-SHA256: 5a2fc118bc11664a0b8e335c6251e8d43ba64891f5a560c1374755eb0095a442
-SHA1: b98cff73ba162bf7d10a94bba8a7d85dc93a7c72
-MD5sum: a29da3099aef6d4bd54a69101399e90a
+Size: 785112
+SHA256: 82ca17ee4a048ff10510e3b0d6d883109569418f80f71033261d80089198f29e
+SHA1: ce12beef3778cc40f119a5fd0e4a6283bf4864a4
+MD5sum: 283e344fbe8e9c31891f78755509b0a5
 Description: The "launcher" or "start menu" component for DDE
  Display all installed applications and allow user to launch applications, which is convenient for users to operate quickly
 
@@ -624,18 +624,18 @@ Package: dde-shell
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 9475
-Depends: dde-session (>= 2.0.33), dde-tray-loader (>= 2.0.41), libdde-shell (= 6.3.1), libdde-shell-dock (= 6.3.1), libdtk6declarative, libqt6sql6-sqlite, libqt6svg6, qml6-module-qt-labs-platform, qml6-module-qt-labs-qmlmodels, qml6-module-qtquick-controls2-styles-chameleon, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qt6-wayland (>= 6.8), dde-application-manager (>> 1.2.55), libc6 (>= 2.34), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libdtk6widget (>= 6.7.57), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6sql6 (>= 6.8.2), libqt6waylandclient6 (>= 6.10.2), libqt6waylandcompositor6 (>= 6.8.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.2.0), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-res0 (>= 1.10), libxcb1, libyaml-cpp0.9 (>= 0.7.0), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-waylandcompositor-private-abi (= 6.11.2)
+Installed-Size: 9516
+Depends: dde-session (>= 2.0.33), dde-tray-loader (>= 2.0.41), libdde-shell (= 6.3.1), libdde-shell-dock (= 6.3.1), libdtk6declarative, libqt6sql6-sqlite, libqt6svg6, qml6-module-qt-labs-platform, qml6-module-qt-labs-qmlmodels, qml6-module-qtquick-controls2-styles-chameleon, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qt6-wayland (>= 6.8), dde-application-manager (>> 1.2.55), libc6 (>= 2.34), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libdtk6widget (>= 6.7.57), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6sql6 (>= 6.8.2), libqt6waylandclient6 (>= 6.10.2), libqt6waylandcompositor6 (>= 6.8.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.2.0), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-res0 (>= 1.10), libxcb-shape0, libxcb1, libyaml-cpp0.9 (>= 0.7.0), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-waylandcompositor-private-abi (= 6.11.2)
 Breaks: dde-clipboard (<< 1:6.0.14), libdde-shell-dev (<< 2.0.38)
 Replaces: libdde-shell-dev (<< 2.0.38)
 Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/dde-shell_6.3.1_amd64.deb
-Size: 1866548
-SHA256: df4fd5ddb1bf0106a8b0277021514ba8125c127129656d218e09fe40593cbedd
-SHA1: 7e355e60b21b8e5e547baae49cd335699d4b8c87
-MD5sum: e995e568a62b98f0409468a522af6f85
+Size: 1880068
+SHA256: 25c0b9cd9fa7ae558ac1c5c4918a20d7ae75e1e35ba0af0bd3722d43ad1e3586
+SHA1: e5d90d7910bd51f6e92f43ac7852749aa6b98f8a
+MD5sum: 0b03572868e0a2269db49c10d39db12d
 Description: Wrapper for dde-shell plugin system
  DDE Shell is a plugin-based desktop shell framework. This package
  provides the runtime components including dock, notification, OSD,
@@ -2068,17 +2068,17 @@ Source: util-dfm
 Version: 1.4.6
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 1357
+Installed-Size: 1369
 Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.57), libgcc-s1 (>= 3.0), liblucene++0t64 (>= 3.0.9), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.4.0), libstdc++6 (>= 13.1)
 Multi-Arch: same
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
 Filename: pool/main/u/util-dfm/libdfm6-search_1.4.6_amd64.deb
-Size: 360860
-SHA256: 3dca80d627b066ae616c574ed2b504e02b0f45a13f06b1b3983de053c5fc56d3
-SHA1: ee5a45699f679cb65813f6e34e1371057bf0d6a5
-MD5sum: 00db450f8719f153f148b4a3157948cd
+Size: 363592
+SHA256: 19fecf8934f60680e25535b7f32e5c7503ddc65ffb07c6a97403e1edd7680e6c
+SHA1: db7c7ef70e4df222955a138591d9e4fa67ab184a
+MD5sum: ba68e01c807260b339ac1969586752b7
 Description: A library about searching files.
  A library that provides file searching interface.
 
@@ -2087,17 +2087,17 @@ Source: util-dfm
 Version: 1.4.6
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 138
+Installed-Size: 139
 Depends: libdfm6-search (= 1.4.6)
 Multi-Arch: same
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
 Filename: pool/main/u/util-dfm/libdfm6-search-dev_1.4.6_amd64.deb
-Size: 27832
-SHA256: 85ef935e3a732b46e77c2c2b0d3230926377f3a41b1b5e6eb7ddb46cf7a7afe8
-SHA1: 32299fddc4bae32f561b413db0554ef419d3f253
-MD5sum: 0932b32f847939ca0c1606a30c262234
+Size: 27952
+SHA256: 621653d75851e8333fb356b1b619689ea15e3386ae1b7711d7d02816df8945de
+SHA1: 0732a6d46d6048fc242b299384570fc9f90660dd
+MD5sum: 5270563962ef4bb9f241bd7cb2adda8e
 Description: A library about searching files dev.
  A library that provides file searching interface dev.
 
