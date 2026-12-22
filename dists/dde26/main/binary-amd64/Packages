@@ -59,16 +59,16 @@ Package: dde-appearance
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 1518
+Installed-Size: 1574
 Depends: dde-daemon (>> 6.1.99), libc6 (>= 2.38), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.16.0), libgsettings-qt6-1 (>= 1.1.1), libgtk-3-0t64 (>= 3.0.0), libkf6configcore6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), libx11-6, libxcursor1 (>> 1.1.2), libxfixes3, deepin-service-manager
 Homepage: http://www.deepin.org
 Priority: optional
 Section: devel
 Filename: pool/main/d/dde-appearance/dde-appearance_6.3.1_amd64.deb
-Size: 482452
-SHA256: 070b027c50349a08aad6bc2ff8d47685b165f17badb7875e243fcc3e48d54360
-SHA1: cd8dfe77b7328cf7ac49c9cd26ac4aea629b86da
-MD5sum: cd56a6dda667cfa3741a26ebe728fcf3
+Size: 491712
+SHA256: 840b785f18f71ff150309006a0e5a0bd570852a1cffa686f59a9535b5eeacc40
+SHA1: 576b08d305d2e943dfb2026f18fba1e3c992da48
+MD5sum: cee8d7fb5992fc1431ad4e3fb652e8c5
 Description: deepin desktop-environment - dde-appearance module
  dde appearance Provides application resource management and control services for the dde desktop environment.
 
@@ -147,7 +147,7 @@ Package: dde-control-center
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Deepin Sysdev <sysdev@deepin.com>
-Installed-Size: 83976
+Installed-Size: 84288
 Depends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libdareader1, libdde-shell (>= 6.3.1), libdeepin-pw-check, libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libdtk6log (>= 6.7.57), libdtk6widget (>= 6.7.57), libffmpegthumbnailer5 (>= 2.4.2+dfsg), libgcc-s1 (>= 3.0), libglx0, libicu78 (>= 78.1-1~), libopengl0, libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6qmlmodels6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libqt6xml6 (>= 6.1.2), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libxcursor1 (>> 1.1.2), qt6-declarative-private-abi (= 6.11.2), qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qt-labs-qmlmodels, qml6-module-qtmultimedia, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, libdtk6declarative (>> 6.7.40), netselect, dde-daemon (>> 6.1.99), deepin-screensaver, dde-services (>> 1.0.39)
 Recommends: dde-tray-loader, uos-license-content
 Conflicts: dde-control-center-dock
@@ -156,10 +156,10 @@ Homepage: https://github.com/linuxdeepin/dde-control-center
 Priority: optional
 Section: admin
 Filename: pool/main/d/dde-control-center/dde-control-center_6.3.1_amd64.deb
-Size: 55799820
-SHA256: 42570607e763a7b8c6069cbd322d4c42df2222baef29561ef0aa32192aa827d5
-SHA1: 27738239953868fa950cddbd90b24a31f5fcbd08
-MD5sum: c8ba23544b55f3cda9f8744348afc632
+Size: 55804304
+SHA256: a42ad8c0e7c083ff88549d0c120d5ae54c74a119f6fc39cd9baa990c1e476737
+SHA1: b0eb77ffcb2ba09d9a52d7d6957174aed26319d3
+MD5sum: 315d21b2810ac5ebcf23570223b38848
 Description: New control center for Deepin Desktop Environment,
  Integrated control center with rich functions,Besides providing rich
  system setting items, the function level is simple, the logic is clear,
@@ -441,17 +441,17 @@ Package: dde-launchpad
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Gary Wang <wangzichong@deepin.org>
-Installed-Size: 3689
+Installed-Size: 3714
 Depends: libappstreamqt3 (>= 1.2.3), libc6 (>= 2.27), libdde-shell (>= 6.3.1), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 14), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), dde-application-manager (>> 1.2.51), dde-application-wizard-daemon-compat, libdtk6declarative (>= 6.0.19), dde-shell (>> 2.0.61), qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-controls2-styles-chameleon, qml6-module-qt-labs-platform, qml6-module-qt5compat-graphicaleffects
 Conflicts: dde-launcher
 Replaces: dde-launcher
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-launchpad/dde-launchpad_6.3.1_amd64.deb
-Size: 786076
-SHA256: 42e98f1f9df66dcab31ba37527223bebc9b319e12c326716bcd9c8b314fade50
-SHA1: 8907153c7dd6ed223e63a9008d423e60415f44d5
-MD5sum: 066bceffb16e54d67afac8497645d462
+Size: 786264
+SHA256: 12d7cc73255f26113db23bb36babb0b8a712c14c827d27cce1e5b89356212ee5
+SHA1: dba65276c265c326f29933d5847b2fb9eea2224b
+MD5sum: 552d3b867f9fd109949221519a337f95
 Description: The "launcher" or "start menu" component for DDE
  Display all installed applications and allow user to launch applications, which is convenient for users to operate quickly
 
@@ -566,17 +566,17 @@ Package: dde-session
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 2885
+Installed-Size: 2918
 Depends: dde-display-daemon, jq, sed (>= 4), dde-daemon (>= 6.1.102), dde-session-ui (>> 6.0.48), libdtkdata (>= 5.7.18), libdtk6core (>= 6.7.57), systemd, libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.26.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libsecret-1-0 (>= 0.18), libstdc++6 (>= 14), libsystemd0, libx11-6, libxcb1, libxcursor1 (>> 1.1.2), libxfixes3
 Breaks: dde-shell (<< 2.0.55)
 Homepage: https://www.deepin.org
 Priority: optional
 Section: devel
 Filename: pool/main/d/dde-session/dde-session_6.3.1_amd64.deb
-Size: 348020
-SHA256: 656220c37242dc285925242aa68b8175931184ee5bb18283ac06b903d898f8f4
-SHA1: 8bc154cd70baf0e294cee1928abfdde25a0a8444
-MD5sum: 1c24ac190efaf10a03ecc86a53afef5c
+Size: 348700
+SHA256: 0961246c9c17452d4ab65957ace3085e3d1596bcd2d01f25368770e3d73b70eb
+SHA1: c261f4292968aab7202a38b2663df02d6f9bacdf
+MD5sum: 82b9265b9f22171ccb25ad2b03c41741
 Description: dde session module
   dde-session is used for launching DDE components systemd service project.
 
@@ -624,7 +624,7 @@ Package: dde-shell
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 9516
+Installed-Size: 9636
 Depends: dde-session (>= 2.0.33), dde-tray-loader (>= 2.0.41), libdde-shell (= 6.3.1), libdde-shell-dock (= 6.3.1), libdtk6declarative, libqt6sql6-sqlite, libqt6svg6, qml6-module-qt-labs-platform, qml6-module-qt-labs-qmlmodels, qml6-module-qtquick-controls2-styles-chameleon, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qt6-wayland (>= 6.8), dde-application-manager (>> 1.2.55), libc6 (>= 2.34), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libdtk6widget (>= 6.7.57), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6sql6 (>= 6.8.2), libqt6waylandclient6 (>= 6.10.2), libqt6waylandcompositor6 (>= 6.8.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.2.0), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-res0 (>= 1.10), libxcb-shape0, libxcb1, libyaml-cpp0.9 (>= 0.7.0), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-waylandcompositor-private-abi (= 6.11.2)
 Breaks: dde-clipboard (<< 1:6.0.14), libdde-shell-dev (<< 2.0.38)
 Replaces: libdde-shell-dev (<< 2.0.38)
@@ -632,10 +632,10 @@ Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/dde-shell_6.3.1_amd64.deb
-Size: 1880748
-SHA256: 5e35c6f3dde3c3ec03e2899d6cfbe32701c73fb92fc653f477ef37add1a222e3
-SHA1: 6ee168829b4d22d6eaa7fe5f83bb4c2ffac4a0b6
-MD5sum: 37a34bc69817b216d58962348b747a22
+Size: 1880320
+SHA256: 589f0b1fe92fdc4c506c877b0d7a7231eea8ef6c0929bf109de6d40fe41ef85b
+SHA1: cf0387a3ad5d3b61b5be7537b3d86b206ca4af9c
+MD5sum: 3762287994ba7b0342600c8e9d61902a
 Description: Wrapper for dde-shell plugin system
  DDE Shell is a plugin-based desktop shell framework. This package
  provides the runtime components including dock, notification, OSD,
@@ -664,17 +664,17 @@ Source: dde-shell
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 241
+Installed-Size: 245
 Depends: libdde-shell (= 6.3.1), qml6-module-qt-labs-platform, libc6 (>= 2.32), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libdtk6widget (>= 6.7.57), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5)
 Multi-Arch: same
 Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/dde-shell-example_6.3.1_amd64.deb
-Size: 61892
-SHA256: 10727a04a260106f1533fd6a8dfe247d11c7999488f6169acfd39c447cd9ebf1
-SHA1: 538bed5769af354b6ed19c84bd74a0b287c15a30
-MD5sum: 09492fdc2071574e0237c5be28880f0a
+Size: 61744
+SHA256: 98faffa884fd33055928f836453fe72b3007b57780692164872670f7484ea848
+SHA1: 3ef78708c6859012ca885a501d15d10885bd9fcc
+MD5sum: 47019c0e9348720388b49108a3cd6db6
 Description: Example plugins for dde-shell
  This package contains example plugins demonstrating the
  dde-shell plugin system.
@@ -702,7 +702,7 @@ Package: dde-tray-loader
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 5787
+Installed-Size: 5890
 Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libdtk6widget (>= 6.7.57), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-composite0, libxcb-damage0, libxcb-ewmh2 (>= 0.4.2), libxcb-image0 (>= 0.2), libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb-xtest0, libxcb1 (>= 1.8), libxcursor1 (>> 1.1.2), libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), deepin-desktop-schemas (>= 5.9.14), dde-qt6xcb-plugin, dde-daemon (>= 6.1.26)
 Conflicts: dde-dock, dde-dock-onboard-plugin
 Breaks: dde-shell (<< 2.0.55)
@@ -711,10 +711,10 @@ Homepage: http://www.deepin.org/
 Priority: optional
 Section: unknown
 Filename: pool/main/d/dde-tray-loader/dde-tray-loader_6.3.1_amd64.deb
-Size: 1071704
-SHA256: f29f9d178e4042a769aec7b3d953b7d32e2290c05e7add5c7b2150074d5e1982
-SHA1: 2426e5253dc9d915dc71bc77e878a58a8a1f91fb
-MD5sum: a28eda3845930c399900902f1acd8ada
+Size: 1068628
+SHA256: 52e889576a67c40cd8693da1c0fa9846763aaff551ba8f0d2ea30b96957f1615
+SHA1: 49eb7e18e5b4ff9d653535f86da2ccca189999bc
+MD5sum: 7fc6f593946c1fd90dd27acfd8f7fce7
 Description: deepin desktop-environment - the plugins of tray for dde-dock
  Tray plugins module
 
@@ -761,17 +761,17 @@ Source: dde-control-center
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Deepin Sysdev <sysdev@deepin.com>
-Installed-Size: 923
+Installed-Size: 935
 Depends: libc6 (>= 2.14), libdde-shell (>= 6.3.1), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libdtk6widget (>= 6.7.57), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14)
 Recommends: dde-tray-loader
 Homepage: https://github.com/linuxdeepin/dde-control-center
 Priority: optional
 Section: admin
 Filename: pool/main/d/dde-control-center/dde-wirelesscasting-plugin_6.3.1_amd64.deb
-Size: 234712
-SHA256: 61f003c2b1c803c5889e78e5af81479d49ccacd9b30e54f178499e6dfb7e2ed2
-SHA1: 185dc99602ca9eefcb4b733a373fe45e12b42170
-MD5sum: 63b7dc861d7f02c5e67cfa88aa6fa8a2
+Size: 234820
+SHA256: 740b3201de07865ba7588cff45e5773fee134a23371d40763b8a7f256b78fbe2
+SHA1: fd5a81e9dcf86b60b3b068fa9dfb9330b4f64a2f
+MD5sum: ede2ac591d2b977e382838cf7201306f
 Description: deepin desktop-environment - wireless casting plugin for dde-dock
  wireless casting plugin module
 
@@ -998,17 +998,17 @@ Source: deepin-movie-reborn
 Version: 6.5.64
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 23854
+Installed-Size: 23882
 Depends: libc6 (>= 2.38), libdrm2 (>= 2.3.1), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libdtk6widget (>= 6.7.57), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libmpris-qt6-1 (>= 1.0.0.1), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.7.2), libqt6opengl6 (>= 6.1.2), libqt6openglwidgets6 (>= 6.1.2), libqt6sql6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libqt6svgwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 14), libva-x11-2 (>= 1.0.3), libva2 (>= 1.0.3), libx11-6, libxcb-shape0, libxcb1, libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), dconf-gsettings-backend | gsettings-backend, va-driver-all, libavcodec63 (>= 7:6.0), libavformat63 (>= 7:6.0), libavutil61 (>= 7:6.0), libffmpegthumbnailer4v5, libmpv1 (>= 0.29) | libmpv2 (>= 0.36), libpulse0 (>= 0.99.1), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.4.0)
 Recommends: libgpuinfo, uos-reporter, deepin-event-log
 Homepage: https://www.deepin.org/
 Priority: extra
 Section: libdevel
 Filename: pool/main/d/deepin-movie-reborn/deepin-movie_6.5.64_amd64.deb
-Size: 9972060
-SHA256: 98b189caacd820dcafba1327ccb1932e96d71f5db69e10cc7165dbf7057bfe70
-SHA1: cc824894167d7f88c3eaafa1ac521b43e178ae3d
-MD5sum: 2a4339cc2d597521e46bad3066438b03
+Size: 9973248
+SHA256: 9695a43ba302e95154cba244ccbddb27b009230b5f1b0cef08112ec5131b35a3
+SHA1: ed3ed984519a1eb17bbfa15cae7ccb8d4c5062c5
+MD5sum: 57906b741e7ebc296aaa2fedb330d871
 Description: movie player
  Movie is a full-featured video player, supporting playing local and streaming media in multiple video formats.
 
@@ -1041,10 +1041,10 @@ Homepage: http://www.deepin.org
 Priority: optional
 Section: devel
 Filename: pool/main/d/deepin-pw-check/deepin-pw-check_6.1.0_amd64.deb
-Size: 2278396
-SHA256: 8205cbcf558178ffc179c96e045641ebd25c72e7b5467bc5b8e03908ffb3d4ad
-SHA1: adb5c5e5d5757c15f6ba0b24b08ce1c6c10f28a0
-MD5sum: 899a0f63b3aebe780b4dc1d18f5e8ed0
+Size: 2281008
+SHA256: 1c98532f2a5c9d3ccbb7bbbc7d116a743aa22e4173f1b70546ea971426c7f5b5
+SHA1: 85f615e40ccf154c3c584c174206253972839d91
+MD5sum: ad83fd09d1dcad888225b36a28a9c0fe
 Description: deepin password check interface
  deepin-pw-check is a tool to verify the validity of the password
 
@@ -1620,17 +1620,17 @@ Source: dde-shell
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 794
+Installed-Size: 806
 Depends: libc6 (>= 2.14), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.2.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quicktemplates2-6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-shape0, libxcb1, libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
 Multi-Arch: same
 Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/libdde-shell_6.3.1_amd64.deb
-Size: 207052
-SHA256: 3794fc3c08b1988f70434b7c41dfe065e03f79ca177a616c09e3a3d25b6d9600
-SHA1: dd66f58e54ea93fe271347831b02c7bb9e4bbfdd
-MD5sum: 04610c5835a8f4c9feea1f546b990ce6
+Size: 206304
+SHA256: 5a157ea526e6a78ecb6c942433782dabee6583403b9b6d7239c142440dc3e46a
+SHA1: 8cd67d118f642330e4b1032e950a42ad017454ec
+MD5sum: 97baf2115276e12bfe1cf9d8e6808053
 Description: DDE Shell library
  DDE Shell is a plugin system that integrates plugins
  developed based on this plugin system into DDE.
@@ -1678,7 +1678,7 @@ Source: dde-shell
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 137
+Installed-Size: 138
 Depends: libc6 (>= 2.14), libdde-shell (>= 6.3.1), libdtk6core (>= 6.7.57), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libstdc++6 (>= 5)
 Breaks: libdde-shell-dock-dev (<< 2.0.39)
 Replaces: libdde-shell-dock-dev (<< 2.0.39)
@@ -1687,10 +1687,10 @@ Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/libdde-shell-dock_6.3.1_amd64.deb
-Size: 53072
-SHA256: 20fbd51aef6599984bdc3c35768a74577faab938dd638422a342f3ea6e641c23
-SHA1: 8c5aec22cbae6d638ff8fbdcbe54e78ceb21d759
-MD5sum: 2c34294527f473b717e58ceb76e2b4f0
+Size: 53232
+SHA256: 70ad6400dd271218435355c462b3136f367f19b754a99fe398fce079250f5cdc
+SHA1: d5cadc290a993872afb4f0cc0f38b0c92349086c
+MD5sum: a1e83fae1f9e0f8d5e8c524f76ab50ea
 Description: DDE Shell dock library
  DDE Shell Dock is a library for dock item info.
 
@@ -1834,10 +1834,10 @@ Homepage: http://www.deepin.org
 Priority: optional
 Section: devel
 Filename: pool/main/d/deepin-pw-check/libdeepin-pw-check_6.1.0_amd64.deb
-Size: 34524
-SHA256: 334a8b46edb7dfe866812f83c6e2ed8bcbccc1074c67fd3095ce2dca638357d8
-SHA1: 0ac6c8dcc2f7048786c600d359ac17f73b214bd4
-MD5sum: 24951e20c330f732fa05a03e8f8d4deb
+Size: 34288
+SHA256: e56938da98a2f1240a09b791527bd1513b5cacfeeaa9f35038e178f6ffa10602
+SHA1: e7f38d9af496e001f9e22231fdbe7ac1022b7d31
+MD5sum: 9781c26ae0e4d58f9fc6a029d5cf5c55
 Description: deepin password check interface
  deepin-pw-check is a tool to verify the validity of the password
 
@@ -1864,16 +1864,16 @@ Source: deepin-pw-check
 Version: 6.1.0
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 73
+Installed-Size: 72
 Depends: libdeepin-pw-check
 Homepage: http://www.deepin.org
 Priority: optional
 Section: devel
 Filename: pool/main/d/deepin-pw-check/libdeepin-pw-check-dev_6.1.0_amd64.deb
-Size: 13260
-SHA256: 1a6e95c851bd8cdd43d39a2d5b2647a78680937519d3c1576b8b9d688b775a0b
-SHA1: 645761495456b17c16658f40c844a195fa7b858b
-MD5sum: d3038a9a825e449064d4bed91b65ae11
+Size: 13028
+SHA256: a9cbc68d9d0f0b10220da0bad737214b5827d2369e34b75b704a8da69b56d0ef
+SHA1: 1422971eb134f3071839ab45dcdd9e410e5efad4
+MD5sum: d552688b9447645ab366182688909c2d
 Description: deepin password check interface
  deepin-pw-check is a tool to verify the validity of the password
 
@@ -1953,7 +1953,7 @@ Source: util-dfm
 Version: 1.4.6
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 569
+Installed-Size: 577
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libisoburn1t64 (>= 1.5.8), libqt6core6t64 (>= 6.11.2), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), dvd+rw-tools
 Recommends: libudfburn
 Multi-Arch: same
@@ -1961,10 +1961,10 @@ Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
 Filename: pool/main/u/util-dfm/libdfm6-burn_1.4.6_amd64.deb
-Size: 186976
-SHA256: 71c7c385a56fc715279d0d57cb2a1e418d6f1f6b41871e45b8cd007c89e025bd
-SHA1: 9ae2ba5d1954166ebcaa95160240d55853f028e3
-MD5sum: ddaa8a7f4b6e7d1cf46fe0fb1f665629
+Size: 186768
+SHA256: d6ae0741f64de4c9109e89f5c21e5cead7d3272853efad727c61d3b5f6b675f0
+SHA1: 7dd74b4ca2b24cc51f61d70447b6f1b591290e6f
+MD5sum: 5cf8edd202d1cf83aabff2d9a7d33b56
 Description: A library about burning CD.
  A library that provides burning CD interface.
 
@@ -1992,17 +1992,17 @@ Source: util-dfm
 Version: 1.4.6
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 529
+Installed-Size: 541
 Depends: libc6 (>= 2.33), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.83.0), libmediainfo0v5 (>= 0.7.56), libqt6core6t64 (>= 6.11.2), libstdc++6 (>= 14), libglibmm-2.4-1v5
 Multi-Arch: same
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
 Filename: pool/main/u/util-dfm/libdfm6-io_1.4.6_amd64.deb
-Size: 160780
-SHA256: 0e5f6f6c39649aa52e11e614ee9dc24d778e12b758e197f95da0105be1533162
-SHA1: bacc6d8f8e79b04735f705c1655e3d6cbd54041e
-MD5sum: d9c7221a2cb13ebb30d68b4624317997
+Size: 160460
+SHA256: 1d824de9b7ed51edfa65ce416f74ecf9adf6374c009272184db26d9049a963f3
+SHA1: d1a390717fb1bb73013b960e51d8d400888248a1
+MD5sum: 46ae0f541cad9349c6e741ac8569e2df
 Description: A library about I/O.
  A library that provides I/O interface.
 
@@ -2030,17 +2030,17 @@ Source: util-dfm
 Version: 1.4.6
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 686
+Installed-Size: 698
 Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.83.0), libmount1 (>= 2.24.2), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.3.0), libqt6widgets6 (>= 6.1.2), libsecret-1-0 (>= 0.7), libstdc++6 (>= 14), libudisks2-0 (>= 2.8.1)
 Multi-Arch: same
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
 Filename: pool/main/u/util-dfm/libdfm6-mount_1.4.6_amd64.deb
-Size: 183012
-SHA256: f241ece4515c047bca399c6dabb4d353c7eb73b517d13d2a1c88aa547e9c7cab
-SHA1: 3a2a80e0494de5ad0a5dbfd65ce3c2d4236db083
-MD5sum: acb51e19729e944ef5a2569319eec267
+Size: 182304
+SHA256: 1674989fe953df30b12374320bfc448955f680ee5e481a381e805f59e9c17972
+SHA1: 7e7c2a02a5aca990a9b1b89fca37a83e3dd204d3
+MD5sum: 424f572329763a7fe7b8b661e7519238
 Description: A library about mount and umount.
  A library that provides mount and umount interface.
 
@@ -2068,17 +2068,17 @@ Source: util-dfm
 Version: 1.4.6
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 1369
+Installed-Size: 1418
 Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.57), libgcc-s1 (>= 3.0), liblucene++0t64 (>= 3.0.9), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.4.0), libstdc++6 (>= 13.1)
 Multi-Arch: same
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
 Filename: pool/main/u/util-dfm/libdfm6-search_1.4.6_amd64.deb
-Size: 363592
-SHA256: 19fecf8934f60680e25535b7f32e5c7503ddc65ffb07c6a97403e1edd7680e6c
-SHA1: db7c7ef70e4df222955a138591d9e4fa67ab184a
-MD5sum: ba68e01c807260b339ac1969586752b7
+Size: 373864
+SHA256: ffc104e1799598f8ab9c2319cbf1fb235ed4d3316097243ad07bc2851bcba90f
+SHA1: dc94c197b56cbbec37ccfc44673206f2f3b15698
+MD5sum: 49ace20d562d2bd5f7defdc2500b106c
 Description: A library about searching files.
  A library that provides file searching interface.
 
@@ -2087,17 +2087,17 @@ Source: util-dfm
 Version: 1.4.6
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 139
+Installed-Size: 141
 Depends: libdfm6-search (= 1.4.6)
 Multi-Arch: same
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
 Filename: pool/main/u/util-dfm/libdfm6-search-dev_1.4.6_amd64.deb
-Size: 27952
-SHA256: 621653d75851e8333fb356b1b619689ea15e3386ae1b7711d7d02816df8945de
-SHA1: 0732a6d46d6048fc242b299384570fc9f90660dd
-MD5sum: 5270563962ef4bb9f241bd7cb2adda8e
+Size: 28368
+SHA256: 440b78c12977acedcb743e3ca87da04691f476f310358ccc9c6701b527aa8117
+SHA1: 458cc6619c63871f1c5cfba80df13892331cd0f7
+MD5sum: a3a23785e91440c36837f9ecf36148e3
 Description: A library about searching files dev.
  A library that provides file searching interface dev.
 
@@ -2106,17 +2106,17 @@ Source: deepin-movie-reborn
 Version: 6.5.64
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 1412
+Installed-Size: 1428
 Depends: libc6 (>= 2.38), libdrm2 (>= 2.3.1), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libdtk6widget (>= 6.7.57), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.7.2), libqt6opengl6 (>= 6.1.2), libqt6openglwidgets6 (>= 6.1.2), libqt6sql6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), qt6-base-private-abi (= 6.11.2), libavcodec63 (>= 7:6.0), libavformat63 (>= 7:6.0), libavutil61 (>= 7:6.0), libffmpegthumbnailer4v5, libmpv1 (>= 0.29) | libmpv2 (>= 0.36), libpulse0 (>= 0.99.1), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.4.0)
 Multi-Arch: same
 Homepage: https://www.deepin.org/
 Priority: extra
 Section: libdevel
 Filename: pool/main/d/deepin-movie-reborn/libdmr_6.5.64_amd64.deb
-Size: 432600
-SHA256: 1bf411fb156819c3035fe9c113ced79ae89d68a7aaee339dfc6d773fb650ae3b
-SHA1: 54f57b00357c15e16c6347063ccda5eca0403ae1
-MD5sum: 0767500c693e4815693dab71b1c30c54
+Size: 432008
+SHA256: f55db41b4aa7c2647b5f3683b3d61521980dd6d99dfbcd60fd59eedf33d5a053
+SHA1: ece094c17a9aa15642a7505b11908be754479c84
+MD5sum: 66461aabdfa4ef6b1692f43fd77cca0b
 Description: movie player widget library
  deepin movie player widget library
 
