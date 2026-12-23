@@ -448,10 +448,10 @@ Replaces: dde-launcher
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-launchpad/dde-launchpad_6.3.1_amd64.deb
-Size: 786264
-SHA256: 12d7cc73255f26113db23bb36babb0b8a712c14c827d27cce1e5b89356212ee5
-SHA1: dba65276c265c326f29933d5847b2fb9eea2224b
-MD5sum: 552d3b867f9fd109949221519a337f95
+Size: 786284
+SHA256: e324f02941cbd41ea9bed12ffa178177003d86ee1345a10e2645db3e8afa4cc0
+SHA1: a92fe1b1f96aaa55369bed9156b2cf59b4d94a75
+MD5sum: 2c42538339d37bd91b25ad29e11a6425
 Description: The "launcher" or "start menu" component for DDE
  Display all installed applications and allow user to launch applications, which is convenient for users to operate quickly
 
@@ -534,7 +534,7 @@ Package: dde-services
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Deepin Sysdev <sysdev@deepin.com>
-Installed-Size: 5354
+Installed-Size: 5427
 Depends: libc6 (>= 2.38), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libgcc-s1 (>= 3.0), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), libx11-6, libx11-xcb1, libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.1), libxcb-record0, libxcb-xinput0 (>= 1.17.0), libxcb-xtest0, libxcb1 (>= 1.8), libxext6, libxkbcommon0 (>= 0.5.0), libxss1, qt6-base-private-abi (= 6.11.2), deepin-service-manager (>> 1.0.21), dbus, deepin-power-control (>= 2.0.6), dde-daemon (>> 6.1.104)
 Recommends: iio-sensor-proxy
 Breaks: dde-daemon (<< 6.1.104.1)
@@ -543,10 +543,10 @@ Homepage: https://github.com/linuxdeepin
 Priority: optional
 Section: admin
 Filename: pool/main/d/dde-services/dde-services_6.3.1_amd64.deb
-Size: 1168872
-SHA256: bd6055c4956f80145897030dfce8d8e4409722e9206cd88a5e3f4fec4068f7c2
-SHA1: 030e81cf83be0102c4fa82ca9c5a679277e9cde7
-MD5sum: 663c0a23f0969f7afe1f20232a1d9088
+Size: 1166868
+SHA256: 49242ece3aac0c147bf7c31e8b300e141749d0311fb6d10370adb8fb847e9dd7
+SHA1: 457a3e116b8a7c84655f17e3696cc05d51a1ed80
+MD5sum: 473423c4943f29477fa6f1b4de2b7282
 Description: deepin desktop-environment plugins service
  This package provides various system service plugins for Deepin Desktop
  Environment, including:
@@ -632,10 +632,10 @@ Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/dde-shell_6.3.1_amd64.deb
-Size: 1880320
-SHA256: 589f0b1fe92fdc4c506c877b0d7a7231eea8ef6c0929bf109de6d40fe41ef85b
-SHA1: cf0387a3ad5d3b61b5be7537b3d86b206ca4af9c
-MD5sum: 3762287994ba7b0342600c8e9d61902a
+Size: 1881464
+SHA256: d89f9e5857129921e0360d93969dbac0fd6186360b28f9e88c20a7250c945bc8
+SHA1: e1abe019b76bc850dc42b2d38900bc8d292aa5f6
+MD5sum: f24c770b9eb7e4f4d1f929fe558a253d
 Description: Wrapper for dde-shell plugin system
  DDE Shell is a plugin-based desktop shell framework. This package
  provides the runtime components including dock, notification, OSD,
@@ -702,7 +702,7 @@ Package: dde-tray-loader
 Version: 6.3.1
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 5890
+Installed-Size: 5894
 Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libdtk6widget (>= 6.7.57), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-composite0, libxcb-damage0, libxcb-ewmh2 (>= 0.4.2), libxcb-image0 (>= 0.2), libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb-xtest0, libxcb1 (>= 1.8), libxcursor1 (>> 1.1.2), libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), deepin-desktop-schemas (>= 5.9.14), dde-qt6xcb-plugin, dde-daemon (>= 6.1.26)
 Conflicts: dde-dock, dde-dock-onboard-plugin
 Breaks: dde-shell (<< 2.0.55)
@@ -711,10 +711,10 @@ Homepage: http://www.deepin.org/
 Priority: optional
 Section: unknown
 Filename: pool/main/d/dde-tray-loader/dde-tray-loader_6.3.1_amd64.deb
-Size: 1068628
-SHA256: 52e889576a67c40cd8693da1c0fa9846763aaff551ba8f0d2ea30b96957f1615
-SHA1: 49eb7e18e5b4ff9d653535f86da2ccca189999bc
-MD5sum: 7fc6f593946c1fd90dd27acfd8f7fce7
+Size: 1072328
+SHA256: f4e3430f4bfc658092ae49e248d5e8a67df2c05ec4e7fcbc39bc0a8fb0675162
+SHA1: af07723ee8c7164b5262328f72e6ea51d51a9172
+MD5sum: 3ef6fd7cfc5468827bd2abc691f6f431
 Description: deepin desktop-environment - the plugins of tray for dde-dock
  Tray plugins module
 
@@ -1627,10 +1627,10 @@ Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/libdde-shell_6.3.1_amd64.deb
-Size: 206304
-SHA256: 5a157ea526e6a78ecb6c942433782dabee6583403b9b6d7239c142440dc3e46a
-SHA1: 8cd67d118f642330e4b1032e950a42ad017454ec
-MD5sum: 97baf2115276e12bfe1cf9d8e6808053
+Size: 206552
+SHA256: 47b05586be2ab6cb662a905ec7ef8487201e16e8800916a5461ebafc9db93fbf
+SHA1: 2d4d723e21a3ff58dc858e6cf39d06957fcbee5e
+MD5sum: d5d8a71f1cf23395e110a587ee3ab8a9
 Description: DDE Shell library
  DDE Shell is a plugin system that integrates plugins
  developed based on this plugin system into DDE.
@@ -2068,17 +2068,17 @@ Source: util-dfm
 Version: 1.4.6
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 1418
+Installed-Size: 1430
 Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.57), libgcc-s1 (>= 3.0), liblucene++0t64 (>= 3.0.9), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.4.0), libstdc++6 (>= 13.1)
 Multi-Arch: same
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
 Filename: pool/main/u/util-dfm/libdfm6-search_1.4.6_amd64.deb
-Size: 373864
-SHA256: ffc104e1799598f8ab9c2319cbf1fb235ed4d3316097243ad07bc2851bcba90f
-SHA1: dc94c197b56cbbec37ccfc44673206f2f3b15698
-MD5sum: 49ace20d562d2bd5f7defdc2500b106c
+Size: 377536
+SHA256: 4d32e80382408453ada4f2dcf3b47d40e4f41a83077c51e92be9e5253ed8b480
+SHA1: 241158dff180f5c48d427836aa6654a626c71e64
+MD5sum: 6423ae9618dc0342fc1b82b3c9340a73
 Description: A library about searching files.
  A library that provides file searching interface.
 
@@ -2087,17 +2087,17 @@ Source: util-dfm
 Version: 1.4.6
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@linuxdeepin.com>
-Installed-Size: 141
+Installed-Size: 143
 Depends: libdfm6-search (= 1.4.6)
 Multi-Arch: same
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libdevel
 Filename: pool/main/u/util-dfm/libdfm6-search-dev_1.4.6_amd64.deb
-Size: 28368
-SHA256: 440b78c12977acedcb743e3ca87da04691f476f310358ccc9c6701b527aa8117
-SHA1: 458cc6619c63871f1c5cfba80df13892331cd0f7
-MD5sum: a3a23785e91440c36837f9ecf36148e3
+Size: 28712
+SHA256: 5b80323d148dc88777fd56b1fdfd512b159af5627145716bdbd5c7fc23af030b
+SHA1: 46e2ce389a1768a040087ce05134b5c1b413386f
+MD5sum: a37aebd14fd9121180c00c84d0ee44ec
 Description: A library about searching files dev.
  A library that provides file searching interface dev.
 
