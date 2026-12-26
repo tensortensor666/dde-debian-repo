@@ -82,10 +82,10 @@ Homepage: https://github.com/linuxdeepin/dde-application-manager
 Priority: optional
 Section: utils
 Filename: pool/main/d/dde-application-manager/dde-application-manager_6.3.2_amd64.deb
-Size: 542044
-SHA256: 9c57290faa3df5109f126f808e687bd53cd4f3269eb43cf9aa3bd95c092f87c9
-SHA1: 0a10ea27e0373fbd4fcfc537b98d6a6121f3aad3
-MD5sum: fa02d342763a3a9cd18745c55b4e7ac2
+Size: 542048
+SHA256: a31d65ea7f4ccd139784dbd9c909215dbb4de83221fb95a6fa4b104d7bc1763b
+SHA1: 3fbb7076c46b7c492efe1cfd12b35d19b02e9cfd
+MD5sum: 4d7254a9f1343b73e8ab3ba87a30fd55
 Description: Application manager for DDE.
   Launch applications by systemd for more caps.
 
