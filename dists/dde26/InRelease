@@ -5,7 +5,7 @@ Origin: dde-debian
 Label: DDE for Debian
 Suite: forky
 Codename: dde26
-Date: Sat, 26 Dec 2026 21:38:17 UTC
+Date: Sun, 27 Dec 2026 22:04:26 UTC
 Architectures: amd64
 Components: main
 Description: Deepin Desktop Environment rebuilt for Debian forky (14, testing)
@@ -23,15 +23,15 @@ SHA256:
  fa32ced2315e8812c8f12d075106fb04c1fdd0fb49e7174933f4bf38d2b7de14 171 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE2OtTc4jKf+wqWkwAY98cRgnqlOAFAmswM8kACgkQY98cRgnq
-lOCLlAv/fR/2lgISxraFw/Dpk9Q21XOPyHzoCVwEhp+9lqLGcQ8pHkQ4C6vU/71F
-nVEhQY0CiC+GQc+PdDzXNYrSc361y7DiNpcWWc3uGN+zMLFW6VUKeCCZX8sU8GqP
-lw6Xho8hlqwrQWxMwC23OogukOp66uxPNQhtpa6ygy8G5tKUc9Md9X5uU6oGR/Dl
-DR8ZibnibT3Wb7MyoVQRej0k/pA3fe82WLpb/5G1wIRxJ01BNaTYhnqBg7ucJRsP
-rOcEuuU1hiV19LzfbbbpSm9TMq/GaRwwFFL8lo6jbheIo8DHzl8Zs0JkJggejMUz
-5ce06bnaLapkt1aRsRvTuFzA783iK76RTnbs80cb2rH+sB9fQpUDts4qRGDv3rfv
-zXmqQsCQSjubak96BwmyTgkAukCg7O+AYLMk2J8k0Qa/lrACuyX2FTRdRUJd8PzG
-LBfr5lecsXLi+R1Hi7ge7EwX/nxXYwxOq4BYINXgT3LzTTvdmDEs46d6aAig0otF
-cNon8yhc
-=gIU/
+iQGzBAEBCgAdFiEE2OtTc4jKf+wqWkwAY98cRgnqlOAFAmsxi2oACgkQY98cRgnq
+lODzWAwAk4iAQfRon8Yu4x4D2UQ3WKpK3K5qaudBR4X8pi/6pWFiDnpCaJb9l9uE
+isvd8K1Sjo6GwiX8sLwHHSGI5j/DAGlUgv3QFaRCMMAl1DGeU2emuUAFCZcerwK9
+YNthCXDbe3DUX7EO/3tIZb2RYPfW6zAYS9dxTEHqhIZmt7Cym+7q/+8Z0VfFD0oa
+FNnSp7dHzy5F18LoDurSPPy2waJMxTIyGw64hzR9OzFw/Expz3YwiVjphpDd/frf
++GCehJUFEXIQC4PPQIkVuarFBPoLqOQjb2Paa1FZiDdx532LtKWTFE++c+ivnbvw
+rwntt5SHiAoTXQKJ/lFECb1xN1FykTt7VsH2VMg0VJlMYB4oom2333xB+h3d/NKX
+OeRKuVCH2wN/1ksQ1FJv7ueybPGWVR1nYINFPiF2z4Q0WroqC1zhc1JwP+/UyRFJ
+boHXBryMjOE1ChCKPHIRvteGxhTH2hYqLQulsh28iwV5Rq55BI907Nned0u5HrV6
+8phK1kP6
+=MO8g
 -----END PGP SIGNATURE-----
