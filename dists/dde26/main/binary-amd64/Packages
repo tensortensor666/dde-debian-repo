@@ -821,10 +821,10 @@ Homepage: https://github.com/linuxdeepin/dde-wlroots
 Priority: optional
 Section: libdevel
 Filename: pool/main/d/dde-wlroots/dde-wlroots-dev_0.20.2.3_amd64.deb
-Size: 658788
-SHA256: 54afcf60322bf37f99a1a745060a59e9313cadb5a3beb3944eae90cdcb721eb3
-SHA1: 2cdf010db2cd40cd2ab862052132f550ccf1af78
-MD5sum: ea467189651879f417278490413db2ef
+Size: 658840
+SHA256: f549a0d714e5c96eee03e97f24d4db9291c0d9774ccbff156362c1384cd1a0c4
+SHA1: b8384053e4b2739a69644df71a35684c88a071d4
+MD5sum: 91950c146233c4e9ab114a6c4140a08e
 Description: static wlroots for treeland - development files
  wlroots 0.20.2 built as a static library (libdde-wlroots.a), with the
  public headers, the wlroots-private protocol XMLs and the dde-wlroots
@@ -1193,16 +1193,16 @@ Source: dtkdeclarative
 Version: 6.7.57
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
-Installed-Size: 21973
+Installed-Size: 21977
 Depends: libc6 (>= 2.34), libdtk6core (>= 6.7.57), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), libdtk6declarative (= 6.7.57), qml6-module-qtquick-controls2-styles-chameleon (= 6.7.57)
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libs
 Filename: pool/main/d/dtkdeclarative/dtk6-exhibition_6.7.57_amd64.deb
-Size: 10563264
-SHA256: 7ceb785710eafb836f9c6102280abfb66b1cd3174d1c8549b50613b29d1f9257
-SHA1: 58abfe1cf2b0326a52f091c091bae3b8512a378c
-MD5sum: a72cf1a28c6420adbd2249df5ccf10a2
+Size: 10562988
+SHA256: d7990a50170230a5572a76b95ebff807e18e72ea10cb0cd79bf5ca0517c80c0b
+SHA1: fcd7611a8f4e833731bcd3d9dcc3f0e621622fbe
+MD5sum: b6c7ca49b45b1d1213e47324ea97b85f
 Description: Deepin Tool Kit QML Controls example (DTK6 with Qt6)
  This package contains an application.
  .
@@ -2143,16 +2143,16 @@ Source: dtkcore
 Version: 6.7.57
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
-Installed-Size: 1421
+Installed-Size: 1441
 Depends: libc6 (>= 2.34), libdbus-1-3 (>= 1.10), libdtk6log (>= 6.7.57), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 14), qt6-base-private-abi (= 6.11.2), lshw
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Filename: pool/main/d/dtkcore/libdtk6core_6.7.57_amd64.deb
-Size: 511352
-SHA256: 152f88679846b62f0292c9312ef30ad5659a27b85557ad1d734a8dd5325e2056
-SHA1: 8c1608f1890b593761a8ae7854fbd1ddab82f9ff
-MD5sum: a39908db089e9a50018e7eeaf8e2f961
+Size: 509960
+SHA256: 2971635f7955512b8f745f322489ec22e02d7fdaff091fb07b5f130acb01e0c6
+SHA1: 1be2f04a5ec8c02bd9d8c7696c41ae4a4f21389c
+MD5sum: bb09d37263aa12c3b8a183357577bdb3
 Description: Development ToolKit Core Library (DTK6 with Qt6)
  DTK Core is the base library of deepin Qt/C++ applications.
  .
@@ -2163,15 +2163,15 @@ Source: dtkcore
 Version: 6.7.57
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
-Installed-Size: 819
+Installed-Size: 827
 Depends: libc6 (>= 2.34), libdtk6core (= 6.7.57), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.7.2), libqt6xml6 (>= 6.1.2), libstdc++6 (>= 13.1), qt6-base-private-abi (= 6.11.2)
 Priority: optional
 Section: libdevel
 Filename: pool/main/d/dtkcore/libdtk6core-bin_6.7.57_amd64.deb
-Size: 333732
-SHA256: bf27b57272fcc3bcf77659347745435adcd213d70e6aa9fbf29eebffd73ae3d3
-SHA1: 98d216204ffc3edca3b90a61cb8e165739cd3512
-MD5sum: b29f73af8f619a575ca91f4545e36719
+Size: 333420
+SHA256: a8417c8a972497456b4775353e529975d97adac55f9684a10ff05f29595a1168
+SHA1: fce758c938cb6fef6f4fec9e8e48421300c4fc42
+MD5sum: ddbf43705a452f809643f0fcbd76176f
 Description: Development ToolKit Core Utilities (DTK6 with Qt6)
  DTK Core is the base library of deepin Qt/C++ applications.
  .
@@ -2243,9 +2243,9 @@ Priority: optional
 Section: libdevel
 Filename: pool/main/d/dtkcore/libdtk6core-doc_6.7.57_amd64.deb
 Size: 1875064
-SHA256: e1071d4aa16cfe02d3db4f659279ed32e128aac0b4b2cb0ba5f4ec1744eaa412
-SHA1: def79396aaaae3d173128d23e5756aaaf93ce2b6
-MD5sum: 35977a76009d17e6acd960d32419acdc
+SHA256: c26ccda03ee7b76c09f8c9cdb0488aa613d06af2a5436f1f12b5fd01c8477fbb
+SHA1: d14fc31edc22543bc0cd938bc5d4be7d3cc68798
+MD5sum: 88ca625f462e185a83ad5258af73731b
 Description: Development ToolKit Core Documentation
  DTK Core is the base library of deepin Qt/C++ applications.
  .
@@ -2256,17 +2256,17 @@ Source: dtkdeclarative
 Version: 6.7.57
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
-Installed-Size: 8036
+Installed-Size: 8073
 Depends: libc6 (>= 2.32), libdtk6core (>= 6.7.57), libdtk6gui (>= 6.7.57), libgcc-s1 (>= 3.0), libgl1, libopengl0, libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.9.1), libqt6opengl6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6qmlmodels6 (>= 6.6.0), libqt6quick6 (>= 6.8.2), libstdc++6 (>= 14), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
 Multi-Arch: same
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libs
 Filename: pool/main/d/dtkdeclarative/libdtk6declarative_6.7.57_amd64.deb
-Size: 1521360
-SHA256: debec141e6776319185b051811a45865e977a8e22a08374e73d825ee67adf577
-SHA1: 401f43383fa1a741257aeb3a53b4aa2777325cc2
-MD5sum: 154c34d7ed1fab7afe897157164b06a3
+Size: 1520348
+SHA256: 43a2c88f1ced4b8de271082cf75e2dd977c8b4695370345fc9f38012224e0b0e
+SHA1: fa06d184e16cc39a38715513e3cc67c6ce5fa379
+MD5sum: 55d6ab9df78e7a2c1ac68ff6776a7901
 Description: Deepin Tool Kit Declarative library (DTK6 with Qt6)
  Dtkdeclarative is base library of Deepin Qt/QtQuick applications.
  .
@@ -2323,10 +2323,10 @@ Homepage: http://www.deepin.org
 Priority: optional
 Section: libs
 Filename: pool/main/d/dtkdeclarative/libdtk6declarative-doc_6.7.57_amd64.deb
-Size: 3530704
-SHA256: 35545b5f4e85a34e86d92502ecb6cd8cfa7e21b47ed55459311d9e08da0db80b
-SHA1: 3a40afc92d930d64bd07436577bfd7c7c95fd80d
-MD5sum: 4b8383b7179c7e0c0ff4383406328a9b
+Size: 3530780
+SHA256: c96a22dcde365949f42fc75545736e83fdb76b20fafec6e3a0677a3f441d9070
+SHA1: a46775b3fb970324a2d3c9bb393f57e4ff259413
+MD5sum: 3b6614fde9777ef179d0b52230c08902
 Description: Deepin Tool Kit Declarative Devel library (DTK6 with Qt6 Document)
  Dtkdeclarative is base library of Deepin Qt/QtQuick applications.
 
@@ -3002,16 +3002,16 @@ Source: dtkdeclarative
 Version: 6.7.57
 Architecture: amd64
 Maintainer: Shanshan Ye <yeshanshan@uniontech.com>
-Installed-Size: 127
+Installed-Size: 131
 Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.11.2), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-shapes, qml6-module-qt5compat-graphicaleffects, qml6-module-qtqml-workerscript, qml6-module-qtquick-templates, qml6-module-qtquick-effects, libdtk6declarative (= 6.7.57)
 Homepage: http://www.deepin.org
 Priority: optional
 Section: libs
 Filename: pool/main/d/dtkdeclarative/qml6-module-qtquick-controls2-styles-chameleon_6.7.57_amd64.deb
-Size: 24816
-SHA256: 47551cbbff4093ae265803dee621dcba0572dd511aba658ed7e2d7cecdcda101
-SHA1: 461becbbdcbaffc6e4cbf85fecc5f6b87c29e012
-MD5sum: 86af1e1aa75c5209ce3cede15c16e8f1
+Size: 24832
+SHA256: 44ac55079b561bff9dc1bd096556933e78f7119f8641ce8a86bd70f5c61b15be
+SHA1: 2877a85473ccac3c4bdbdf8a4633e5abea2d5c0f
+MD5sum: 15af0e9c426d2cbce2dffbd3e0c9d92a
 Description: Deepin Tool Kit Qt Quick Controls 2 QML module (DTK6 with Qt6)
  Dtkdeclarative is base library of Deepin Qt/QtQuick applications.
  .

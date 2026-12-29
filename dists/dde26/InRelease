@@ -5,33 +5,33 @@ Origin: dde-debian
 Label: DDE for Debian
 Suite: forky
 Codename: dde26
-Date: Sun, 27 Dec 2026 22:04:26 UTC
+Date: Tue, 29 Dec 2026 01:52:25 UTC
 Architectures: amd64
 Components: main
 Description: Deepin Desktop Environment rebuilt for Debian forky (14, testing)
 MD5Sum:
- d059154a5308773f53234fec959b187e 148321 main/binary-amd64/Packages
- 441d94ec8b52fd263ab944a46dc71c70 40751 main/binary-amd64/Packages.gz
+ 9ebbbd0fbf5b333c459f7ca7ab9583f0 148321 main/binary-amd64/Packages
+ c8d2751c1bf63d376ac04d730612b052 40747 main/binary-amd64/Packages.gz
  e75d170f8078dd4b03adc833c9fe8b9d 171 main/binary-amd64/Release
 SHA1:
- 9e21086388d7b149fe4660a44a79def98e9a7b97 148321 main/binary-amd64/Packages
- cdf0971c50adafb4ee1e439a1b6394c398c66521 40751 main/binary-amd64/Packages.gz
+ 37ed0838d46a2904396020df81e77e11b28d54be 148321 main/binary-amd64/Packages
+ 1f0da4d2cd332e6c0256481489a678038482a1fd 40747 main/binary-amd64/Packages.gz
  12a3dddf9fd8ae621b2f34a3f920d23a651db715 171 main/binary-amd64/Release
 SHA256:
- 9fd2a8e25b04223ed384e0b2a560ffdd02087dadafcabc26b5cf4e19a95878b9 148321 main/binary-amd64/Packages
- 0b80468195b1c0f4a19cf15c2c3a4d4e96f6c492837d380099d77de480c3f855 40751 main/binary-amd64/Packages.gz
+ bc442dd32ea58f73eb5249e8f450ae953ee46ca43da277dd3dcf5c4f863a07d2 148321 main/binary-amd64/Packages
+ 34264c16fd08ac823922ad773c21b6e00db51040f33212b1d24fc7c01c30da0e 40747 main/binary-amd64/Packages.gz
  fa32ced2315e8812c8f12d075106fb04c1fdd0fb49e7174933f4bf38d2b7de14 171 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE2OtTc4jKf+wqWkwAY98cRgnqlOAFAmsxi2oACgkQY98cRgnq
-lODzWAwAk4iAQfRon8Yu4x4D2UQ3WKpK3K5qaudBR4X8pi/6pWFiDnpCaJb9l9uE
-isvd8K1Sjo6GwiX8sLwHHSGI5j/DAGlUgv3QFaRCMMAl1DGeU2emuUAFCZcerwK9
-YNthCXDbe3DUX7EO/3tIZb2RYPfW6zAYS9dxTEHqhIZmt7Cym+7q/+8Z0VfFD0oa
-FNnSp7dHzy5F18LoDurSPPy2waJMxTIyGw64hzR9OzFw/Expz3YwiVjphpDd/frf
-+GCehJUFEXIQC4PPQIkVuarFBPoLqOQjb2Paa1FZiDdx532LtKWTFE++c+ivnbvw
-rwntt5SHiAoTXQKJ/lFECb1xN1FykTt7VsH2VMg0VJlMYB4oom2333xB+h3d/NKX
-OeRKuVCH2wN/1ksQ1FJv7ueybPGWVR1nYINFPiF2z4Q0WroqC1zhc1JwP+/UyRFJ
-boHXBryMjOE1ChCKPHIRvteGxhTH2hYqLQulsh28iwV5Rq55BI907Nned0u5HrV6
-8phK1kP6
-=MO8g
+iQGzBAEBCgAdFiEE2OtTc4jKf+wqWkwAY98cRgnqlOAFAmszElkACgkQY98cRgnq
+lODVrwwAq6dc16AQa7yESUUgqxoaFdY5gfmHVLv10H092+WNeqeoKUq+ThUbGfIe
+2IVPfEPWfpZsaZczOOvt+F8IN2UED2sPw/K3RoR69pKSICZa0FqXDoo39Z0vD4Oh
+PvaKrG2YMc77Wwu/ltxueWABP2PW+nlVAfYUJKfWtAhHvKMCnjIrX6drEl5stPdS
+r8I9iIteCQkSTdBXNxZfTPgY4xPzFZ/FxJebeihN04fVG7ZQJyyAWAcaioPUfH9o
+snXJkjEp9pY5u+oF0IHG8bhMpQA1r+G8KsmjP1UenGPMULHkGtCUF2xoUh4xv0AG
+JyPmEkpHaWwUq2BNHDwcCUqkCxQ4LliMm24Q07a4IJDVyJd8Gk6xysHbhiZGv6Kr
+zTTHDRV/pK7k9pYQ2kzy8rUyrjW2SFfibg7pb4++pCC8bhwl/vbQ4ChLGcrKuFN9
+hRSTa9S1tNOsc3V+23u6QUjx1lOFOZ1esoIAIhBui+v6oPMrh1tMKCRZySqtHiy/
+FpmLj/Rj
+=rFQP
 -----END PGP SIGNATURE-----
