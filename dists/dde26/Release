@@ -2,19 +2,19 @@ Origin: dde-debian
 Label: DDE for Debian
 Suite: forky
 Codename: dde26
-Date: Thu, 31 Dec 2026 00:19:23 UTC
+Date: Thu, 31 Dec 2026 23:38:26 UTC
 Architectures: amd64
 Components: main
 Description: Deepin Desktop Environment rebuilt for Debian forky (14, testing)
 MD5Sum:
- a8b0934464c1257822fa31d797fcbcec 148421 main/binary-amd64/Packages
- 375f9665236a73006dadf499ca9196c5 40719 main/binary-amd64/Packages.gz
+ 1824a24d7cf3eb61b6cbd848a9cbb427 148421 main/binary-amd64/Packages
+ 4a82e70101a6cdd82a9fc5c35b40c80b 40727 main/binary-amd64/Packages.gz
  e75d170f8078dd4b03adc833c9fe8b9d 171 main/binary-amd64/Release
 SHA1:
- 3a1b72c7e2f7a2b52096505f5585c6fc8d03d550 148421 main/binary-amd64/Packages
- 6ac685b093f582d7ac84bf760ef7151b82e7d375 40719 main/binary-amd64/Packages.gz
+ 45c0aa0181f20b28adcfe785a62e333d17726d7e 148421 main/binary-amd64/Packages
+ 43f818a53b2b8ddcb75114a9189ad3e8b3bb818e 40727 main/binary-amd64/Packages.gz
  12a3dddf9fd8ae621b2f34a3f920d23a651db715 171 main/binary-amd64/Release
 SHA256:
- 4888a9fb3f91e87c7634a5fd01e52cccd33704676513963dae6db0f2307a8085 148421 main/binary-amd64/Packages
- 5123f302f249eea610fc8e521dbc18f97cdbe0d798db0c37f5a407939d3721fd 40719 main/binary-amd64/Packages.gz
+ a5544a9c7c0ad289b409b203d4e2d7d8e2b7cd1d0b7a1a9fa1ef22399ea14c52 148421 main/binary-amd64/Packages
+ 52c95eb3e66b1352fb39421a53f4331ec65992414a37f7d1c45698d3edd48976 40727 main/binary-amd64/Packages.gz
  fa32ced2315e8812c8f12d075106fb04c1fdd0fb49e7174933f4bf38d2b7de14 171 main/binary-amd64/Release

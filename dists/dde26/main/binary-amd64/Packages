@@ -632,10 +632,10 @@ Homepage: https://github.com/linuxdeepin/dde-shell
 Priority: optional
 Section: DDE
 Filename: pool/main/d/dde-shell/dde-shell_6.3.3_amd64.deb
-Size: 1886008
-SHA256: 2150aa35e1002bd456a7097b9fcc5dae0816d525721ed5bbb434d6feab40a5f6
-SHA1: 59ab8b9a133dbb85a2e1daeea0d504a5bc05e5c6
-MD5sum: 0374a2c9c1893851c9a62307b6c3f4a6
+Size: 1885812
+SHA256: f83e1ed78a7d7e9204557079927028710c06071b607090a5046a2328ec3e67dd
+SHA1: 31c596427a8a809c6852912673acd4a818b02f30
+MD5sum: 4bbb01ae75ee36a57c5120966dff8b07
 Description: Wrapper for dde-shell plugin system
  DDE Shell is a plugin-based desktop shell framework. This package
  provides the runtime components including dock, notification, OSD,
@@ -711,10 +711,10 @@ Homepage: http://www.deepin.org/
 Priority: optional
 Section: unknown
 Filename: pool/main/d/dde-tray-loader/dde-tray-loader_6.3.3_amd64.deb
-Size: 1072512
-SHA256: 7a00938c1e2964b58f26cfde155f07d7a8567f188b88aea7ca888223a3e1b734
-SHA1: b6e13405699d6dfdd7c01e37add7cefd6fbd10ad
-MD5sum: b28cf0c377b33684948883ae865e5937
+Size: 1071928
+SHA256: 70e5e9f9f82e438ce31f68873bdf8b28bfb7056caed1c7685cf2e2aa698404e8
+SHA1: 5ef4bf5d80e32999b26a5c2da558f087e687b24c
+MD5sum: ac90c3d28ac67cf74f895da93aad1b85
 Description: deepin desktop-environment - the plugins of tray for dde-dock
  Tray plugins module
 
@@ -749,10 +749,10 @@ Homepage: http://www.deepin.org/
 Priority: optional
 Section: unknown
 Filename: pool/main/d/dde-tray-loader/dde-tray-loader-dev_6.3.3_amd64.deb
-Size: 20728
-SHA256: ceb2126a4b403241aed9803e682fabbabc4c703da969b626213025effa06811c
-SHA1: 972e646e38405c93d0faeaf150f0769c6cfbb105
-MD5sum: 6ed96d18a6576299e0652e4e5597121d
+Size: 20692
+SHA256: 0bfe51007bf3793d40bfccf83850de879f5bad66d76259bbdadf8e94022f2f5f
+SHA1: 0459168543f8dc8fb84468caf18dd4bba5eb304a
+MD5sum: 382e515e261b6b01441c3995f52ba7e3
 Description: deepin desktop-environment - tray plugins module development files
  Tray plugins module development files of deepin desktop-environment
 
@@ -2149,10 +2149,10 @@ Multi-Arch: same
 Priority: optional
 Section: libdevel
 Filename: pool/main/d/dtkcore/libdtk6core_6.7.58_amd64.deb
-Size: 510396
-SHA256: aa65d42d0faebcaa41c949b6948a52dee835422688bcba7bf90e4666e385dc97
-SHA1: 783886c948fd87e4a3e43f52276e613ff67e16c3
-MD5sum: 9eaa327845e75076dc2cfbedea804f22
+Size: 511372
+SHA256: 7c655555d0c0bb719f47496fba41567bfb50fe31d1e39b4342967b55aca073ee
+SHA1: f8848449c224bd1d9830354f5b3adc7bae9887e9
+MD5sum: cf86dfa62cd03c0b5ae59692d1605042
 Description: Development ToolKit Core Library (DTK6 with Qt6)
  DTK Core is the base library of deepin Qt/C++ applications.
  .
@@ -2168,10 +2168,10 @@ Depends: libc6 (>= 2.34), libdtk6core (= 6.7.58), libgcc-s1 (>= 3.0), libqt6core
 Priority: optional
 Section: libdevel
 Filename: pool/main/d/dtkcore/libdtk6core-bin_6.7.58_amd64.deb
-Size: 333696
-SHA256: 2d33569dcb52b2b380426006e55c668d5145cb107abfc49685f2bdbd976454d7
-SHA1: b2aabb4d47bf75e9446df392c812a98776c8b93e
-MD5sum: d725888ed81c2d7717adfb6fa495cbb4
+Size: 333520
+SHA256: 0e0b5f885836bfa14db7a72c9f147f38ee3df36f72345a7def75df82d9c7591c
+SHA1: a5f6797b59b7b51c12075366ea58b71a371ea21d
+MD5sum: 2b3e70618efdd99feef6dc9f4a835e7c
 Description: Development ToolKit Core Utilities (DTK6 with Qt6)
  DTK Core is the base library of deepin Qt/C++ applications.
  .
